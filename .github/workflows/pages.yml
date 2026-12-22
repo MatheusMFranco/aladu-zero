@@ -44,7 +44,7 @@ jobs:
       - name: Build the site
         env:
           SITE_URL: ${{ steps.pages.outputs.base_url }}
-        run: python tools/site.py --url "${SITE_URL:-https://matheusmfranco.github.io/aladu-zero}/" --out build/site
+        run: python tools/site.py --url "${SITE_URL:-https://aladu.quest}/" --out build/site
 
       - uses: actions/upload-pages-artifact@v5
         if: github.event_name != 'pull_request'
