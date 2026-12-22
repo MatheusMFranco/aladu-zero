@@ -2,7 +2,7 @@
   "lang": {"name": "Magyar"},
   "meta": {
     "home_title": "Aladu Zero: szellemes roguelite Atari 2600-ra",
-    "home_desc": "Az Aladu Zero ingyenes homebrew játék Atari 2600-ra: roguelite, amelyben egyetlen találat elég. Egy csendes, piros sálas kutya öt kísértetjárta zónán kel át, tíz szellem erejét veszi át, és szembeszáll a Halállal.",
+    "home_desc": "Az Aladu Zero homebrew játék Atari 2600-ra: roguelite, amelyben egyetlen találat elég. Egy csendes, piros sálas kutya öt kísértetjárta zónán kel át, tíz szellem erejét veszi át, és szembeszáll a Halállal.",
     "about_title": "A játékról",
     "about_desc": "Az Aladu Zero története, képernyőképek, a játékmenet, a szabályok és az átlagos játékidő ebben az Atari 2600-as roguelite-ban.",
     "ghosts_title": "A szellemek",
@@ -159,7 +159,7 @@
   },
   "download": {
     "title": "A demó letöltése",
-    "intro": "A demó az Aladu Zero ingyenes kiadása, a nyílt tárolóból építve.",
+    "intro": "Csak az Atari 2600-as demó ingyenes. A nyílt tárolóból készül.",
     "latest": "Legújabb verzió",
     "released": "megjelent: {date}",
     "notes": "Kiadási megjegyzések",
@@ -191,7 +191,7 @@
   "faq": {
     "title": "Gyakori kérdések",
     "items": [
-      ["Ingyenes?", "Igen. A demó ingyen letölthető, játszható és megosztható. A kereskedelmi kiadás külön termék, arra nem vonatkozik az ingyenes licenc; olvasd el a {license}."],
+      ["Ingyenes?", "Csak az Atari 2600-as demó ingyenes: letölthető, játszható és megosztható. A kereskedelmi kiadás külön termék, arra nem vonatkozik az ingyenes licenc; olvasd el a {license}."],
       ["Készíthetek portot, hacket vagy rajongói játékot?", "Igen, amíg nem árulod. A részletekért olvasd el a {license}."],
       ["Az én nyelvemen van a játék?", "A játékban szinte nincs szöveg: csak két menüszó és a stáblista. Ez az oldal 31 nyelven érhető el."],
       ["Gyűjti az oldal az adataimat?", "Nem. Nincsenek sütik és nincs követés. Az oldal a jsDelivrről tölti be a Phaser motort, és a GitHubról olvassa a kiadások és bejelentések nyilvános adatait."]

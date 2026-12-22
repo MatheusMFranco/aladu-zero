@@ -2,7 +2,7 @@
   "lang": {"name": "Română"},
   "meta": {
     "home_title": "Aladu Zero: un roguelite cu fantome pentru Atari 2600",
-    "home_desc": "Aladu Zero este un joc homebrew gratuit pentru Atari 2600: un roguelite în care o singură lovitură e de ajuns. Un câine tăcut cu fular roșu traversează cinci zone bântuite, preia puterile a zece fantome și o înfruntă pe Moarte.",
+    "home_desc": "Aladu Zero este un joc homebrew pentru Atari 2600: un roguelite în care o singură lovitură e de ajuns. Un câine tăcut cu fular roșu traversează cinci zone bântuite, preia puterile a zece fantome și o înfruntă pe Moarte.",
     "about_title": "Despre joc",
     "about_desc": "Povestea Aladu Zero, capturi de ecran, cum se joacă, regulile și durata medie de joc a acestui roguelite pentru Atari 2600.",
     "ghosts_title": "Fantomele",
@@ -159,7 +159,7 @@
   },
   "download": {
     "title": "Descarcă demo-ul",
-    "intro": "Demo-ul este ediția gratuită a Aladu Zero, construită din depozitul deschis.",
+    "intro": "Doar demo-ul pentru Atari 2600 este gratuit. Este construit din depozitul deschis.",
     "latest": "Ultima versiune",
     "released": "lansată pe {date}",
     "notes": "Note de versiune",
@@ -191,7 +191,7 @@
   "faq": {
     "title": "Întrebări frecvente",
     "items": [
-      ["Este gratuit?", "Da. Demo-ul se poate descărca, juca și distribui gratuit. Ediția comercială este un produs separat și nu e acoperită de {license} gratuită."],
+      ["Este gratuit?", "Doar demo-ul pentru Atari 2600 se poate descărca, juca și distribui gratuit. Ediția comercială este un produs separat și nu e acoperită de {license} gratuită."],
       ["Pot face un port, un hack sau un fangame?", "Da, atât timp cât nu-l vinzi. Detaliile sunt în {license}."],
       ["Jocul e în limba mea?", "Jocul aproape că nu are text: doar două cuvinte în meniu și genericul. Acest site este în 31 de limbi."],
       ["Site-ul îmi colectează datele?", "Nu. Nu există cookie-uri și nici urmărire. Pagina încarcă motorul Phaser de pe jsDelivr și citește de pe GitHub datele publice despre versiuni și raportări."]

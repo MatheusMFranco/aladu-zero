@@ -35,6 +35,6 @@ Versus uses both joysticks.
 
 ### License
 
-Free to share, port and hack, and fangames are welcome, as long as nothing is sold.
-The commercial edition is not covered. Details in
+Only this Atari 2600 demo is free. You can share, port and hack it, and fangames are
+welcome, as long as nothing is sold. The commercial edition is not covered. Details in
 [LICENSE](https://github.com/MatheusMFranco/aladu-zero/blob/vX.Y.Z/LICENSE).

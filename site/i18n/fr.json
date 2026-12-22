@@ -2,7 +2,7 @@
   "lang": {"name": "Français"},
   "meta": {
     "home_title": "Aladu Zero : un roguelite de fantômes pour Atari 2600",
-    "home_desc": "Aladu Zero est un jeu homebrew gratuit pour Atari 2600 : un roguelite où un seul coup suffit pour tomber, dans lequel un chien silencieux à l’écharpe rouge traverse cinq zones hantées, prend les pouvoirs de dix fantômes et affronte la Mort.",
+    "home_desc": "Aladu Zero est un jeu homebrew pour Atari 2600 : un roguelite où un seul coup suffit pour tomber, dans lequel un chien silencieux à l’écharpe rouge traverse cinq zones hantées, prend les pouvoirs de dix fantômes et affronte la Mort.",
     "about_title": "À propos du jeu",
     "about_desc": "L’histoire d’Aladu Zero, des captures d’écran, comment jouer, les règles et la durée de jeu moyenne de ce roguelite pour Atari 2600.",
     "ghosts_title": "Les fantômes",
@@ -159,7 +159,7 @@
   },
   "download": {
     "title": "Télécharger la démo",
-    "intro": "La démo est l’édition gratuite d’Aladu Zero, compilée depuis le dépôt ouvert.",
+    "intro": "Seule la démo pour Atari 2600 est gratuite. Elle est compilée depuis le dépôt ouvert.",
     "latest": "Dernière version",
     "released": "publiée le {date}",
     "notes": "Notes de version",
@@ -191,7 +191,7 @@
   "faq": {
     "title": "Questions fréquentes",
     "items": [
-      ["Est-ce gratuit ?", "Oui. La démo est gratuite à télécharger, à jouer et à partager. L’édition commerciale est un produit distinct et n’est pas couverte par la {license} gratuite."],
+      ["Est-ce gratuit ?", "Seule la démo pour Atari 2600 est gratuite à télécharger, à jouer et à partager. L’édition commerciale est un produit distinct et n’est pas couverte par la {license} gratuite."],
       ["Puis-je faire un portage, un hack ou un fangame ?", "Oui, tant que vous ne le vendez pas. Les détails sont dans la {license}."],
       ["Le jeu est-il dans ma langue ?", "Le jeu n’a presque pas de texte : seulement deux mots de menu et les crédits. Ce site est disponible en 31 langues."],
       ["Ce site collecte-t-il mes données ?", "Non. Il n’y a ni cookies ni pistage. La page charge le moteur Phaser depuis jsDelivr et lit sur GitHub les données publiques des versions et des tickets."]

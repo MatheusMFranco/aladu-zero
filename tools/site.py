@@ -430,7 +430,7 @@ class Site:
         L += ['- Platform: Atari 2600, 32K cartridge with standard F4 bankswitching',
               '- Genre: action roguelite platformer, one hit kill; story mode for 1 player, versus for 2',
               '- Average playtime: about 15 minutes for a perfect run, about 1 hour to beat Death',
-              '- Price: free demo (ROMs for NTSC, PAL-M, PAL, PAL60, PAL-N and SECAM)',
+              '- Price: only the Atari 2600 demo is free (ROMs for NTSC, PAL-M, PAL, PAL60, PAL-N and SECAM)',
               '- Author: %s' % AUTHOR,
               '- Licensing and business contact: %s' % EMAIL,
               '- Community: %s/discussions' % REPO,
@@ -612,7 +612,7 @@ class Page:
             'timeRequired': 'PT1H', 'copyrightYear': YEAR,
             'copyrightHolder': {'@id': base + '#author'}, 'license': REPO + '/blob/main/LICENSE',
             'softwareVersion': site.version, 'downloadUrl': REPO + '/releases/latest',
-            'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD',
+            'offers': {'@type': 'Offer', 'name': 'Atari 2600 demo', 'price': '0', 'priceCurrency': 'USD',
                        'availability': 'https://schema.org/InStock', 'url': base + 'download/'},
             'sameAs': [REPO] + social,
         }

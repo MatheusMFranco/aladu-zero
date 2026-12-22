@@ -2,7 +2,7 @@
   "lang": {"name": "Čeština"},
   "meta": {
     "home_title": "Aladu Zero: duchařský roguelite pro Atari 2600",
-    "home_desc": "Aladu Zero je bezplatná homebrew hra pro Atari 2600: roguelite, kde stačí jeden zásah. Mlčenlivý pes s červenou šálou prochází pěti strašidelnými zónami, přebírá síly deseti duchů a utká se se Smrtí.",
+    "home_desc": "Aladu Zero je homebrew hra pro Atari 2600: roguelite, kde stačí jeden zásah. Mlčenlivý pes s červenou šálou prochází pěti strašidelnými zónami, přebírá síly deseti duchů a utká se se Smrtí.",
     "about_title": "O hře",
     "about_desc": "Příběh Aladu Zero, snímky obrazovky, jak hrát, pravidla a průměrná herní doba tohoto roguelite pro Atari 2600.",
     "ghosts_title": "Duchové",
@@ -159,7 +159,7 @@
   },
   "download": {
     "title": "Stáhnout demo",
-    "intro": "Demo je bezplatná edice Aladu Zero sestavená z otevřeného repozitáře.",
+    "intro": "Zdarma je jen demo pro Atari 2600. Je sestavené z otevřeného repozitáře.",
     "latest": "Nejnovější verze",
     "released": "vydáno {date}",
     "notes": "Poznámky k vydání",
@@ -191,7 +191,7 @@
   "faq": {
     "title": "Časté dotazy",
     "items": [
-      ["Je zdarma?", "Ano. Demo si můžete zdarma stáhnout, hrát a sdílet. Komerční edice je samostatný produkt a bezplatná licence se na ni nevztahuje; přečtěte si {license}."],
+      ["Je zdarma?", "Zdarma je jen demo pro Atari 2600: můžete si ho stáhnout, hrát a sdílet. Komerční edice je samostatný produkt a bezplatná licence se na ni nevztahuje; přečtěte si {license}."],
       ["Mohu udělat port, hack nebo fanouškovskou hru?", "Ano, pokud ji neprodáváte. Podrobnosti najdete, když si přečtete {license}."],
       ["Je hra v mém jazyce?", "Hra nemá skoro žádný text: jen dvě slova v nabídce a titulky. Tento web je ve 31 jazycích."],
       ["Sbírá tento web moje data?", "Ne. Nejsou tu cookies ani sledování. Stránka načítá engine Phaser z jsDelivr a z GitHubu čte veřejná data o vydáních a hlášeních."]

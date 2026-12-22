@@ -2,7 +2,7 @@
   "lang": {"name": "繁體中文"},
   "meta": {
     "home_title": "Aladu Zero：Atari 2600 幽靈 Roguelite 遊戲",
-    "home_desc": "Aladu Zero 是一款免費的 Atari 2600 自製遊戲，一擊即倒的 Roguelite。繫著紅圍巾的沉默小狗穿越五個鬧鬼區域，奪取十個幽靈的力量，直面死神。",
+    "home_desc": "Aladu Zero 是一款 Atari 2600 自製遊戲，一擊即倒的 Roguelite。繫著紅圍巾的沉默小狗穿越五個鬧鬼區域，奪取十個幽靈的力量，直面死神。",
     "about_title": "關於遊戲",
     "about_desc": "Aladu Zero 的故事、截圖、玩法、規則，以及這款 Atari 2600 Roguelite 的平均遊玩時間。",
     "ghosts_title": "幽靈",
@@ -159,7 +159,7 @@
   },
   "download": {
     "title": "下載試玩版",
-    "intro": "試玩版是 Aladu Zero 的免費版本，由公開儲存庫建置。",
+    "intro": "只有 Atari 2600 試玩版是免費的，由公開儲存庫建置。",
     "latest": "最新版本",
     "released": "發布於 {date}",
     "notes": "版本說明",
@@ -191,7 +191,7 @@
   "faq": {
     "title": "常見問題",
     "items": [
-      ["免費嗎？", "是的。試玩版可以免費下載、遊玩與分享。商業版是獨立產品，不適用免費的{license}。"],
+      ["免費嗎？", "只有 Atari 2600 試玩版可以免費下載、遊玩與分享。商業版是獨立產品，不適用免費的{license}。"],
       ["我可以製作移植版、修改版或同人遊戲嗎？", "可以，只要不販售。詳情請見{license}。"],
       ["遊戲支援我的語言嗎？", "遊戲中幾乎沒有文字：只有兩個選單字詞與製作人員名單。本站提供 31 種語言。"],
       ["本站會收集我的資料嗎？", "不會。沒有 Cookie，也沒有追蹤。頁面從 jsDelivr 載入 Phaser 引擎，並從 GitHub 讀取版本與 issue 的公開資料。"]

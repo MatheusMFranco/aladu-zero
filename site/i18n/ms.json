@@ -2,7 +2,7 @@
   "lang": {"name": "Bahasa Melayu"},
   "meta": {
     "home_title": "Aladu Zero: roguelite hantu untuk Atari 2600",
-    "home_desc": "Aladu Zero ialah permainan homebrew percuma untuk Atari 2600: roguelite yang satu pukulan sudah memadai. Seekor anjing pendiam berselendang merah merentas lima zon berhantu, mengambil kuasa sepuluh hantu dan berdepan dengan Maut.",
+    "home_desc": "Aladu Zero ialah permainan homebrew untuk Atari 2600: roguelite yang satu pukulan sudah memadai. Seekor anjing pendiam berselendang merah merentas lima zon berhantu, mengambil kuasa sepuluh hantu dan berdepan dengan Maut.",
     "about_title": "Tentang permainan",
     "about_desc": "Kisah Aladu Zero, tangkapan skrin, cara bermain, peraturan dan purata masa bermain roguelite Atari 2600 ini.",
     "ghosts_title": "Hantu-hantu",
@@ -159,7 +159,7 @@
   },
   "download": {
     "title": "Muat turun demo",
-    "intro": "Demo ialah edisi percuma Aladu Zero yang dibina daripada repositori terbuka.",
+    "intro": "Hanya demo Atari 2600 yang percuma. Demo ini dibina daripada repositori terbuka.",
     "latest": "Versi terkini",
     "released": "dikeluarkan {date}",
     "notes": "Nota keluaran",
@@ -191,7 +191,7 @@
   "faq": {
     "title": "Soalan lazim",
     "items": [
-      ["Adakah ia percuma?", "Ya. Demo ini percuma untuk dimuat turun, dimainkan dan dikongsi. Edisi komersial ialah produk berasingan dan tidak dilindungi oleh lesen percuma; baca {license}."],
+      ["Adakah ia percuma?", "Hanya demo Atari 2600 yang percuma untuk dimuat turun, dimainkan dan dikongsi. Edisi komersial ialah produk berasingan dan tidak dilindungi oleh lesen percuma; baca {license}."],
       ["Bolehkah saya membuat port, hack atau fangame?", "Boleh, asalkan anda tidak menjualnya. Butirannya ada dalam {license}."],
       ["Adakah permainan ini dalam bahasa saya?", "Permainan ini hampir tiada teks: hanya dua perkataan menu dan kredit. Laman ini tersedia dalam 31 bahasa."],
       ["Adakah laman ini mengumpul data saya?", "Tidak. Tiada kuki dan tiada penjejakan. Halaman ini memuatkan enjin Phaser dari jsDelivr dan membaca data awam keluaran dan isu dari GitHub."]

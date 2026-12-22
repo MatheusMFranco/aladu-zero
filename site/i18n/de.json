@@ -2,7 +2,7 @@
   "lang": {"name": "Deutsch"},
   "meta": {
     "home_title": "Aladu Zero: ein Geister-Roguelite für das Atari 2600",
-    "home_desc": "Aladu Zero ist ein kostenloses Homebrew-Spiel für das Atari 2600: ein Roguelite, in dem ein Treffer genügt. Ein stiller Hund mit rotem Schal durchquert fünf Spukzonen, nimmt die Kräfte von zehn Geistern an und stellt sich dem Tod.",
+    "home_desc": "Aladu Zero ist ein Homebrew-Spiel für das Atari 2600: ein Roguelite, in dem ein Treffer genügt. Ein stiller Hund mit rotem Schal durchquert fünf Spukzonen, nimmt die Kräfte von zehn Geistern an und stellt sich dem Tod.",
     "about_title": "Über das Spiel",
     "about_desc": "Die Geschichte von Aladu Zero, Screenshots, Spielanleitung, Regeln und die durchschnittliche Spielzeit dieses Atari-2600-Roguelites.",
     "ghosts_title": "Die Geister",
@@ -159,7 +159,7 @@
   },
   "download": {
     "title": "Demo herunterladen",
-    "intro": "Die Demo ist die kostenlose Ausgabe von Aladu Zero, gebaut aus dem offenen Repository.",
+    "intro": "Nur die Demo für das Atari 2600 ist kostenlos. Sie wird aus dem offenen Repository gebaut.",
     "latest": "Neueste Version",
     "released": "veröffentlicht am {date}",
     "notes": "Versionshinweise",
@@ -191,7 +191,7 @@
   "faq": {
     "title": "Häufige Fragen",
     "items": [
-      ["Ist es kostenlos?", "Ja. Die Demo kannst du kostenlos herunterladen, spielen und weitergeben. Die kommerzielle Ausgabe ist ein eigenes Produkt und fällt nicht unter die kostenlose {license}."],
+      ["Ist es kostenlos?", "Nur die Demo für das Atari 2600 ist kostenlos: Du kannst sie herunterladen, spielen und weitergeben. Die kommerzielle Ausgabe ist ein eigenes Produkt und fällt nicht unter die kostenlose {license}."],
       ["Darf ich einen Port, einen Hack oder ein Fangame machen?", "Ja, solange du es nicht verkaufst. Die Details stehen in der {license}."],
       ["Gibt es das Spiel in meiner Sprache?", "Das Spiel hat fast keinen Text: nur zwei Menüwörter und den Abspann. Diese Seite gibt es in 31 Sprachen."],
       ["Sammelt diese Seite meine Daten?", "Nein. Es gibt keine Cookies und kein Tracking. Die Seite lädt die Phaser-Engine von jsDelivr und liest öffentliche Versions- und Issue-Daten von GitHub."]

@@ -2,7 +2,7 @@
   "lang": {"name": "Suomi"},
   "meta": {
     "home_title": "Aladu Zero: aaveroguelite Atari 2600:lle",
-    "home_desc": "Aladu Zero on ilmainen homebrew-peli Atari 2600:lle: roguelite, jossa yksi osuma riittää. Hiljainen, punahuivinen koira kulkee viiden kummitusalueen halki, ottaa kymmenen aaveen voimat ja kohtaa Kuoleman.",
+    "home_desc": "Aladu Zero on homebrew-peli Atari 2600:lle: roguelite, jossa yksi osuma riittää. Hiljainen, punahuivinen koira kulkee viiden kummitusalueen halki, ottaa kymmenen aaveen voimat ja kohtaa Kuoleman.",
     "about_title": "Tietoa pelistä",
     "about_desc": "Aladu Zeron tarina, kuvakaappaukset, pelaamisen ohjeet, säännöt ja keskimääräinen peliaika tässä Atari 2600 -roguelitessa.",
     "ghosts_title": "Aaveet",
@@ -159,7 +159,7 @@
   },
   "download": {
     "title": "Lataa demo",
-    "intro": "Demo on Aladu Zeron ilmainen versio, joka on koottu avoimesta repositoriosta.",
+    "intro": "Vain Atari 2600 -demo on ilmainen. Se on koottu avoimesta repositoriosta.",
     "latest": "Uusin versio",
     "released": "julkaistu {date}",
     "notes": "Julkaisutiedot",
@@ -191,7 +191,7 @@
   "faq": {
     "title": "Usein kysytyt kysymykset",
     "items": [
-      ["Onko se ilmainen?", "On. Demon saa ladata, pelata ja jakaa ilmaiseksi. Kaupallinen versio on erillinen tuote, eikä ilmainen lisenssi koske sitä; lue lisää {license}."],
+      ["Onko se ilmainen?", "Vain Atari 2600 -demo on ilmainen: sen saa ladata, pelata ja jakaa. Kaupallinen versio on erillinen tuote, eikä ilmainen lisenssi koske sitä; lue lisää {license}."],
       ["Saanko tehdä portin, hackin tai fanipelin?", "Saat, kunhan et myy sitä. Lue lisää {license}."],
       ["Onko peli minun kielelläni?", "Pelissä ei ole juuri lainkaan tekstiä: vain kaksi valikkosanaa ja lopputekstit. Tämä sivusto on saatavilla 31 kielellä."],
       ["Kerääkö sivusto tietojani?", "Ei. Evästeitä ja seurantaa ei ole. Sivu lataa Phaser-moottorin jsDelivristä ja lukee GitHubista julkiset tiedot julkaisuista ja issueista."]

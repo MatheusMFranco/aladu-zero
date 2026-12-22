@@ -2,7 +2,7 @@
   "lang": {"name": "Italiano"},
   "meta": {
     "home_title": "Aladu Zero: un roguelite di fantasmi per Atari 2600",
-    "home_desc": "Aladu Zero è un gioco homebrew gratuito per Atari 2600: un roguelite in cui basta un colpo per cadere, dove un cane silenzioso con la sciarpa rossa attraversa cinque zone infestate, prende i poteri di dieci fantasmi e affronta la Morte.",
+    "home_desc": "Aladu Zero è un gioco homebrew per Atari 2600: un roguelite in cui basta un colpo per cadere, dove un cane silenzioso con la sciarpa rossa attraversa cinque zone infestate, prende i poteri di dieci fantasmi e affronta la Morte.",
     "about_title": "Il gioco",
     "about_desc": "La storia di Aladu Zero, screenshot, come si gioca, le regole e la durata media di questo roguelite per Atari 2600.",
     "ghosts_title": "I fantasmi",
@@ -159,7 +159,7 @@
   },
   "download": {
     "title": "Scarica la demo",
-    "intro": "La demo è l’edizione gratuita di Aladu Zero, compilata dal repository aperto.",
+    "intro": "Solo la demo per Atari 2600 è gratuita. È compilata dal repository aperto.",
     "latest": "Ultima versione",
     "released": "pubblicata il {date}",
     "notes": "Note di rilascio",
@@ -191,7 +191,7 @@
   "faq": {
     "title": "Domande frequenti",
     "items": [
-      ["È gratis?", "Sì. La demo si può scaricare, giocare e condividere gratis. L’edizione commerciale è un prodotto a parte e non rientra nella {license} gratuita."],
+      ["È gratis?", "Solo la demo per Atari 2600 si può scaricare, giocare e condividere gratis. L’edizione commerciale è un prodotto a parte e non rientra nella {license} gratuita."],
       ["Posso fare un port, un hack o un fangame?", "Sì, purché tu non lo venda. I dettagli sono nella {license}."],
       ["Il gioco è nella mia lingua?", "Il gioco non ha quasi testo: solo due parole di menu e i titoli di coda. Questo sito è in 31 lingue."],
       ["Questo sito raccoglie i miei dati?", "No. Non ci sono cookie né tracciamento. La pagina carica il motore Phaser da jsDelivr e legge da GitHub i dati pubblici di versioni e issue."]

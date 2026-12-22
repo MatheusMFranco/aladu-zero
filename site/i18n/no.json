@@ -2,7 +2,7 @@
   "lang": {"name": "Norsk"},
   "meta": {
     "home_title": "Aladu Zero: en spøkelses-roguelite for Atari 2600",
-    "home_desc": "Aladu Zero er et gratis homebrew-spill for Atari 2600: en roguelite der ett slag er nok. En taus hund med rødt skjerf krysser fem hjemsøkte soner, tar kreftene til ti spøkelser og møter Døden.",
+    "home_desc": "Aladu Zero er et homebrew-spill for Atari 2600: en roguelite der ett slag er nok. En taus hund med rødt skjerf krysser fem hjemsøkte soner, tar kreftene til ti spøkelser og møter Døden.",
     "about_title": "Om spillet",
     "about_desc": "Historien om Aladu Zero, skjermbilder, hvordan du spiller, reglene og den gjennomsnittlige spilletiden i denne Atari 2600-roguelite-en.",
     "ghosts_title": "Spøkelsene",
@@ -159,7 +159,7 @@
   },
   "download": {
     "title": "Last ned demoen",
-    "intro": "Demoen er gratisutgaven av Aladu Zero, bygget fra det åpne repoet.",
+    "intro": "Bare demoen for Atari 2600 er gratis. Den er bygget fra det åpne repoet.",
     "latest": "Nyeste versjon",
     "released": "utgitt {date}",
     "notes": "Versjonsnotater",
@@ -191,7 +191,7 @@
   "faq": {
     "title": "Ofte stilte spørsmål",
     "items": [
-      ["Er det gratis?", "Ja. Demoen er gratis å laste ned, spille og dele. Den kommersielle utgaven er et eget produkt og dekkes ikke av {license}."],
+      ["Er det gratis?", "Bare demoen for Atari 2600 er gratis å laste ned, spille og dele. Den kommersielle utgaven er et eget produkt og dekkes ikke av {license}."],
       ["Kan jeg lage en port, et hack eller et fanspill?", "Ja, så lenge du ikke selger det. Detaljene står i {license}."],
       ["Finnes spillet på mitt språk?", "Spillet har nesten ingen tekst: bare to menyord og rulleteksten. Dette nettstedet finnes på 31 språk."],
       ["Samler nettstedet inn dataene mine?", "Nei. Det finnes ingen informasjonskapsler og ingen sporing. Siden laster Phaser-motoren fra jsDelivr og leser offentlige data om utgivelser og issues fra GitHub."]

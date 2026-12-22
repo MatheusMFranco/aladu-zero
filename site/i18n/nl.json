@@ -2,7 +2,7 @@
   "lang": {"name": "Nederlands"},
   "meta": {
     "home_title": "Aladu Zero: een spoken-roguelite voor de Atari 2600",
-    "home_desc": "Aladu Zero is een gratis homebrewgame voor de Atari 2600: een roguelite waarin één klap genoeg is. Een stille hond met een rode sjaal trekt door vijf spookgebieden, neemt de krachten van tien geesten over en neemt het op tegen de Dood.",
+    "home_desc": "Aladu Zero is een homebrewgame voor de Atari 2600: een roguelite waarin één klap genoeg is. Een stille hond met een rode sjaal trekt door vijf spookgebieden, neemt de krachten van tien geesten over en neemt het op tegen de Dood.",
     "about_title": "Over de game",
     "about_desc": "Het verhaal van Aladu Zero, screenshots, hoe je speelt, de regels en de gemiddelde speelduur van deze Atari 2600-roguelite.",
     "ghosts_title": "De geesten",
@@ -159,7 +159,7 @@
   },
   "download": {
     "title": "Download de demo",
-    "intro": "De demo is de gratis editie van Aladu Zero, gebouwd uit de open repository.",
+    "intro": "Alleen de demo voor de Atari 2600 is gratis. Hij is gebouwd uit de open repository.",
     "latest": "Nieuwste versie",
     "released": "uitgebracht op {date}",
     "notes": "Release-opmerkingen",
@@ -191,7 +191,7 @@
   "faq": {
     "title": "Veelgestelde vragen",
     "items": [
-      ["Is het gratis?", "Ja. De demo is gratis te downloaden, te spelen en te delen. De commerciële editie is een apart product en valt niet onder de gratis {license}."],
+      ["Is het gratis?", "Alleen de demo voor de Atari 2600 is gratis te downloaden, te spelen en te delen. De commerciële editie is een apart product en valt niet onder de gratis {license}."],
       ["Mag ik een port, een hack of een fangame maken?", "Ja, zolang je hem niet verkoopt. De details staan in de {license}."],
       ["Is de game in mijn taal?", "De game heeft bijna geen tekst: alleen twee menuwoorden en de aftiteling. Deze site is er in 31 talen."],
       ["Verzamelt deze site mijn gegevens?", "Nee. Er zijn geen cookies en er is geen tracking. De pagina laadt de Phaser-engine via jsDelivr en leest openbare release- en issuegegevens van GitHub."]
