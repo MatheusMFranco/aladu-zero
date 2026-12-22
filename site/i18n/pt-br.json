@@ -1,0 +1,273 @@
+{
+  "lang": {"name": "Português (Brasil)"},
+  "meta": {
+    "home_title": "Aladu Zero: um roguelite de fantasmas para Atari 2600",
+    "home_desc": "Aladu Zero é um jogo homebrew gratuito para Atari 2600: um roguelite em que um golpe basta para cair, e um cão silencioso de cachecol vermelho cruza cinco zonas assombradas, toma os poderes de dez fantasmas e enfrenta a Morte.",
+    "about_title": "Sobre o jogo",
+    "about_desc": "A história de Aladu Zero, capturas de tela, como jogar, as regras e o tempo médio de jogo deste roguelite para Atari 2600.",
+    "ghosts_title": "Os fantasmas",
+    "ghosts_desc": "Conheça os dez fantasmas guardiões de Aladu Zero e o poder que cada um dá, as almas penadas das zonas e a Morte, a chefe final.",
+    "download_title": "Baixe a demo",
+    "download_desc": "Baixe a demo gratuita de Aladu Zero para Atari 2600: ROMs para NTSC, PAL-M, PAL, PAL60, PAL-N e SECAM, para emuladores e consoles reais.",
+    "faq_title": "Perguntas frequentes",
+    "faq_desc": "Respostas sobre Aladu Zero: preço, projetos de fãs, idiomas e privacidade.",
+    "changelog_title": "Últimas alterações",
+    "changelog_desc": "Todas as versões de Aladu Zero e o que mudou em cada uma.",
+    "troubleshooting_title": "Solução de problemas",
+    "troubleshooting_desc": "Soluções para problemas comuns de Aladu Zero em emuladores e consoles reais, e as issues que os jogadores relataram no GitHub.",
+    "bug_title": "Relatar um bug",
+    "bug_desc": "Achou um bug em Aladu Zero? Descreva aqui e abra uma issue no GitHub com os detalhes já preenchidos.",
+    "contact_title": "Contato",
+    "contact_desc": "Contato para licenciamento e negócios de Aladu Zero, e a comunidade de jogadores no GitHub Discussions."
+  },
+  "nav": {
+    "home": "Início",
+    "about": "Sobre",
+    "ghosts": "Fantasmas",
+    "download": "Download",
+    "changelog": "Mudanças",
+    "faq": "FAQ",
+    "troubleshooting": "Ajuda",
+    "bug": "Relatar bug",
+    "contact": "Contato",
+    "community": "Comunidade",
+    "wiki": "Wiki"
+  },
+  "links": {
+    "license": "licença",
+    "bug": "página de relato de bugs"
+  },
+  "ui": {
+    "skip": "Pular para o conteúdo",
+    "language": "Idioma",
+    "read_in": "Ler este site em português",
+    "close": "Fechar",
+    "menu": "Menu principal",
+    "game_label": "Aladu caminha entre os portais do menu",
+    "hint_keys": "[← →] andar · [↑] pular · [↓] entrar no portal · [Espaço] atacar · ou clique num portal",
+    "hint_touch": "Toque num portal para entrar",
+    "loading": "Carregando…",
+    "unreleased": "Em desenvolvimento",
+    "logo_alt": "O logo de Aladu Zero numa tela de TV CRT",
+    "og_alt": "Aladu, um cão preto de cachecol vermelho, diante de uma lua vermelha, cercado por dez fantasmas"
+  },
+  "home": {
+    "eyebrow": "Atari 2600 · Roguelite · 1 ou 2 jogadores",
+    "title": "Cruze o oeste assombrado. Tome o poder de dez fantasmas. Derrote a Morte.",
+    "text": "Aladu, um cão silencioso de cachecol vermelho, viaja para o oeste rumo ao pôr do sol para chegar a Umbral, a terra dos mortos.",
+    "cta_download": "Baixe a demo gratuita",
+    "cta_ghosts": "Conheça os fantasmas",
+    "features_title": "O que espera por você",
+    "features": [
+      {"t": "Um golpe, sempre justo", "d": "Qualquer dano transforma Aladu em areia, mas todo ataque é anunciado, e três segundos depois você está de volta à estrada."},
+      {"t": "Dez poderes fantasmas", "d": "Cada guardião derrotado vira um novo cachecol: voo, andar no teto, atravessar paredes, investida, raios e muito mais."},
+      {"t": "Um mapa novo a cada partida", "d": "Cinco zonas com clima, almas penadas e segredos próprios, montadas de novo sempre que você começa."},
+      {"t": "Versus para dois", "d": "Dois jogadores sobem uma torre, capturam fantasmas e usam os poderes um contra o outro."}
+    ],
+    "made_title": "Feito para o console de verdade",
+    "made_text": "Aladu Zero roda num Atari 2600 sem modificações, com seus 128 bytes de RAM, e em qualquer emulador de Atari 2600."
+  },
+  "about": {
+    "title": "Sobre o jogo",
+    "story_title": "A história",
+    "story": [
+      "Aladu é um cão silencioso de cachecol vermelho. Ele viaja para o oeste, rumo ao pôr do sol, para chegar a Umbral, a terra dos mortos, e enfrentar a própria Morte.",
+      "Dez fantasmas guardiões bloqueiam a estrada. Cada um que ele derrota deixa seu poder no Relicário."
+    ],
+    "zones": "Cinco zonas separam Aladu de Umbral: o Bambuzal, o Templo, o Cemitério, as Cavernas e a Montanha. Cada uma tem o seu clima, as suas almas penadas e um santuário escondido atrás de uma parede falsa.",
+    "shots_title": "Capturas de tela",
+    "shots": {
+      "guardian": "Luta contra um guardião.",
+      "powers": "Os poderes fantasmas e o ataque supremo.",
+      "versus": "Versus: dois jogadores lutam numa torre."
+    },
+    "howto_title": "Como jogar",
+    "howto_intro": "Você precisa de um joystick com um botão. Tudo além de andar, pular e atacar é um gesto: toques rápidos na alavanca, com até 0,2 segundo entre eles.",
+    "controls": [
+      ["← →", "Andar"],
+      ["↑", "Pular"],
+      ["↑↑", "Pulo duplo"],
+      ["↓", "Agachar"],
+      ["↑ ↓", "Subir e descer escadas"],
+      ["Botão", "Atacar com a espada, ou usar o poder do cachecol atual"],
+      ["Botão segurado, parado", "Chakra: recarrega a barra espiritual"],
+      ["↓↓ no chão", "Alternar entre a espada e os cachecóis conquistados"],
+      ["←← · →→", "Investida, depois de derrotar o Oni"],
+      ["←←← · →→→", "Impulso, depois de derrotar o Raijū"],
+      ["↑↑↑", "Voar, depois de derrotar o Anjo"],
+      ["↓ + Botão, barra cheia", "Ataque supremo, depois de derrotar os dez fantasmas"]
+    ],
+    "moves": {
+      "title": "O poder de cada fantasma",
+      "pause": "Pausar animações",
+      "play": "Tocar animações"
+    },
+    "rules_title": "As regras",
+    "rules": [
+      "Um golpe e Aladu cai. Três segundos depois ele está de volta ao santuário inicial, sem menus no meio.",
+      "Os poderes ficam no Relicário entre as partidas enquanto o console estiver ligado, e guardiões derrotados não voltam.",
+      "Todo poder gasta a barra espiritual. A espada é de graça.",
+      "Todo ataque inimigo é anunciado por uma pose, um brilho e um som."
+    ],
+    "versus_title": "Modo versus",
+    "versus": "Dois jogadores, dois joysticks, uma torre. Suba, capture os fantasmas que aparecem na arena e use os poderes um contra o outro. Cada jogador tem seis vidas.",
+    "time_title": "Tempo médio de jogo",
+    "time": [
+      ["Cerca de 15 minutos", "numa partida perfeita"],
+      ["Cerca de 1 hora", "para derrotar a Morte, contando mortes e aprendizado"]
+    ],
+    "time_note": "Uma partida dura poucos minutos, então o jogo cabe num intervalo curto."
+  },
+  "ghosts": {
+    "title": "Os fantasmas",
+    "intro": "Dez fantasmas guardiões bloqueiam a estrada para Umbral, dois em cada zona, e a ordem muda a cada partida. Cada um luta com o próprio poder. Derrote-o e o fantasma dele surge da areia: toque nele, e aquele poder vira um novo cachecol para Aladu.",
+    "fights": "Como luta",
+    "power": "O que Aladu ganha",
+    "scarf": "Cachecol",
+    "lives": "Vidas",
+    "colors": {
+      "red": "vermelho", "white": "branco", "cyan": "ciano", "purple": "roxo", "brown": "marrom", "pink": "rosa",
+      "blue": "azul", "orange": "laranja", "green": "verde", "ice": "azul-gelo", "yellow": "amarelo"
+    },
+    "list": {
+      "angel": {"name": "Anjo", "fights": "Voa alto, mantém distância e atira.", "power": "Voo. Com o cachecol branco Aladu voa livremente, e ↑↑↑ o faz voar com qualquer cachecol."},
+      "wraith": {"name": "Espectro", "fights": "Some e reaparece atrás de você.", "power": "Inversão da gravidade. Aladu anda no teto, em qualquer sala."},
+      "phantom": {"name": "Vulto", "fights": "Pisca enquanto anda e depois avança.", "power": "Uma aura que atravessa paredes. Segurar ↓ também atravessa plataformas."},
+      "poltergeist": {"name": "Poltergeist", "fights": "Arremessa objetos em arco.", "power": "Objetos sólidos que param no ar, para subir neles. A telecinese faz a espada rebater os tiros."},
+      "banshee": {"name": "Banshee", "fights": "Um grito rápido.", "power": "Uma aura em anel que apaga tiros e afasta os inimigos. A espada também apaga tiros."},
+      "oni": {"name": "Oni", "fights": "Avança numa investida.", "power": "A investida, também com ←← ou →→. Aladu consegue até segurar as plataformas yokai que o esmagariam."},
+      "demon": {"name": "Demônio", "fights": "Lança bolas de fogo de longe.", "power": "Um tiro de longo alcance que cruza a tela. Com a barra cheia, Aladu corre mais rápido."},
+      "yokai": {"name": "Yokai", "fights": "Chama raios na sua coluna.", "power": "Raios na coluna do inimigo. Os avisos dos inimigos também duram mais."},
+      "hantu": {"name": "Hantu", "fights": "Manda um espinho correndo pelo chão. Pule!", "power": "Um espinho de pedra que brota do chão. A investida inteira fica invulnerável."},
+      "raiju": {"name": "Raijū", "fights": "Dispara de um lado ao outro da arena.", "power": "O impulso: Aladu dispara para o outro lado da tela, através das paredes, também com ←←← ou →→→."}
+    },
+    "death_title": "A Morte",
+    "death": "A chefe final espera em Umbral. Ela tem nove vidas em três fases de três, e cada fase traz novas investidas, bolas de fogo e mergulhos. Ela mantém distância, reaparece do outro lado da arena e fica intangível depois de cada golpe.",
+    "ult_title": "O ataque supremo",
+    "ult": "Com os dez fantasmas no Relicário e a barra cheia, ↓ + Botão inverte as cores por meio segundo e destrói o inimigo na tela. Um guardião, ou a Morte, perde uma vida.",
+    "spirits_title": "Almas penadas",
+    "spirits_intro": "Entre os guardiões, as zonas são assombradas por almas penadas do folclore brasileiro. Algumas salas não têm nenhuma: ali o perigo são yokai disfarçados de plataformas.",
+    "kinds": {"chaser": "Perseguidor", "hopper": "Saltador", "keeper": "Atirador"},
+    "spirits": {
+      "hitodama": {"name": "Curacanga", "d": "Uma bola de fogo com uma cabeça amaldiçoada dentro. Ela se aproxima e avança."},
+      "kasa": {"name": "Saci", "d": "Um travesso de uma perna só que vem pulando até você."},
+      "gaki": {"name": "Corpo-Seco", "d": "Uma alma ressecada que nem o céu nem o inferno quis. Mantém distância e atira."},
+      "onryo": {"name": "Mapinguari", "d": "Um gigante peludo de um olho só que caça você."},
+      "chochin": {"name": "Cuia", "d": "Uma alma amaldiçoada de cabeça enorme que salta em você."},
+      "ittan": {"name": "Suindara", "d": "A coruja do grito de pano rasgado, que anuncia a morte. Atira de longe."}
+    }
+  },
+  "download": {
+    "title": "Baixe a demo",
+    "intro": "A demo é a edição gratuita de Aladu Zero, gerada a partir do repositório aberto.",
+    "latest": "Versão mais recente",
+    "released": "lançada em {date}",
+    "notes": "Notas da versão",
+    "pick_title": "Escolha o padrão da sua TV",
+    "pick_intro": "Cada versão tem uma ROM por padrão de TV. Na dúvida? Escolha NTSC: todo emulador roda. Para uma TV de verdade no Brasil, escolha PAL-M.",
+    "col_version": "Versão",
+    "col_where": "Onde",
+    "col_file": "Arquivo",
+    "tv": {
+      "NTSC": "EUA, Canadá, México, Japão e a maioria dos emuladores",
+      "PAL-M": "Brasil (é a ROM NTSC)",
+      "PAL": "Europa, Austrália e outros países PAL",
+      "PAL60": "Consoles e TVs PAL que aceitam 60 Hz",
+      "PAL-N": "Argentina, Paraguai e Uruguai",
+      "SECAM": "França e outros países SECAM"
+    },
+    "button": "Baixar",
+    "all": "Todas as versões no GitHub",
+    "none": "Nenhuma versão foi lançada ainda. Ela aparece aqui assim que for publicada.",
+    "error": "Não deu para acessar o GitHub agora. Os botões abrem a página de versões.",
+    "steps_title": "Como jogar a ROM",
+    "steps": [
+      "Baixe o .zip do padrão da sua TV e descompacte.",
+      "Abra o arquivo .bin num emulador de Atari 2600 no computador ou no celular.",
+      "Num Atari 2600 ou 7800 de verdade, copie o .bin para um cartucho flash."
+    ],
+    "source": "Prefere compilar você mesmo? O código-fonte e os passos de build estão no {github}."
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      ["É gratuito?", "Sim. A demo é gratuita para baixar, jogar e compartilhar. A edição comercial é um produto separado e não está coberta pela {license} gratuita."],
+      ["Posso fazer um port, um hack ou um fangame?", "Sim, desde que você não venda. Os detalhes estão na {license}."],
+      ["O jogo está no meu idioma?", "O jogo quase não tem texto: só duas palavras de menu e os créditos. Este site está em 31 idiomas."],
+      ["Este site coleta meus dados?", "Não. Não há cookies nem rastreamento. A página carrega o motor Phaser pelo jsDelivr e lê do GitHub os dados públicos de versões e issues."]
+    ]
+  },
+  "changelog": {
+    "title": "Últimas alterações",
+    "intro": "Todas as versões de Aladu Zero e o que mudou. As notas são escritas em inglês, como no repositório.",
+    "full": "Changelog completo no GitHub"
+  },
+  "troubleshooting": {
+    "title": "Solução de problemas",
+    "items": [
+      ["A imagem rola ou as cores estão erradas", "A ROM não combina com o padrão da sua TV. Alguns emuladores leem o padrão pelo nome do arquivo; em outros, escolha nas configurações. {pick}"],
+      ["O joystick não faz nada", "No emulador, associe o teclado ou o controle ao joystick esquerdo para o jogador 1 e ao joystick direito para o jogador 2."],
+      ["Um gesto não funciona", "Os toques precisam ser rápidos. Alguns movimentos só funcionam depois de derrotar o fantasma deles. {howto}"],
+      ["O jogo não inicia no meu cartucho flash", "Aladu Zero usa um cartucho de 32K com bankswitching F4 padrão. Verifique se o seu cartucho é compatível e se o arquivo mantém a extensão .bin."],
+      ["O jogo parece mais lento", "As versões PAL, PAL-N e SECAM rodam a 50 quadros por segundo, como essas TVs. Numa tela de 60 Hz, escolha NTSC ou PAL60."]
+    ],
+    "reported_title": "Relatado pelos jogadores",
+    "reported_intro": "Issues abertas no GitHub. As fechadas foram corrigidas ou respondidas.",
+    "open": "Aberta",
+    "closed": "Fechada",
+    "updated": "atualizada em {date}",
+    "none": "Nenhuma issue relatada ainda.",
+    "error": "Não foi possível carregar as issues agora.",
+    "all": "Todas as issues no GitHub",
+    "still": "Ainda travado? Use a {bug} ou pergunte à comunidade no {discussions}."
+  },
+  "bug": {
+    "title": "Relatar um bug",
+    "intro": "Achou um bug? Conte o que aconteceu. O botão abre uma nova issue no GitHub com este formulário já preenchido: revise e envie.",
+    "f_title": "Título curto",
+    "f_title_ph": "Exemplo: Aladu atravessa o chão nas Cavernas",
+    "f_what": "O que aconteceu?",
+    "f_what_ph": "O que você viu, e o que esperava ver?",
+    "f_steps": "Como fazer acontecer de novo?",
+    "f_steps_ph": "1. Comece o modo história\n2. …",
+    "f_version": "Versão do jogo",
+    "f_tv": "Padrão de TV",
+    "f_tv_unknown": "Não sei",
+    "f_platform": "Onde você jogou?",
+    "f_platform_ph": "Exemplo: nome e versão do emulador, ou um Atari 2600 real com cartucho flash",
+    "note": "Você precisa de uma conta gratuita no GitHub. O relato é público, então não inclua dados pessoais. No GitHub você pode anexar capturas de tela e vídeos.",
+    "any_lang": "Você pode escrever em qualquer idioma.",
+    "submit": "Continuar no GitHub",
+    "other": "Não tem certeza de que é um bug? Pergunte à comunidade no {discussions}."
+  },
+  "contact": {
+    "title": "Contato",
+    "business_title": "Licenciamento e negócios",
+    "business": "Para licenciamento, publicação, edições físicas, imprensa e outros assuntos comerciais, escreva para {email}.",
+    "community_title": "Comunidade",
+    "community": "Dúvidas, ideias, fan art e projetos de fãs: participe da conversa no {discussions}.",
+    "social_title": "Siga o Aladu",
+    "social": "Novidades e vídeos da estrada para o oeste."
+  },
+  "nojs": {
+    "title": "Aladu está esperando o JavaScript",
+    "text": "Esta página precisa de JavaScript para funcionar. Ative e venha jogar: você não vai se arrepender.",
+    "hint": "Nas configurações do navegador, procure por JavaScript e permita neste site. Depois, recarregue a página.",
+    "reload": "Recarregar a página"
+  },
+  "footer": {
+    "motion": "Transição de página",
+    "motion_full": "Completa",
+    "motion_calm": "Calma",
+    "languages": "Idiomas",
+    "copyright": "© {year} Matheus de Franco. Aladu, seus personagens e sua arte são obras de Matheus de Franco.",
+    "license": "Licença",
+    "source": "Código-fonte",
+    "trademark": "Atari e Atari 2600 são marcas registradas da Atari Interactive, Inc. Aladu Zero é um jogo homebrew independente, sem vínculo com a Atari."
+  },
+  "notfound": {
+    "title": "Perdido em Umbral",
+    "text": "Esta página virou areia. Caminhe até um dos portais acima, ou volte ao início.",
+    "home": "Voltar ao início"
+  }
+}

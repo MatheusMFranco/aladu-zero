@@ -1,0 +1,273 @@
+{
+  "lang": {"name": "Nederlands"},
+  "meta": {
+    "home_title": "Aladu Zero: een spoken-roguelite voor de Atari 2600",
+    "home_desc": "Aladu Zero is een gratis homebrewgame voor de Atari 2600: een roguelite waarin één klap genoeg is. Een stille hond met een rode sjaal trekt door vijf spookgebieden, neemt de krachten van tien geesten over en neemt het op tegen de Dood.",
+    "about_title": "Over de game",
+    "about_desc": "Het verhaal van Aladu Zero, screenshots, hoe je speelt, de regels en de gemiddelde speelduur van deze Atari 2600-roguelite.",
+    "ghosts_title": "De geesten",
+    "ghosts_desc": "Maak kennis met de tien wachtergeesten van Aladu Zero en de kracht die elk geeft, de dwalende geesten van de gebieden en de Dood, de eindbaas.",
+    "download_title": "Download de demo",
+    "download_desc": "Download de gratis demo van Aladu Zero voor de Atari 2600: ROM's voor NTSC, PAL-M, PAL, PAL60, PAL-N en SECAM, voor emulators en echte consoles.",
+    "faq_title": "Veelgestelde vragen",
+    "faq_desc": "Antwoorden over Aladu Zero: prijs, fanprojecten, talen en privacy.",
+    "changelog_title": "Laatste wijzigingen",
+    "changelog_desc": "Alle versies van Aladu Zero en wat er in elke versie veranderde.",
+    "troubleshooting_title": "Probleemoplossing",
+    "troubleshooting_desc": "Oplossingen voor veelvoorkomende problemen met Aladu Zero in emulators en op echte consoles, plus de issues die spelers op GitHub meldden.",
+    "bug_title": "Meld een bug",
+    "bug_desc": "Een bug gevonden in Aladu Zero? Beschrijf hem hier en open een GitHub-issue met de gegevens al ingevuld.",
+    "contact_title": "Contact",
+    "contact_desc": "Contact voor licenties en zakelijke vragen over Aladu Zero, en de spelerscommunity op GitHub Discussions."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "Over",
+    "ghosts": "Geesten",
+    "download": "Download",
+    "changelog": "Wijzigingen",
+    "faq": "FAQ",
+    "troubleshooting": "Hulp",
+    "bug": "Bug melden",
+    "contact": "Contact",
+    "community": "Community",
+    "wiki": "Wiki"
+  },
+  "links": {
+    "license": "licentie",
+    "bug": "pagina voor bugmeldingen"
+  },
+  "ui": {
+    "skip": "Naar de inhoud",
+    "language": "Taal",
+    "read_in": "Lees deze site in het Nederlands",
+    "close": "Sluiten",
+    "menu": "Hoofdmenu",
+    "game_label": "Aladu loopt tussen de menupoorten",
+    "hint_keys": "[← →] lopen · [↑] springen · [↓] een poort in · [Spatie] slaan · of klik op een poort",
+    "hint_touch": "Tik op een poort om binnen te gaan",
+    "loading": "Laden…",
+    "unreleased": "In ontwikkeling",
+    "logo_alt": "Het logo van Aladu Zero op een beeldbuisscherm",
+    "og_alt": "Aladu, een zwarte hond met een rode sjaal, voor een rode maan, omringd door tien geesten"
+  },
+  "home": {
+    "eyebrow": "Atari 2600 · Roguelite · 1 of 2 spelers",
+    "title": "Trek door het spookachtige westen. Neem de kracht van tien geesten. Versla de Dood.",
+    "text": "Aladu, een stille hond met een rode sjaal, reist naar het westen, de zonsondergang tegemoet, om Umbral te bereiken, het land van de doden.",
+    "cta_download": "Download de gratis demo",
+    "cta_ghosts": "Ontmoet de geesten",
+    "features_title": "Wat je te wachten staat",
+    "features": [
+      {"t": "Eén klap, altijd eerlijk", "d": "Elke treffer verandert Aladu in zand, maar elke aanval wordt aangekondigd, en drie seconden later sta je weer op de weg."},
+      {"t": "Tien geestkrachten", "d": "Elke verslagen wachter wordt een nieuwe sjaal: vliegen, over het plafond lopen, door muren gaan, een uitval, bliksem en meer."},
+      {"t": "Elke run een nieuwe kaart", "d": "Vijf gebieden met hun eigen weer, geesten en geheimen, telkens opnieuw opgebouwd als je begint."},
+      {"t": "Versus met z'n tweeën", "d": "Twee spelers beklimmen een toren, vangen geesten en gebruiken hun krachten tegen elkaar."}
+    ],
+    "made_title": "Gemaakt voor de echte console",
+    "made_text": "Aladu Zero draait op een onaangepaste Atari 2600 met zijn 128 bytes RAM, en in elke Atari 2600-emulator."
+  },
+  "about": {
+    "title": "Over de game",
+    "story_title": "Het verhaal",
+    "story": [
+      "Aladu is een stille hond met een rode sjaal. Hij reist naar het westen, de zonsondergang tegemoet, om Umbral te bereiken, het land van de doden, en de Dood zelf te trotseren.",
+      "Tien wachtergeesten versperren de weg. Elke geest die hij verslaat, laat zijn kracht achter in het Reliekschrijn."
+    ],
+    "zones": "Vijf gebieden liggen tussen Aladu en Umbral: het Bamboebos, de Tempel, het Kerkhof, de Grotten en de Berg. Elk heeft zijn eigen weer, zijn eigen geesten en een verborgen heiligdom achter een nepmuur.",
+    "shots_title": "Screenshots",
+    "shots": {
+      "guardian": "Een gevecht met een wachter.",
+      "powers": "De geestkrachten en de ultieme aanval.",
+      "versus": "Versus: twee spelers vechten op een toren."
+    },
+    "howto_title": "Zo speel je",
+    "howto_intro": "Je hebt één joystick met één knop nodig. Alles behalve lopen, springen en slaan is een gebaar: snelle tikken op de stick, hooguit 0,2 seconde na elkaar.",
+    "controls": [
+      ["← →", "Lopen"],
+      ["↑", "Springen"],
+      ["↑↑", "Dubbele sprong"],
+      ["↓", "Bukken"],
+      ["↑ ↓", "Ladders op en af klimmen"],
+      ["Knop", "Slaan met het zwaard, of de kracht van de huidige sjaal gebruiken"],
+      ["Knop ingedrukt, stilstaand", "Chakra: vult de geestbalk bij"],
+      ["↓↓ op de grond", "Wisselen tussen het zwaard en de gewonnen sjaals"],
+      ["←← · →→", "Uitval, nadat je de Oni hebt verslagen"],
+      ["←←← · →→→", "Boost, nadat je de Raijū hebt verslagen"],
+      ["↑↑↑", "Vliegen, nadat je de Engel hebt verslagen"],
+      ["↓ + Knop, volle balk", "Ultieme aanval, nadat je alle tien de geesten hebt verslagen"]
+    ],
+    "moves": {
+      "title": "De kracht van elke geest",
+      "pause": "Animaties pauzeren",
+      "play": "Animaties afspelen"
+    },
+    "rules_title": "De regels",
+    "rules": [
+      "Eén klap en Aladu valt. Drie seconden later is hij terug in het startheiligdom, zonder menu's ertussen.",
+      "Krachten blijven tussen runs in het Reliekschrijn zolang de console aan blijft, en verslagen wachters komen niet terug.",
+      "Elke kracht kost geestbalk. Het zwaard is gratis.",
+      "Elke vijandelijke aanval wordt aangekondigd met een pose, een flits en een geluid."
+    ],
+    "versus_title": "Versusmodus",
+    "versus": "Twee spelers, twee joysticks, één toren. Klim omhoog, vang de geesten die in de arena verschijnen en gebruik hun krachten tegen elkaar. Elke speler heeft zes levens.",
+    "time_title": "Gemiddelde speelduur",
+    "time": [
+      ["Ongeveer 15 minuten", "voor een perfecte run"],
+      ["Ongeveer 1 uur", "om de Dood te verslaan, met doodgaan en leren erbij"]
+    ],
+    "time_note": "Een run duurt maar een paar minuten, dus de game past in een korte pauze."
+  },
+  "ghosts": {
+    "title": "De geesten",
+    "intro": "Tien wachtergeesten versperren de weg naar Umbral, twee in elk gebied, en hun volgorde verandert elke run. Elke geest vecht met zijn eigen kracht. Versla hem en zijn geest rijst op uit het zand: raak hem aan, en die kracht wordt een nieuwe sjaal voor Aladu.",
+    "fights": "Hoe hij vecht",
+    "power": "Wat Aladu krijgt",
+    "scarf": "Sjaal",
+    "lives": "Levens",
+    "colors": {
+      "red": "rood", "white": "wit", "cyan": "cyaan", "purple": "paars", "brown": "bruin", "pink": "roze",
+      "blue": "blauw", "orange": "oranje", "green": "groen", "ice": "ijsblauw", "yellow": "geel"
+    },
+    "list": {
+      "angel": {"name": "Engel", "fights": "Vliegt hoog, houdt afstand en schiet.", "power": "Vliegen. Met de witte sjaal vliegt Aladu vrij rond, en met ↑↑↑ vliegt hij met elke sjaal."},
+      "wraith": {"name": "Schim", "fights": "Verdwijnt en duikt achter je weer op.", "power": "Zwaartekracht omkeren. Aladu loopt over het plafond, in elke kamer."},
+      "phantom": {"name": "Fantoom", "fights": "Knippert tijdens het lopen en valt dan uit.", "power": "Een aura die door muren gaat. Met ↓ ingedrukt zak je ook door platforms."},
+      "poltergeist": {"name": "Klopgeest", "fights": "Gooit voorwerpen in een boog.", "power": "Vaste voorwerpen die in de lucht blijven hangen, om op te klimmen. Zijn telekinese laat het zwaard schoten terugslaan."},
+      "banshee": {"name": "Banshee", "fights": "Een korte schreeuw.", "power": "Een ringaura die schoten wist en vijanden wegduwt. Het zwaard wist ook schoten."},
+      "oni": {"name": "Oni", "fights": "Valt uit in een stormloop.", "power": "De uitval, ook met ←← of →→. Aladu kan zelfs de yokai-platforms tegenhouden die hem zouden pletten."},
+      "demon": {"name": "Demon", "fights": "Gooit van ver vuurballen.", "power": "Een schot met groot bereik dat het scherm oversteekt. Met een volle balk rent Aladu sneller."},
+      "yokai": {"name": "Yokai", "fights": "Laat bliksem op jouw kolom neerslaan.", "power": "Bliksem op de kolom van de vijand. Waarschuwingen van vijanden duren ook langer."},
+      "hantu": {"name": "Hantu", "fights": "Stuurt een stekel over de grond. Spring erover!", "power": "Een stenen stekel die uit de grond schiet. De hele uitval wordt onkwetsbaar."},
+      "raiju": {"name": "Raijū", "fights": "Schiet met een boost door de arena.", "power": "De boost: Aladu schiet naar de andere kant van het scherm, door muren heen, ook met ←←← of →→→."}
+    },
+    "death_title": "De Dood",
+    "death": "De eindbaas wacht in Umbral. Zij heeft negen levens in drie fasen van drie, en elke fase brengt nieuwe uitvallen, vuurballen en duikvluchten. Ze houdt afstand, verschijnt aan de andere kant van de arena en wordt na elke treffer ontastbaar.",
+    "ult_title": "De ultieme aanval",
+    "ult": "Met alle tien de geesten in het Reliekschrijn en een volle balk keert ↓ + Knop de kleuren een halve seconde om en vernietigt de vijand op het scherm. Een wachter, of de Dood, verliest één leven.",
+    "spirits_title": "Dwalende geesten",
+    "spirits_intro": "Tussen de wachters door spoken geesten uit de Braziliaanse folklore door de gebieden. Sommige kamers hebben er geen: daar zijn yokai vermomd als platforms het gevaar.",
+    "kinds": {"chaser": "Jager", "hopper": "Springer", "keeper": "Schutter"},
+    "spirits": {
+      "hitodama": {"name": "Curacanga", "d": "Een vuurbal met een vervloekt hoofd erin. Hij komt dichterbij en valt uit."},
+      "kasa": {"name": "Saci", "d": "Een grappenmaker met één been die naar je toe springt."},
+      "gaki": {"name": "Corpo-Seco", "d": "Een verdorde ziel die hemel noch hel wilde hebben. Blijft op afstand en schiet."},
+      "onryo": {"name": "Mapinguari", "d": "Een harige reus met één oog die op je jaagt."},
+      "chochin": {"name": "Cuia", "d": "Een vervloekte ziel met een reusachtig hoofd die op je af springt."},
+      "ittan": {"name": "Suindara", "d": "De uil wiens kreet klinkt als scheurende stof en de dood aankondigt. Hij schiet van ver."}
+    }
+  },
+  "download": {
+    "title": "Download de demo",
+    "intro": "De demo is de gratis editie van Aladu Zero, gebouwd uit de open repository.",
+    "latest": "Nieuwste versie",
+    "released": "uitgebracht op {date}",
+    "notes": "Release-opmerkingen",
+    "pick_title": "Kies je tv-standaard",
+    "pick_intro": "Elke release heeft één ROM per tv-standaard. Twijfel je? Kies NTSC: elke emulator speelt die af. Kies voor een echte tv in Nederland en België PAL.",
+    "col_version": "Versie",
+    "col_where": "Waar",
+    "col_file": "Bestand",
+    "tv": {
+      "NTSC": "VS, Canada, Mexico, Japan en de meeste emulators",
+      "PAL-M": "Brazilië (het is de NTSC-ROM)",
+      "PAL": "Europa, Australië en andere PAL-landen",
+      "PAL60": "PAL-consoles en -tv's die 60 Hz aankunnen",
+      "PAL-N": "Argentinië, Paraguay en Uruguay",
+      "SECAM": "Frankrijk en andere SECAM-landen"
+    },
+    "button": "Downloaden",
+    "all": "Alle releases op GitHub",
+    "none": "Er is nog geen release. Die verschijnt hier zodra hij gepubliceerd is.",
+    "error": "GitHub is nu niet bereikbaar. De knoppen openen in plaats daarvan de releasepagina.",
+    "steps_title": "Zo speel je de ROM",
+    "steps": [
+      "Download de .zip voor jouw tv-standaard en pak hem uit.",
+      "Open het .bin-bestand in een Atari 2600-emulator op een computer of telefoon.",
+      "Op een echte Atari 2600 of 7800 kopieer je de .bin naar een flashcartridge."
+    ],
+    "source": "Liever zelf bouwen? De broncode en de bouwstappen staan op {github}."
+  },
+  "faq": {
+    "title": "Veelgestelde vragen",
+    "items": [
+      ["Is het gratis?", "Ja. De demo is gratis te downloaden, te spelen en te delen. De commerciële editie is een apart product en valt niet onder de gratis {license}."],
+      ["Mag ik een port, een hack of een fangame maken?", "Ja, zolang je hem niet verkoopt. De details staan in de {license}."],
+      ["Is de game in mijn taal?", "De game heeft bijna geen tekst: alleen twee menuwoorden en de aftiteling. Deze site is er in 31 talen."],
+      ["Verzamelt deze site mijn gegevens?", "Nee. Er zijn geen cookies en er is geen tracking. De pagina laadt de Phaser-engine via jsDelivr en leest openbare release- en issuegegevens van GitHub."]
+    ]
+  },
+  "changelog": {
+    "title": "Laatste wijzigingen",
+    "intro": "Alle versies van Aladu Zero en wat er veranderde. De notities zijn in het Engels, zoals in de repository.",
+    "full": "Volledige changelog op GitHub"
+  },
+  "troubleshooting": {
+    "title": "Probleemoplossing",
+    "items": [
+      ["Het beeld rolt of de kleuren kloppen niet", "De ROM past niet bij je tv-standaard. Sommige emulators lezen de standaard uit de bestandsnaam; in andere kies je hem in de instellingen. {pick}"],
+      ["De joystick doet niets", "Koppel in de emulator je toetsenbord of gamepad aan de linkerjoystick voor speler 1 en aan de rechterjoystick voor speler 2."],
+      ["Een gebaar werkt niet", "De tikken moeten snel zijn. Sommige bewegingen werken pas nadat je hun geest hebt verslagen. {howto}"],
+      ["De game start niet op mijn flashcartridge", "Aladu Zero gebruikt een cartridge van 32K met standaard F4-bankswitching. Controleer of je cartridge dat ondersteunt en of het bestand de extensie .bin houdt."],
+      ["De game voelt trager", "De PAL-, PAL-N- en SECAM-versies draaien op 50 beelden per seconde, net als die tv's. Kies op een scherm van 60 Hz NTSC of PAL60."]
+    ],
+    "reported_title": "Gemeld door spelers",
+    "reported_intro": "Issues die op GitHub zijn geopend. Gesloten issues zijn opgelost of beantwoord.",
+    "open": "Open",
+    "closed": "Gesloten",
+    "updated": "bijgewerkt op {date}",
+    "none": "Nog geen issues gemeld.",
+    "error": "De issues konden nu niet worden geladen.",
+    "all": "Alle issues op GitHub",
+    "still": "Kom je er nog steeds niet uit? Gebruik de {bug} of vraag het de community op {discussions}."
+  },
+  "bug": {
+    "title": "Meld een bug",
+    "intro": "Een bug gevonden? Vertel ons wat er gebeurde. De knop opent een nieuwe issue op GitHub met dit formulier al ingevuld: controleer hem en verstuur.",
+    "f_title": "Korte titel",
+    "f_title_ph": "Voorbeeld: Aladu zakt door de vloer in de Grotten",
+    "f_what": "Wat gebeurde er?",
+    "f_what_ph": "Wat zag je, en wat verwachtte je te zien?",
+    "f_steps": "Hoe kunnen we het opnieuw laten gebeuren?",
+    "f_steps_ph": "1. Start de verhaalmodus\n2. …",
+    "f_version": "Gameversie",
+    "f_tv": "Tv-standaard",
+    "f_tv_unknown": "Weet ik niet",
+    "f_platform": "Waar speelde je?",
+    "f_platform_ph": "Voorbeeld: naam en versie van de emulator, of een echte Atari 2600 met een flashcartridge",
+    "note": "Je hebt een gratis GitHub-account nodig. De melding is openbaar, dus laat persoonlijke gegevens weg. Op GitHub kun je screenshots en video's toevoegen.",
+    "any_lang": "Je mag in elke taal schrijven.",
+    "submit": "Verder op GitHub",
+    "other": "Niet zeker of het een bug is? Vraag het de community op {discussions}."
+  },
+  "contact": {
+    "title": "Contact",
+    "business_title": "Licenties en zakelijk",
+    "business": "Voor licenties, uitgeven, fysieke edities, pers en andere zakelijke onderwerpen mail je naar {email}.",
+    "community_title": "Community",
+    "community": "Vragen, ideeën, fanart en fanprojecten: praat mee op {discussions}.",
+    "social_title": "Volg Aladu",
+    "social": "Nieuws en clips van de weg naar het westen."
+  },
+  "nojs": {
+    "title": "Aladu wacht op JavaScript",
+    "text": "Deze pagina heeft JavaScript nodig om te werken. Zet het aan en kom spelen: je krijgt er geen spijt van.",
+    "hint": "Zoek in de instellingen van je browser naar JavaScript en sta het toe voor deze site. Laad daarna de pagina opnieuw.",
+    "reload": "Pagina opnieuw laden"
+  },
+  "footer": {
+    "motion": "Paginaovergang",
+    "motion_full": "Volledig",
+    "motion_calm": "Rustig",
+    "languages": "Talen",
+    "copyright": "© {year} Matheus de Franco. Aladu, de personages en de graphics zijn werken van Matheus de Franco.",
+    "license": "Licentie",
+    "source": "Broncode",
+    "trademark": "Atari en Atari 2600 zijn handelsmerken van Atari Interactive, Inc. Aladu Zero is een onafhankelijke homebrewgame, niet verbonden aan Atari."
+  },
+  "notfound": {
+    "title": "Verdwaald in Umbral",
+    "text": "Deze pagina is tot zand vergaan. Loop naar een van de poorten hierboven, of ga terug naar het begin.",
+    "home": "Terug naar het begin"
+  }
+}

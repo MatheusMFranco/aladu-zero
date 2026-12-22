@@ -1,0 +1,56 @@
+Aladu Zero License
+
+Copyright (c) 2026 Matheus de Franco
+
+This license covers the game Aladu Zero as published in this repository
+(https://github.com/MatheusMFranco/aladu-zero) and in its releases: the source code,
+graphics, music, tools, documentation and ROMs (together, "the Game"). It also covers
+the world of Aladu when it is used in new works: its name, characters, story, places
+and look ("Aladu").
+
+It does not cover any commercial edition of Aladu sold in official stores, including
+its cartridges, boxes, manuals, ROMs and any content made for it (the "Commercial
+Edition"). All rights to the Commercial Edition are reserved.
+
+1. What you can do
+
+As long as you follow the conditions in section 2, you can:
+
+  a. play the Game and share unchanged copies of it;
+  b. make ports of the Game to other systems, consoles, engines or languages;
+  c. make hacks of the Game, such as new levels, graphics, music, rules or
+     translations;
+  d. make fangames: new games of any kind set in the world of Aladu.
+
+2. Conditions
+
+  a. Non-commercial. You may not sell the Game, a port, a hack or a fangame, charge for
+     access to it, include it in anything that is sold, or make money from it in any
+     other way. This includes physical copies, such as cartridges, even when they are
+     sold at cost.
+  b. Made from this repository. Ports and hacks must start from the Game as published
+     here, never from the Commercial Edition.
+  c. Credit. Say that your work is based on Aladu Zero by Matheus de Franco, with a link
+     to https://github.com/MatheusMFranco/aladu-zero.
+  d. Unofficial. Make it clear that your work is an unofficial fan work. Do not present
+     it as official, as made or endorsed by the author, or as the Commercial Edition.
+  e. Same terms. Share your work under these same terms, with a copy of this license.
+     Code and art that you made yourself and that contain nothing from the Game or from
+     Aladu may also be released under any other license.
+
+If you break these conditions, the permissions in this license end for you.
+
+3. Other uses
+
+Any use not listed in section 1, including any commercial use, needs written
+permission from the author. You can ask through the repository on GitHub.
+
+4. Third-party files
+
+src/vcs.h and src/macro.h come from DASM and are in the public domain (CC0). They are
+not covered by this license.
+
+5. No warranty
+
+The Game is provided "as is", without warranty of any kind. The author is not liable
+for any claim, damage or other liability arising from the Game or its use.

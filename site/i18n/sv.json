@@ -1,0 +1,273 @@
+{
+  "lang": {"name": "Svenska"},
+  "meta": {
+    "home_title": "Aladu Zero: en spök-roguelite för Atari 2600",
+    "home_desc": "Aladu Zero är ett gratis homebrew-spel för Atari 2600: en roguelite där ett slag räcker. En tyst hund med röd halsduk korsar fem hemsökta zoner, tar krafterna från tio spöken och möter Döden.",
+    "about_title": "Om spelet",
+    "about_desc": "Berättelsen om Aladu Zero, skärmbilder, hur man spelar, reglerna och den genomsnittliga speltiden för denna Atari 2600-roguelite.",
+    "ghosts_title": "Spökena",
+    "ghosts_desc": "Möt de tio väktarspökena i Aladu Zero och kraften som var och en ger, zonernas vandrande andar och Döden, slutbossen.",
+    "download_title": "Ladda ner demon",
+    "download_desc": "Ladda ner den gratis demon av Aladu Zero för Atari 2600: ROM-filer för NTSC, PAL-M, PAL, PAL60, PAL-N och SECAM, för emulatorer och riktiga konsoler.",
+    "faq_title": "Vanliga frågor",
+    "faq_desc": "Svar om Aladu Zero: pris, fanprojekt, språk och integritet.",
+    "changelog_title": "Senaste ändringar",
+    "changelog_desc": "Alla versioner av Aladu Zero och vad som ändrades i var och en.",
+    "troubleshooting_title": "Felsökning",
+    "troubleshooting_desc": "Lösningar på vanliga problem med Aladu Zero i emulatorer och på riktiga konsoler, plus de issues som spelare rapporterat på GitHub.",
+    "bug_title": "Rapportera en bugg",
+    "bug_desc": "Hittat en bugg i Aladu Zero? Beskriv den här och öppna ett GitHub-issue med uppgifterna redan ifyllda.",
+    "contact_title": "Kontakt",
+    "contact_desc": "Kontakt för licenser och affärer kring Aladu Zero, och spelargemenskapen på GitHub Discussions."
+  },
+  "nav": {
+    "home": "Start",
+    "about": "Om",
+    "ghosts": "Spöken",
+    "download": "Ladda ner",
+    "changelog": "Ändringar",
+    "faq": "FAQ",
+    "troubleshooting": "Hjälp",
+    "bug": "Rapportera bugg",
+    "contact": "Kontakt",
+    "community": "Gemenskap",
+    "wiki": "Wiki"
+  },
+  "links": {
+    "license": "licensen",
+    "bug": "sidan för buggrapporter"
+  },
+  "ui": {
+    "skip": "Hoppa till innehållet",
+    "language": "Språk",
+    "read_in": "Läs webbplatsen på svenska",
+    "close": "Stäng",
+    "menu": "Huvudmeny",
+    "game_label": "Aladu går mellan menyns portar",
+    "hint_keys": "[← →] gå · [↑] hoppa · [↓] gå in i en port · [Mellanslag] slå · eller klicka på en port",
+    "hint_touch": "Tryck på en port för att gå in",
+    "loading": "Laddar…",
+    "unreleased": "Under utveckling",
+    "logo_alt": "Aladu Zero-logotypen på en bildrörsskärm",
+    "og_alt": "Aladu, en svart hund med röd halsduk, framför en röd måne, omgiven av tio spöken"
+  },
+  "home": {
+    "eyebrow": "Atari 2600 · Roguelite · 1 eller 2 spelare",
+    "title": "Korsa det hemsökta väst. Ta kraften från tio spöken. Besegra Döden.",
+    "text": "Aladu, en tyst hund med röd halsduk, färdas västerut mot solnedgången för att nå Umbral, de dödas land.",
+    "cta_download": "Ladda ner den gratis demon",
+    "cta_ghosts": "Möt spökena",
+    "features_title": "Det här väntar dig",
+    "features": [
+      {"t": "Ett slag, alltid rättvist", "d": "All skada förvandlar Aladu till sand, men varje attack varslas, och tre sekunder senare är du tillbaka på vägen."},
+      {"t": "Tio spökkrafter", "d": "Varje besegrad väktare blir en ny halsduk: flygning, gå i taket, gå genom väggar, utfall, blixtar och mer."},
+      {"t": "En ny karta varje runda", "d": "Fem zoner med eget väder, egna andar och hemligheter, som byggs om varje gång du börjar."},
+      {"t": "Versus för två", "d": "Två spelare klättrar upp i ett torn, fångar spöken och använder deras krafter mot varandra."}
+    ],
+    "made_title": "Gjort för den riktiga konsolen",
+    "made_text": "Aladu Zero körs på en omodifierad Atari 2600 med sina 128 byte RAM och i alla Atari 2600-emulatorer."
+  },
+  "about": {
+    "title": "Om spelet",
+    "story_title": "Berättelsen",
+    "story": [
+      "Aladu är en tyst hund med röd halsduk. Han färdas västerut, mot solnedgången, för att nå Umbral, de dödas land, och möta Döden själv.",
+      "Tio väktarspöken spärrar vägen. Varje spöke han besegrar lämnar sin kraft i Relikskrinet."
+    ],
+    "zones": "Fem zoner skiljer Aladu från Umbral: Bambulunden, Templet, Kyrkogården, Grottorna och Berget. Var och en har eget väder, egna andar och en dold helgedom bakom en falsk vägg.",
+    "shots_title": "Skärmbilder",
+    "shots": {
+      "guardian": "En väktarstrid.",
+      "powers": "Spökkrafterna och den ultimata attacken.",
+      "versus": "Versus: två spelare slåss i ett torn."
+    },
+    "howto_title": "Så spelar du",
+    "howto_intro": "Du behöver en joystick med en knapp. Allt utöver att gå, hoppa och slå är en gest: snabba tryck på spaken, högst 0,2 sekunder isär.",
+    "controls": [
+      ["← →", "Gå"],
+      ["↑", "Hoppa"],
+      ["↑↑", "Dubbelhopp"],
+      ["↓", "Ducka"],
+      ["↑ ↓", "Klättra upp och ner för stegar"],
+      ["Knapp", "Slå med svärdet, eller använd kraften i den nuvarande halsduken"],
+      ["Knapp nedhållen, stillastående", "Chakra: fyller på andemätaren"],
+      ["↓↓ på marken", "Byt mellan svärdet och halsdukarna du vunnit"],
+      ["←← · →→", "Utfall, efter att ha besegrat Oni"],
+      ["←←← · →→→", "Boost, efter att ha besegrat Raijū"],
+      ["↑↑↑", "Flyg, efter att ha besegrat Ängeln"],
+      ["↓ + Knapp, full mätare", "Ultimat attack, efter att ha besegrat alla tio spöken"]
+    ],
+    "moves": {
+      "title": "Varje spökes kraft",
+      "pause": "Pausa animationerna",
+      "play": "Spela upp animationerna"
+    },
+    "rules_title": "Reglerna",
+    "rules": [
+      "Ett slag och Aladu faller. Tre sekunder senare är han tillbaka i starthelgedomen, utan några menyer emellan.",
+      "Krafterna stannar i Relikskrinet mellan rundorna så länge konsolen är på, och besegrade väktare kommer inte tillbaka.",
+      "Varje kraft tar av andemätaren. Svärdet är gratis.",
+      "Varje fiendeattack varslas med en pose, en blixt och ett ljud."
+    ],
+    "versus_title": "Versusläge",
+    "versus": "Två spelare, två joystickar, ett torn. Klättra, fånga spökena som dyker upp på arenan och använd deras krafter mot varandra. Varje spelare har sex liv.",
+    "time_title": "Genomsnittlig speltid",
+    "time": [
+      ["Ungefär 15 minuter", "för en perfekt runda"],
+      ["Ungefär 1 timme", "för att besegra Döden, med dödsfall och inlärning"]
+    ],
+    "time_note": "En runda tar några minuter, så spelet ryms i en kort paus."
+  },
+  "ghosts": {
+    "title": "Spökena",
+    "intro": "Tio väktarspöken spärrar vägen till Umbral, två i varje zon, och deras ordning ändras varje runda. Varje spöke slåss med sin egen kraft. Besegra det så stiger dess ande upp ur sanden: rör vid den, så blir kraften en ny halsduk åt Aladu.",
+    "fights": "Hur det slåss",
+    "power": "Vad Aladu får",
+    "scarf": "Halsduk",
+    "lives": "Liv",
+    "colors": {
+      "red": "röd", "white": "vit", "cyan": "cyan", "purple": "lila", "brown": "brun", "pink": "rosa",
+      "blue": "blå", "orange": "orange", "green": "grön", "ice": "isblå", "yellow": "gul"
+    },
+    "list": {
+      "angel": {"name": "Ängel", "fights": "Flyger högt, håller avstånd och skjuter.", "power": "Flygning. Med den vita halsduken flyger Aladu fritt, och ↑↑↑ låter honom flyga med vilken halsduk som helst."},
+      "wraith": {"name": "Vålnad", "fights": "Försvinner och dyker upp bakom dig.", "power": "Omvänd gravitation. Aladu går i taket, i vilket rum som helst."},
+      "phantom": {"name": "Fantom", "fights": "Blinkar medan det går och gör sedan ett utfall.", "power": "En aura som går genom väggar. Håller du ↓ faller du också genom plattformar."},
+      "poltergeist": {"name": "Poltergeist", "fights": "Kastar föremål i en båge.", "power": "Fasta föremål som stannar i luften, så att man kan klättra upp på dem. Telekinesen låter svärdet skicka tillbaka skott."},
+      "banshee": {"name": "Banshee", "fights": "Ett kort skrik.", "power": "En ringaura som raderar skott och knuffar bort fiender. Svärdet raderar också skott."},
+      "oni": {"name": "Oni", "fights": "Gör ett utfall i en rusning.", "power": "Utfallet, även med ←← eller →→. Aladu kan till och med hålla emot yokai-plattformarna som annars skulle krossa honom."},
+      "demon": {"name": "Demon", "fights": "Kastar eldklot på avstånd.", "power": "Ett långdistansskott som korsar skärmen. Med full mätare springer Aladu snabbare."},
+      "yokai": {"name": "Yokai", "fights": "Kallar ner blixten över din kolumn.", "power": "Blixtar i fiendens kolumn. Fiendernas varningar varar också längre."},
+      "hantu": {"name": "Hantu", "fights": "Skickar iväg en pigg längs marken. Hoppa över den!", "power": "En stenpigg som skjuter upp ur marken. Hela utfallet blir osårbart."},
+      "raiju": {"name": "Raijū", "fights": "Susar genom arenan med en boost.", "power": "Boosten: Aladu susar till andra sidan skärmen, genom väggar, även med ←←← eller →→→."}
+    },
+    "death_title": "Döden",
+    "death": "Slutbossen väntar i Umbral. Hon har nio liv i tre faser om tre, och varje fas för med sig nya utfall, eldklot och störtdykningar. Hon håller avstånd, dyker upp på andra sidan arenan och blir ogripbar efter varje träff.",
+    "ult_title": "Den ultimata attacken",
+    "ult": "Med alla tio spöken i Relikskrinet och full mätare vänder ↓ + Knapp på färgerna i en halv sekund och förstör fienden på skärmen. En väktare, eller Döden, förlorar ett liv.",
+    "spirits_title": "Vandrande andar",
+    "spirits_intro": "Mellan väktarna hemsöks zonerna av andar från brasiliansk folklore. Vissa rum har inga: där är det yokai förklädda till plattformar som är faran.",
+    "kinds": {"chaser": "Jägare", "hopper": "Hoppare", "keeper": "Skytt"},
+    "spirits": {
+      "hitodama": {"name": "Curacanga", "d": "Ett eldklot med ett förbannat huvud inuti. Det närmar sig och gör utfall."},
+      "kasa": {"name": "Saci", "d": "En enbent skojare som hoppar mot dig."},
+      "gaki": {"name": "Corpo-Seco", "d": "En förtorkad själ som varken himlen eller helvetet ville ha. Den håller avstånd och skjuter."},
+      "onryo": {"name": "Mapinguari", "d": "En hårig, enögd jätte som jagar dig."},
+      "chochin": {"name": "Cuia", "d": "En förbannad själ med ett enormt huvud som hoppar på dig."},
+      "ittan": {"name": "Suindara", "d": "Ugglan vars skri låter som tyg som rivs och varslar om död. Den skjuter på avstånd."}
+    }
+  },
+  "download": {
+    "title": "Ladda ner demon",
+    "intro": "Demon är den kostnadsfria utgåvan av Aladu Zero, byggd från det öppna repot.",
+    "latest": "Senaste version",
+    "released": "släppt {date}",
+    "notes": "Versionsinformation",
+    "pick_title": "Välj din tv-standard",
+    "pick_intro": "Varje version har en ROM per tv-standard. Osäker? Välj NTSC: alla emulatorer kan köra den. Till en riktig tv i Sverige väljer du PAL.",
+    "col_version": "Version",
+    "col_where": "Var",
+    "col_file": "Fil",
+    "tv": {
+      "NTSC": "USA, Kanada, Mexiko, Japan och de flesta emulatorer",
+      "PAL-M": "Brasilien (det är NTSC-ROM:en)",
+      "PAL": "Europa, Australien och andra PAL-länder",
+      "PAL60": "PAL-konsoler och tv-apparater som klarar 60 Hz",
+      "PAL-N": "Argentina, Paraguay och Uruguay",
+      "SECAM": "Frankrike och andra SECAM-länder"
+    },
+    "button": "Ladda ner",
+    "all": "Alla versioner på GitHub",
+    "none": "Ingen version har släppts än. Den dyker upp här så snart den publiceras.",
+    "error": "GitHub gick inte att nå just nu. Knapparna öppnar sidan med versioner i stället.",
+    "steps_title": "Så spelar du ROM:en",
+    "steps": [
+      "Ladda ner .zip-filen för din tv-standard och packa upp den.",
+      "Öppna .bin-filen i en Atari 2600-emulator på en dator eller telefon.",
+      "På en riktig Atari 2600 eller 7800 kopierar du .bin-filen till en flashkassett."
+    ],
+    "source": "Vill du hellre bygga den själv? Källkoden och byggstegen finns på {github}."
+  },
+  "faq": {
+    "title": "Vanliga frågor",
+    "items": [
+      ["Är det gratis?", "Ja. Demon är gratis att ladda ner, spela och dela. Den kommersiella utgåvan är en separat produkt och omfattas inte av {license}."],
+      ["Får jag göra en portning, ett hack eller ett fanspel?", "Ja, så länge du inte säljer det. Detaljerna står i {license}."],
+      ["Finns spelet på mitt språk?", "Spelet har nästan ingen text: bara två menyord och eftertexterna. Den här webbplatsen finns på 31 språk."],
+      ["Samlar webbplatsen in mina uppgifter?", "Nej. Det finns inga kakor och ingen spårning. Sidan laddar Phaser-motorn från jsDelivr och läser offentliga uppgifter om versioner och issues från GitHub."]
+    ]
+  },
+  "changelog": {
+    "title": "Senaste ändringar",
+    "intro": "Alla versioner av Aladu Zero och vad som ändrades. Anteckningarna är på engelska, som i repot.",
+    "full": "Fullständig ändringslogg på GitHub"
+  },
+  "troubleshooting": {
+    "title": "Felsökning",
+    "items": [
+      ["Bilden rullar eller färgerna är fel", "ROM:en passar inte din tv-standard. Vissa emulatorer läser standarden från filnamnet; i andra väljer du den i inställningarna. {pick}"],
+      ["Joysticken gör ingenting", "Koppla i emulatorn tangentbord eller handkontroll till vänster joystick för spelare 1 och höger joystick för spelare 2."],
+      ["En gest fungerar inte", "Trycken måste vara snabba. Vissa rörelser fungerar först när du besegrat deras spöke. {howto}"],
+      ["Spelet startar inte på min flashkassett", "Aladu Zero använder en 32K-kassett med standard F4-bankswitching. Kontrollera att din kassett stöder det och att filen behåller ändelsen .bin."],
+      ["Spelet känns långsammare", "PAL-, PAL-N- och SECAM-versionerna körs i 50 bilder per sekund, precis som de tv-apparaterna. På en 60 Hz-skärm väljer du NTSC eller PAL60."]
+    ],
+    "reported_title": "Rapporterat av spelare",
+    "reported_intro": "Issues som öppnats på GitHub. Stängda har åtgärdats eller besvarats.",
+    "open": "Öppen",
+    "closed": "Stängd",
+    "updated": "uppdaterad {date}",
+    "none": "Inga issues rapporterade än.",
+    "error": "Det gick inte att läsa in issues just nu.",
+    "all": "Alla issues på GitHub",
+    "still": "Fortfarande fast? Använd {bug} eller fråga gemenskapen på {discussions}."
+  },
+  "bug": {
+    "title": "Rapportera en bugg",
+    "intro": "Hittat en bugg? Berätta vad som hände. Knappen öppnar ett nytt issue på GitHub med det här formuläret redan ifyllt: granska det och skicka.",
+    "f_title": "Kort rubrik",
+    "f_title_ph": "Exempel: Aladu faller genom golvet i Grottorna",
+    "f_what": "Vad hände?",
+    "f_what_ph": "Vad såg du, och vad förväntade du dig att se?",
+    "f_steps": "Hur kan vi få det att hända igen?",
+    "f_steps_ph": "1. Starta berättelseläget\n2. …",
+    "f_version": "Spelversion",
+    "f_tv": "Tv-standard",
+    "f_tv_unknown": "Vet inte",
+    "f_platform": "Var spelade du?",
+    "f_platform_ph": "Exempel: emulatorns namn och version, eller en riktig Atari 2600 med en flashkassett",
+    "note": "Du behöver ett gratis GitHub-konto. Rapporten är offentlig, så utelämna personliga uppgifter. På GitHub kan du bifoga skärmbilder och videor.",
+    "any_lang": "Du kan skriva på vilket språk som helst.",
+    "submit": "Fortsätt på GitHub",
+    "other": "Osäker på om det är en bugg? Fråga gemenskapen på {discussions}."
+  },
+  "contact": {
+    "title": "Kontakt",
+    "business_title": "Licenser och affärer",
+    "business": "För licenser, utgivning, fysiska utgåvor, press och andra kommersiella frågor, skriv till {email}.",
+    "community_title": "Gemenskap",
+    "community": "Frågor, idéer, fankonst och fanprojekt: delta i samtalet på {discussions}.",
+    "social_title": "Följ Aladu",
+    "social": "Nyheter och klipp från vägen västerut."
+  },
+  "nojs": {
+    "title": "Aladu väntar på JavaScript",
+    "text": "Den här sidan behöver JavaScript för att fungera. Slå på det och kom och spela: du kommer inte att ångra dig.",
+    "hint": "Leta upp JavaScript i webbläsarens inställningar och tillåt det för den här webbplatsen. Ladda sedan om sidan.",
+    "reload": "Ladda om sidan"
+  },
+  "footer": {
+    "motion": "Sidövergång",
+    "motion_full": "Full",
+    "motion_calm": "Lugn",
+    "languages": "Språk",
+    "copyright": "© {year} Matheus de Franco. Aladu, dess figurer och dess grafik är verk av Matheus de Franco.",
+    "license": "Licens",
+    "source": "Källkod",
+    "trademark": "Atari och Atari 2600 är varumärken som tillhör Atari Interactive, Inc. Aladu Zero är ett oberoende homebrew-spel utan koppling till Atari."
+  },
+  "notfound": {
+    "title": "Vilse i Umbral",
+    "text": "Den här sidan har smulats sönder till sand. Gå till en av portarna ovan, eller gå tillbaka till början.",
+    "home": "Tillbaka till början"
+  }
+}

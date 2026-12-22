@@ -1,0 +1,273 @@
+{
+  "lang": {"name": "Polski"},
+  "meta": {
+    "home_title": "Aladu Zero: duchowy roguelite na Atari 2600",
+    "home_desc": "Aladu Zero to darmowa gra homebrew na Atari 2600: roguelite, w którym jedno trafienie wystarczy, by upaść. Milczący pies w czerwonym szaliku przemierza pięć nawiedzonych stref, przejmuje moce dziesięciu duchów i staje do walki ze Śmiercią.",
+    "about_title": "O grze",
+    "about_desc": "Historia Aladu Zero, zrzuty ekranu, jak grać, zasady i średni czas gry w tym roguelite na Atari 2600.",
+    "ghosts_title": "Duchy",
+    "ghosts_desc": "Poznaj dziesięć duchów strażników z Aladu Zero i moc, którą daje każdy z nich, błąkające się dusze stref oraz Śmierć, ostatniego bossa.",
+    "download_title": "Pobierz demo",
+    "download_desc": "Pobierz darmowe demo Aladu Zero na Atari 2600: ROM-y dla NTSC, PAL-M, PAL, PAL60, PAL-N i SECAM, do emulatorów i prawdziwych konsol.",
+    "faq_title": "Najczęstsze pytania",
+    "faq_desc": "Odpowiedzi o Aladu Zero: cena, projekty fanów, języki i prywatność.",
+    "changelog_title": "Ostatnie zmiany",
+    "changelog_desc": "Wszystkie wersje Aladu Zero i to, co zmieniło się w każdej z nich.",
+    "troubleshooting_title": "Rozwiązywanie problemów",
+    "troubleshooting_desc": "Rozwiązania częstych problemów z Aladu Zero w emulatorach i na prawdziwych konsolach oraz zgłoszenia graczy na GitHubie.",
+    "bug_title": "Zgłoś błąd",
+    "bug_desc": "Znalazłeś błąd w Aladu Zero? Opisz go tutaj i otwórz zgłoszenie na GitHubie z już wypełnionymi szczegółami.",
+    "contact_title": "Kontakt",
+    "contact_desc": "Kontakt w sprawie licencji i współpracy przy Aladu Zero oraz społeczność graczy w GitHub Discussions."
+  },
+  "nav": {
+    "home": "Start",
+    "about": "O grze",
+    "ghosts": "Duchy",
+    "download": "Pobierz",
+    "changelog": "Zmiany",
+    "faq": "FAQ",
+    "troubleshooting": "Pomoc",
+    "bug": "Zgłoś błąd",
+    "contact": "Kontakt",
+    "community": "Społeczność",
+    "wiki": "Wiki"
+  },
+  "links": {
+    "license": "licencja",
+    "bug": "strona zgłaszania błędów"
+  },
+  "ui": {
+    "skip": "Przejdź do treści",
+    "language": "Język",
+    "read_in": "Czytaj tę stronę po polsku",
+    "close": "Zamknij",
+    "menu": "Menu główne",
+    "game_label": "Aladu chodzi między bramami menu",
+    "hint_keys": "[← →] chodzenie · [↑] skok · [↓] wejście w bramę · [Spacja] cios · albo kliknij bramę",
+    "hint_touch": "Dotknij bramy, aby wejść",
+    "loading": "Ładowanie…",
+    "unreleased": "W przygotowaniu",
+    "logo_alt": "Logo Aladu Zero na ekranie telewizora kineskopowego",
+    "og_alt": "Aladu, czarny pies w czerwonym szaliku, na tle czerwonego księżyca, otoczony dziesięcioma duchami"
+  },
+  "home": {
+    "eyebrow": "Atari 2600 · Roguelite · 1 lub 2 graczy",
+    "title": "Przemierz nawiedzony zachód. Przejmij moc dziesięciu duchów. Pokonaj Śmierć.",
+    "text": "Aladu, milczący pies w czerwonym szaliku, wędruje na zachód, ku zachodzącemu słońcu, by dotrzeć do Umbral, krainy umarłych.",
+    "cta_download": "Pobierz darmowe demo",
+    "cta_ghosts": "Poznaj duchy",
+    "features_title": "Co na ciebie czeka",
+    "features": [
+      {"t": "Jedno trafienie, zawsze uczciwie", "d": "Każde obrażenie zmienia Aladu w piasek, ale każdy atak jest zapowiedziany, a trzy sekundy później znów jesteś w drodze."},
+      {"t": "Dziesięć duchowych mocy", "d": "Każdy pokonany strażnik staje się nowym szalikiem: lot, chodzenie po suficie, przenikanie ścian, szarża, błyskawice i więcej."},
+      {"t": "Nowa mapa w każdym podejściu", "d": "Pięć stref z własną pogodą, duchami i sekretami, budowanych od nowa przy każdym starcie."},
+      {"t": "Versus we dwoje", "d": "Dwóch graczy wspina się na wieżę, łapie duchy i używa ich mocy przeciwko sobie."}
+    ],
+    "made_title": "Stworzone dla prawdziwej konsoli",
+    "made_text": "Aladu Zero działa na niemodyfikowanym Atari 2600 z jego 128 bajtami RAM i w każdym emulatorze Atari 2600."
+  },
+  "about": {
+    "title": "O grze",
+    "story_title": "Historia",
+    "story": [
+      "Aladu to milczący pies w czerwonym szaliku. Wędruje na zachód, ku zachodzącemu słońcu, by dotrzeć do Umbral, krainy umarłych, i zmierzyć się z samą Śmiercią.",
+      "Dziesięć duchów strażników blokuje drogę. Każdy pokonany zostawia swoją moc w Relikwiarzu."
+    ],
+    "zones": "Pięć stref dzieli Aladu od Umbral: Bambusowy gaj, Świątynia, Cmentarz, Jaskinie i Góra. Każda ma własną pogodę, własne duchy i ukryte sanktuarium za fałszywą ścianą.",
+    "shots_title": "Zrzuty ekranu",
+    "shots": {
+      "guardian": "Walka ze strażnikiem.",
+      "powers": "Moce duchów i atak ostateczny.",
+      "versus": "Versus: dwóch graczy walczy na wieży."
+    },
+    "howto_title": "Jak grać",
+    "howto_intro": "Potrzebujesz jednego joysticka z jednym przyciskiem. Wszystko poza chodzeniem, skakaniem i ciosem to gest: szybkie stuknięcia drążkiem, co najwyżej 0,2 sekundy po sobie.",
+    "controls": [
+      ["← →", "Chodzenie"],
+      ["↑", "Skok"],
+      ["↑↑", "Podwójny skok"],
+      ["↓", "Kucnięcie"],
+      ["↑ ↓", "Wchodzenie i schodzenie po drabinach"],
+      ["Przycisk", "Cios mieczem albo użycie mocy obecnego szalika"],
+      ["Przycisk przytrzymany, w miejscu", "Czakra: uzupełnia pasek ducha"],
+      ["↓↓ na ziemi", "Zmiana między mieczem a zdobytymi szalikami"],
+      ["←← · →→", "Szarża, po pokonaniu Oni"],
+      ["←←← · →→→", "Zryw, po pokonaniu Raijū"],
+      ["↑↑↑", "Lot, po pokonaniu Anioła"],
+      ["↓ + Przycisk, pełny pasek", "Atak ostateczny, po pokonaniu wszystkich dziesięciu duchów"]
+    ],
+    "moves": {
+      "title": "Moc każdego ducha",
+      "pause": "Wstrzymaj animacje",
+      "play": "Odtwórz animacje"
+    },
+    "rules_title": "Zasady",
+    "rules": [
+      "Jedno trafienie i Aladu upada. Trzy sekundy później wraca do sanktuarium startowego, bez żadnych menu po drodze.",
+      "Moce zostają w Relikwiarzu między podejściami, dopóki konsola jest włączona, a pokonani strażnicy nie wracają.",
+      "Każda moc zużywa pasek ducha. Miecz jest darmowy.",
+      "Każdy atak wroga zapowiada poza, błysk i dźwięk."
+    ],
+    "versus_title": "Tryb versus",
+    "versus": "Dwóch graczy, dwa joysticki, jedna wieża. Wspinajcie się, łapcie duchy pojawiające się na arenie i używajcie ich mocy przeciwko sobie. Każdy gracz ma sześć żyć.",
+    "time_title": "Średni czas gry",
+    "time": [
+      ["Około 15 minut", "na idealne podejście"],
+      ["Około 1 godziny", "do pokonania Śmierci, licząc zgony i naukę"]
+    ],
+    "time_note": "Jedno podejście trwa kilka minut, więc gra zmieści się w krótkiej przerwie."
+  },
+  "ghosts": {
+    "title": "Duchy",
+    "intro": "Dziesięć duchów strażników blokuje drogę do Umbral, po dwa w każdej strefie, a ich kolejność zmienia się w każdym podejściu. Każdy walczy własną mocą. Pokonaj go, a jego duch wyłoni się z piasku: dotknij go, a ta moc stanie się nowym szalikiem Aladu.",
+    "fights": "Jak walczy",
+    "power": "Co zyskuje Aladu",
+    "scarf": "Szalik",
+    "lives": "Życia",
+    "colors": {
+      "red": "czerwony", "white": "biały", "cyan": "cyjanowy", "purple": "fioletowy", "brown": "brązowy", "pink": "różowy",
+      "blue": "niebieski", "orange": "pomarańczowy", "green": "zielony", "ice": "lodowoniebieski", "yellow": "żółty"
+    },
+    "list": {
+      "angel": {"name": "Anioł", "fights": "Lata wysoko, trzyma dystans i strzela.", "power": "Lot. Z białym szalikiem Aladu lata swobodnie, a ↑↑↑ pozwala mu latać z każdym szalikiem."},
+      "wraith": {"name": "Upiór", "fights": "Znika i pojawia się za tobą.", "power": "Odwrócenie grawitacji. Aladu chodzi po suficie, w każdej komnacie."},
+      "phantom": {"name": "Zjawa", "fights": "Miga w trakcie marszu, a potem rzuca się do ataku.", "power": "Aura, która przenika ściany. Przytrzymanie ↓ pozwala też przeniknąć przez platformy."},
+      "poltergeist": {"name": "Poltergeist", "fights": "Rzuca przedmiotami po łuku.", "power": "Twarde przedmioty, które zatrzymują się w powietrzu, by można było na nie wejść. Telekineza pozwala mieczowi odbijać pociski."},
+      "banshee": {"name": "Banshee", "fights": "Krótki krzyk.", "power": "Pierścieniowa aura, która kasuje pociski i odpycha wrogów. Miecz też kasuje pociski."},
+      "oni": {"name": "Oni", "fights": "Rzuca się w szarży.", "power": "Szarża, także przez ←← lub →→. Aladu potrafi nawet zatrzymać platformy yokai, które by go zmiażdżyły."},
+      "demon": {"name": "Demon", "fights": "Ciska kulami ognia z daleka.", "power": "Strzał dalekiego zasięgu, który przelatuje przez cały ekran. Z pełnym paskiem Aladu biega szybciej."},
+      "yokai": {"name": "Yokai", "fights": "Ściąga pioruny na twoją kolumnę.", "power": "Pioruny w kolumnie wroga. Ostrzeżenia wrogów trwają też dłużej."},
+      "hantu": {"name": "Hantu", "fights": "Posyła kolec, który biegnie po ziemi. Przeskocz go!", "power": "Kamienny kolec wyrastający z ziemi. Cała szarża staje się niezniszczalna."},
+      "raiju": {"name": "Raijū", "fights": "Przemyka zrywem przez arenę.", "power": "Zryw: Aladu przemyka na drugą stronę ekranu, przez ściany, także przez ←←← lub →→→."}
+    },
+    "death_title": "Śmierć",
+    "death": "Ostateczny boss czeka w Umbral. Śmierć ma dziewięć żyć w trzech fazach po trzy, a każda faza przynosi nowe szarże, kule ognia i nurkowania. Trzyma dystans, pojawia się po drugiej stronie areny i po każdym trafieniu staje się nieuchwytna.",
+    "ult_title": "Atak ostateczny",
+    "ult": "Z wszystkimi dziesięcioma duchami w Relikwiarzu i pełnym paskiem ↓ + Przycisk odwraca kolory na pół sekundy i niszczy wroga na ekranie. Strażnik albo Śmierć traci jedno życie.",
+    "spirits_title": "Błąkające się duchy",
+    "spirits_intro": "Między strażnikami strefy nawiedzają duchy z brazylijskiego folkloru. Niektóre komnaty są puste: tam zagrożeniem są yokai przebrane za platformy.",
+    "kinds": {"chaser": "Ścigający", "hopper": "Skoczek", "keeper": "Strzelec"},
+    "spirits": {
+      "hitodama": {"name": "Curacanga", "d": "Kula ognia z przeklętą głową w środku. Zbliża się i rzuca naprzód."},
+      "kasa": {"name": "Saci", "d": "Jednonogi psotnik, który skacze w twoją stronę."},
+      "gaki": {"name": "Corpo-Seco", "d": "Wyschnięta dusza, której nie chciało ani niebo, ani piekło. Trzyma dystans i strzela."},
+      "onryo": {"name": "Mapinguari", "d": "Włochaty, jednooki olbrzym, który na ciebie poluje."},
+      "chochin": {"name": "Cuia", "d": "Przeklęta dusza z ogromną głową, która na ciebie skacze."},
+      "ittan": {"name": "Suindara", "d": "Sowa, której krzyk brzmi jak darta tkanina i zwiastuje śmierć. Strzela z daleka."}
+    }
+  },
+  "download": {
+    "title": "Pobierz demo",
+    "intro": "Demo to darmowa edycja Aladu Zero, zbudowana z otwartego repozytorium.",
+    "latest": "Najnowsza wersja",
+    "released": "wydana {date}",
+    "notes": "Informacje o wydaniu",
+    "pick_title": "Wybierz standard telewizji",
+    "pick_intro": "Każde wydanie ma jeden ROM na standard telewizji. Nie wiesz? Wybierz NTSC: działa w każdym emulatorze. Do prawdziwego telewizora w Polsce wybierz PAL.",
+    "col_version": "Wersja",
+    "col_where": "Gdzie",
+    "col_file": "Plik",
+    "tv": {
+      "NTSC": "USA, Kanada, Meksyk, Japonia i większość emulatorów",
+      "PAL-M": "Brazylia (to ROM NTSC)",
+      "PAL": "Europa, Australia i inne kraje PAL",
+      "PAL60": "Konsole i telewizory PAL obsługujące 60 Hz",
+      "PAL-N": "Argentyna, Paragwaj i Urugwaj",
+      "SECAM": "Francja i inne kraje SECAM"
+    },
+    "button": "Pobierz",
+    "all": "Wszystkie wydania na GitHubie",
+    "none": "Nie ma jeszcze żadnego wydania. Pojawi się tutaj, gdy tylko zostanie opublikowane.",
+    "error": "Nie udało się teraz połączyć z GitHubem. Przyciski otwierają stronę wydań.",
+    "steps_title": "Jak uruchomić ROM",
+    "steps": [
+      "Pobierz plik .zip dla swojego standardu telewizji i rozpakuj go.",
+      "Otwórz plik .bin w emulatorze Atari 2600 na komputerze lub telefonie.",
+      "Na prawdziwym Atari 2600 lub 7800 skopiuj plik .bin na kartridż flash."
+    ],
+    "source": "Wolisz zbudować grę samodzielnie? Kod źródłowy i instrukcja budowania są na {github}."
+  },
+  "faq": {
+    "title": "Najczęstsze pytania",
+    "items": [
+      ["Czy to jest darmowe?", "Tak. Demo można za darmo pobrać, grać w nie i udostępniać. Edycja komercyjna to osobny produkt, którego nie obejmuje darmowa {license}."],
+      ["Czy mogę zrobić port, hack albo fangrę?", "Tak, o ile jej nie sprzedajesz. Szczegóły opisuje {license}."],
+      ["Czy gra jest w moim języku?", "Gra prawie nie ma tekstu: tylko dwa słowa w menu i napisy końcowe. Ta strona jest dostępna w 31 językach."],
+      ["Czy ta strona zbiera moje dane?", "Nie. Nie ma plików cookie ani śledzenia. Strona wczytuje silnik Phaser z jsDelivr i pobiera z GitHuba publiczne dane o wydaniach i zgłoszeniach."]
+    ]
+  },
+  "changelog": {
+    "title": "Ostatnie zmiany",
+    "intro": "Wszystkie wersje Aladu Zero i to, co się zmieniło. Notatki są po angielsku, tak jak w repozytorium.",
+    "full": "Pełny dziennik zmian na GitHubie"
+  },
+  "troubleshooting": {
+    "title": "Rozwiązywanie problemów",
+    "items": [
+      ["Obraz się przewija lub kolory są złe", "ROM nie pasuje do standardu twojego telewizora. Niektóre emulatory odczytują standard z nazwy pliku; w innych wybierz go w ustawieniach. {pick}"],
+      ["Joystick nic nie robi", "W emulatorze przypisz klawiaturę lub pad do lewego joysticka dla gracza 1 i do prawego dla gracza 2."],
+      ["Gest nie działa", "Stuknięcia muszą być szybkie. Niektóre ruchy działają dopiero po pokonaniu ich ducha. {howto}"],
+      ["Gra nie uruchamia się na moim kartridżu flash", "Aladu Zero używa kartridża 32K ze standardowym bankswitchingiem F4. Sprawdź, czy twój kartridż go obsługuje i czy plik ma rozszerzenie .bin."],
+      ["Gra wydaje się wolniejsza", "Wersje PAL, PAL-N i SECAM działają w 50 klatkach na sekundę, tak jak te telewizory. Na ekranie 60 Hz wybierz NTSC lub PAL60."]
+    ],
+    "reported_title": "Zgłoszone przez graczy",
+    "reported_intro": "Zgłoszenia otwarte na GitHubie. Zamknięte zostały naprawione lub otrzymały odpowiedź.",
+    "open": "Otwarte",
+    "closed": "Zamknięte",
+    "updated": "zaktualizowano {date}",
+    "none": "Nie ma jeszcze żadnych zgłoszeń.",
+    "error": "Nie udało się teraz wczytać zgłoszeń.",
+    "all": "Wszystkie zgłoszenia na GitHubie",
+    "still": "Nadal masz problem? Zajrzyj tam, gdzie jest {bug}, albo zapytaj społeczność w {discussions}."
+  },
+  "bug": {
+    "title": "Zgłoś błąd",
+    "intro": "Znalazłeś błąd? Opisz, co się stało. Przycisk otworzy nowe zgłoszenie na GitHubie z już wypełnionym formularzem: sprawdź je i wyślij.",
+    "f_title": "Krótki tytuł",
+    "f_title_ph": "Przykład: Aladu przenika przez podłogę w Jaskiniach",
+    "f_what": "Co się stało?",
+    "f_what_ph": "Co zobaczyłeś i czego się spodziewałeś?",
+    "f_steps": "Jak możemy to powtórzyć?",
+    "f_steps_ph": "1. Uruchom tryb fabularny\n2. …",
+    "f_version": "Wersja gry",
+    "f_tv": "Standard telewizji",
+    "f_tv_unknown": "Nie wiem",
+    "f_platform": "Gdzie grałeś?",
+    "f_platform_ph": "Przykład: nazwa i wersja emulatora albo prawdziwe Atari 2600 z kartridżem flash",
+    "note": "Potrzebujesz darmowego konta GitHub. Zgłoszenie jest publiczne, więc nie podawaj danych osobowych. Na GitHubie możesz dołączyć zrzuty ekranu i filmy.",
+    "any_lang": "Możesz pisać w dowolnym języku.",
+    "submit": "Przejdź do GitHuba",
+    "other": "Nie masz pewności, czy to błąd? Zapytaj społeczność w {discussions}."
+  },
+  "contact": {
+    "title": "Kontakt",
+    "business_title": "Licencje i współpraca",
+    "business": "W sprawie licencji, wydania, edycji fizycznych, prasy i innych spraw handlowych napisz na {email}.",
+    "community_title": "Społeczność",
+    "community": "Pytania, pomysły, fan art i projekty fanów: dołącz do rozmowy w {discussions}.",
+    "social_title": "Obserwuj Aladu",
+    "social": "Wieści i klipy z drogi na zachód."
+  },
+  "nojs": {
+    "title": "Aladu czeka na JavaScript",
+    "text": "Ta strona potrzebuje JavaScriptu, żeby działać. Włącz go i chodź pograć: nie pożałujesz.",
+    "hint": "W ustawieniach przeglądarki znajdź JavaScript i zezwól na niego w tej witrynie. Potem odśwież stronę.",
+    "reload": "Odśwież stronę"
+  },
+  "footer": {
+    "motion": "Przejście między stronami",
+    "motion_full": "Pełne",
+    "motion_calm": "Spokojne",
+    "languages": "Języki",
+    "copyright": "© {year} Matheus de Franco. Aladu, jego postacie i grafika są dziełami Matheusa de Franco.",
+    "license": "Licencja",
+    "source": "Kod źródłowy",
+    "trademark": "Atari i Atari 2600 są znakami towarowymi Atari Interactive, Inc. Aladu Zero to niezależna gra homebrew, niepowiązana z Atari."
+  },
+  "notfound": {
+    "title": "Zagubiony w Umbral",
+    "text": "Ta strona rozsypała się w piasek. Podejdź do jednej z bram powyżej albo wróć na początek.",
+    "home": "Wróć na początek"
+  }
+}

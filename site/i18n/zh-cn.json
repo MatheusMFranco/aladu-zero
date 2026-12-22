@@ -1,0 +1,273 @@
+{
+  "lang": {"name": "简体中文"},
+  "meta": {
+    "home_title": "Aladu Zero：Atari 2600 幽灵 Roguelite 游戏",
+    "home_desc": "Aladu Zero 是一款免费的 Atari 2600 自制游戏，一击即倒的 Roguelite。系着红围巾的沉默小狗穿越五个闹鬼区域，夺取十个幽灵的力量，直面死神。",
+    "about_title": "关于游戏",
+    "about_desc": "Aladu Zero 的故事、截图、玩法、规则，以及这款 Atari 2600 Roguelite 的平均游戏时长。",
+    "ghosts_title": "幽灵",
+    "ghosts_desc": "认识 Aladu Zero 中的十个守护幽灵和它们各自赐予的力量、各区域游荡的灵体，以及最终头目死神。",
+    "download_title": "下载试玩版",
+    "download_desc": "下载 Atari 2600 版 Aladu Zero 免费试玩版：提供 NTSC、PAL-M、PAL、PAL60、PAL-N 和 SECAM 的 ROM，适用于模拟器和实机。",
+    "faq_title": "常见问题",
+    "faq_desc": "关于 Aladu Zero 的解答：价格、同人作品、语言和隐私。",
+    "changelog_title": "最近更新",
+    "changelog_desc": "Aladu Zero 的所有版本及每个版本的改动。",
+    "troubleshooting_title": "故障排除",
+    "troubleshooting_desc": "Aladu Zero 在模拟器和实机上常见问题的解决方法，以及玩家在 GitHub 上反馈的 issue。",
+    "bug_title": "报告错误",
+    "bug_desc": "在 Aladu Zero 中发现了错误？在这里描述，然后打开一个已预填信息的 GitHub issue。",
+    "contact_title": "联系",
+    "contact_desc": "Aladu Zero 的授权与商务联系方式，以及 GitHub Discussions 上的玩家社区。"
+  },
+  "nav": {
+    "home": "首页",
+    "about": "关于",
+    "ghosts": "幽灵",
+    "download": "下载",
+    "changelog": "更新",
+    "faq": "常见问题",
+    "troubleshooting": "帮助",
+    "bug": "报告错误",
+    "contact": "联系",
+    "community": "社区",
+    "wiki": "Wiki"
+  },
+  "links": {
+    "license": "许可证",
+    "bug": "错误报告表单"
+  },
+  "ui": {
+    "skip": "跳到正文",
+    "language": "语言",
+    "read_in": "以简体中文阅读本站",
+    "close": "关闭",
+    "menu": "主菜单",
+    "game_label": "Aladu 在菜单的门之间行走",
+    "hint_keys": "[← →] 行走 · [↑] 跳跃 · [↓] 进入门 · [空格] 挥砍 · 或点击一扇门",
+    "hint_touch": "轻触一扇门即可进入",
+    "loading": "加载中…",
+    "unreleased": "开发中",
+    "logo_alt": "显像管电视屏幕上的 Aladu Zero 标志",
+    "og_alt": "系着红围巾的黑狗 Aladu 站在红月前，十个幽灵环绕四周"
+  },
+  "home": {
+    "eyebrow": "Atari 2600 · Roguelite · 1 或 2 名玩家",
+    "title": "穿越闹鬼的西方。夺取十个幽灵的力量。击败死神。",
+    "text": "系着红围巾的沉默小狗 Aladu 向西朝落日走去，前往亡者之地 Umbral。",
+    "cta_download": "下载免费试玩版",
+    "cta_ghosts": "认识幽灵们",
+    "features_title": "等待你的是",
+    "features": [
+      {"t": "一击即倒，始终公平", "d": "任何伤害都会让 Aladu 化为沙土，但每次攻击都有预兆，三秒后你又能重新上路。"},
+      {"t": "十种幽灵之力", "d": "每击败一个守护者就会得到一条新围巾：飞行、在天花板上行走、穿墙、冲刺、雷电等等。"},
+      {"t": "每局都是新地图", "d": "五个区域各有天气、灵体和秘密，每次开局都会重新生成。"},
+      {"t": "双人对战", "d": "两名玩家攀登高塔，捕捉幽灵，用它们的力量互相对抗。"}
+    ],
+    "made_title": "为真正的主机而生",
+    "made_text": "Aladu Zero 可在未经改装、只有 128 字节内存的 Atari 2600 上运行，也能在任何 Atari 2600 模拟器中运行。"
+  },
+  "about": {
+    "title": "关于游戏",
+    "story_title": "故事",
+    "story": [
+      "Aladu 是一只系着红围巾的沉默小狗。它向西朝落日走去，要抵达亡者之地 Umbral，亲自直面死神。",
+      "十个守护幽灵挡住了去路。每击败一个，它的力量就会留在圣物匣中。"
+    ],
+    "zones": "Aladu 与 Umbral 之间隔着五个区域：竹林、寺庙、墓地、洞窟和山峰。每个区域都有自己的天气、自己的灵体，以及藏在假墙后的神社。",
+    "shots_title": "截图",
+    "shots": {
+      "guardian": "守护者之战。",
+      "powers": "幽灵之力与终极技。",
+      "versus": "对战：两名玩家在高塔上交战。"
+    },
+    "howto_title": "玩法",
+    "howto_intro": "你只需要一个单键摇杆。除了行走、跳跃和挥砍，其余操作都是手势：快速拨动摇杆，每次间隔不超过 0.2 秒。",
+    "controls": [
+      ["← →", "行走"],
+      ["↑", "跳跃"],
+      ["↑↑", "二段跳"],
+      ["↓", "蹲下"],
+      ["↑ ↓", "上下梯子"],
+      ["按键", "用剑挥砍，或使用当前围巾的力量"],
+      ["按住按键，原地不动", "查克拉：充满灵力槽"],
+      ["在地面上 ↓↓", "在剑和已获得的围巾之间切换"],
+      ["←← · →→", "冲刺，击败恶鬼之后"],
+      ["←←← · →→→", "疾驰，击败雷兽之后"],
+      ["↑↑↑", "飞行，击败天使之后"],
+      ["↓ + 按键，灵力槽满", "终极技，击败全部十个幽灵之后"]
+    ],
+    "moves": {
+      "title": "每个幽灵的力量",
+      "pause": "暂停动画",
+      "play": "播放动画"
+    },
+    "rules_title": "规则",
+    "rules": [
+      "一击 Aladu 就会倒下。三秒后它会回到起点的神社，中间没有任何菜单。",
+      "只要主机开着，力量就会在多局之间留在圣物匣中，被击败的守护者不会再回来。",
+      "每种力量都会消耗灵力槽。剑是免费的。",
+      "每次敌人攻击前都会有姿势、闪光和声音作为预兆。"
+    ],
+    "versus_title": "对战模式",
+    "versus": "两名玩家，两个摇杆，一座高塔。向上攀登，捕捉出现在竞技场中的幽灵，用它们的力量互相对抗。每名玩家有六条命。",
+    "time_title": "平均游戏时长",
+    "time": [
+      ["约 15 分钟", "完美通关一局"],
+      ["约 1 小时", "包括死亡与学习在内，击败死神"]
+    ],
+    "time_note": "一局只需几分钟，短暂休息时就能玩一把。"
+  },
+  "ghosts": {
+    "title": "幽灵",
+    "intro": "十个守护幽灵挡住了通往 Umbral 的路，每个区域两个，顺序每局都会变化。每个幽灵都用自己的力量战斗。击败它，它的魂魄就会从沙中升起；触碰它，那份力量就会成为 Aladu 的新围巾。",
+    "fights": "战斗方式",
+    "power": "Aladu 获得什么",
+    "scarf": "围巾",
+    "lives": "生命",
+    "colors": {
+      "red": "红色", "white": "白色", "cyan": "青色", "purple": "紫色", "brown": "棕色", "pink": "粉色",
+      "blue": "蓝色", "orange": "橙色", "green": "绿色", "ice": "冰蓝色", "yellow": "黄色"
+    },
+    "list": {
+      "angel": {"name": "天使", "fights": "高飞，保持距离并射击。", "power": "飞行。系上白围巾时 Aladu 可以自由飞翔，↑↑↑ 则让它戴任何围巾都能飞。"},
+      "wraith": {"name": "怨魂", "fights": "消失后出现在你身后。", "power": "重力反转。Aladu 在任何房间都能倒立行走在天花板上。"},
+      "phantom": {"name": "幻影", "fights": "边走边闪烁，然后猛扑过来。", "power": "穿墙的光环。按住 ↓ 还能穿过平台落下。"},
+      "poltergeist": {"name": "骚灵", "fights": "把物体抛成弧线扔过来。", "power": "停在半空中、可以踩上去的实体物件。借助它的念力，剑可以把子弹打回去。"},
+      "banshee": {"name": "报丧女妖", "fights": "一声短促的尖叫。", "power": "消除子弹并推开敌人的环形光环。剑也能消除子弹。"},
+      "oni": {"name": "恶鬼", "fights": "猛冲过来。", "power": "冲刺，也可用 ←← 或 →→ 发动。Aladu 甚至能顶住本会压扁它的妖怪平台。"},
+      "demon": {"name": "恶魔", "fights": "从远处投掷火球。", "power": "横穿整个屏幕的远程射击。灵力槽满时 Aladu 跑得更快。"},
+      "yokai": {"name": "妖怪", "fights": "在你所在的列召唤闪电。", "power": "在敌人所在的列落下闪电。敌人的预兆也会持续更久。"},
+      "hantu": {"name": "汉图", "fights": "放出沿地面奔跑的尖刺。跳过去！", "power": "从地面突起的石刺。整个冲刺过程无敌。"},
+      "raiju": {"name": "雷兽", "fights": "疾驰穿越竞技场。", "power": "疾驰：Aladu 穿墙冲到屏幕另一侧，也可用 ←←← 或 →→→ 发动。"}
+    },
+    "death_title": "死神",
+    "death": "最终头目在 Umbral 等候。死神有九条命，分为三个阶段，每阶段三条，每个阶段都会带来新的冲刺、火球和俯冲。它保持距离，在竞技场另一侧出现，每次被击中后都会变得无法触碰。",
+    "ult_title": "终极技",
+    "ult": "当十个幽灵全部收入圣物匣且灵力槽已满时，↓ + 按键会让屏幕颜色反转半秒，并消灭屏幕上的敌人。守护者或死神会失去一条命。",
+    "spirits_title": "游荡的灵体",
+    "spirits_intro": "在守护者之间的区域里，出没着巴西民间传说中的灵体。有些房间一个都没有：在那里，危险来自伪装成平台的妖怪。",
+    "kinds": {"chaser": "追击型", "hopper": "跳跃型", "keeper": "射击型"},
+    "spirits": {
+      "hitodama": {"name": "库拉坎加", "d": "内藏诅咒头颅的火球，逼近后猛冲。"},
+      "kasa": {"name": "萨西", "d": "一蹦一跳朝你而来的独脚捣蛋鬼。"},
+      "gaki": {"name": "科尔波·塞科", "d": "天堂和地狱都不收的干枯亡魂，保持距离并射击。"},
+      "onryo": {"name": "马平瓜里", "d": "追猎你的独眼长毛巨人。"},
+      "chochin": {"name": "库亚", "d": "扑向你的大头诅咒之魂。"},
+      "ittan": {"name": "苏因达拉", "d": "叫声如撕裂布匹、预告死亡的猫头鹰，从远处射击。"}
+    }
+  },
+  "download": {
+    "title": "下载试玩版",
+    "intro": "试玩版是 Aladu Zero 的免费版本，由公开仓库构建。",
+    "latest": "最新版本",
+    "released": "发布于 {date}",
+    "notes": "发布说明",
+    "pick_title": "选择你的电视制式",
+    "pick_intro": "每个版本为每种电视制式各提供一个 ROM。不确定？选 NTSC：所有模拟器都能运行。如果在中国大陆的真实电视上玩，请选择 PAL。",
+    "col_version": "版本",
+    "col_where": "适用地区",
+    "col_file": "文件",
+    "tv": {
+      "NTSC": "美国、加拿大、墨西哥、日本及大多数模拟器",
+      "PAL-M": "巴西（即 NTSC ROM）",
+      "PAL": "欧洲、澳大利亚及其他 PAL 地区",
+      "PAL60": "支持 60 Hz 的 PAL 主机和电视",
+      "PAL-N": "阿根廷、巴拉圭和乌拉圭",
+      "SECAM": "法国及其他 SECAM 地区"
+    },
+    "button": "下载",
+    "all": "GitHub 上的所有版本",
+    "none": "目前还没有发布版本。一经发布就会显示在这里。",
+    "error": "暂时无法连接 GitHub。按钮将改为打开发布页面。",
+    "steps_title": "如何运行 ROM",
+    "steps": [
+      "下载适合你电视制式的 .zip 并解压。",
+      "在电脑或手机上用 Atari 2600 模拟器打开 .bin 文件。",
+      "在 Atari 2600 或 7800 实机上，将 .bin 复制到闪存卡带中。"
+    ],
+    "source": "想自己构建？源代码和构建步骤都在 {github} 上。"
+  },
+  "faq": {
+    "title": "常见问题",
+    "items": [
+      ["免费吗？", "是的。试玩版可以免费下载、游玩和分享。商业版是独立产品，不适用免费{license}。"],
+      ["我可以制作移植版、修改版或同人游戏吗？", "可以，只要不出售。详情请见{license}。"],
+      ["游戏支持我的语言吗？", "游戏中几乎没有文字：只有两个菜单词和制作人员名单。本站提供 31 种语言。"],
+      ["本站会收集我的数据吗？", "不会。没有 Cookie，也没有跟踪。页面从 jsDelivr 加载 Phaser 引擎，并从 GitHub 读取版本和 issue 的公开数据。"]
+    ]
+  },
+  "changelog": {
+    "title": "最近更新",
+    "intro": "Aladu Zero 的所有版本及改动。说明为英文，与仓库中一致。",
+    "full": "GitHub 上的完整更新日志"
+  },
+  "troubleshooting": {
+    "title": "故障排除",
+    "items": [
+      ["画面滚动或颜色不对", "ROM 与你的电视制式不符。有些模拟器会根据文件名判断制式；其他模拟器请在设置中选择。 {pick}"],
+      ["摇杆没有反应", "在模拟器中，把键盘或手柄映射到玩家 1 的左摇杆和玩家 2 的右摇杆。"],
+      ["手势不起作用", "拨动必须快速。有些动作要先击败对应的幽灵才能使用。 {howto}"],
+      ["游戏在我的闪存卡带上无法启动", "Aladu Zero 使用采用标准 F4 换页的 32K 卡带。请确认你的卡带支持该方式，并且文件扩展名仍为 .bin。"],
+      ["游戏感觉变慢了", "PAL、PAL-N 和 SECAM 版本与这些电视一样以每秒 50 帧运行。在 60 Hz 屏幕上请选择 NTSC 或 PAL60。"]
+    ],
+    "reported_title": "玩家反馈",
+    "reported_intro": "在 GitHub 上提交的 issue。已关闭的表示已修复或已答复。",
+    "open": "进行中",
+    "closed": "已关闭",
+    "updated": "更新于 {date}",
+    "none": "目前还没有反馈的 issue。",
+    "error": "暂时无法加载 issue。",
+    "all": "GitHub 上的所有 issue",
+    "still": "还是没解决？请使用{bug}，或到 {discussions} 向社区求助。"
+  },
+  "bug": {
+    "title": "报告错误",
+    "intro": "发现了错误？告诉我们发生了什么。按钮会在 GitHub 上打开一个已填好此表单内容的新 issue：检查后提交即可。",
+    "f_title": "简短标题",
+    "f_title_ph": "例如：Aladu 在洞窟中穿过地板掉下去",
+    "f_what": "发生了什么？",
+    "f_what_ph": "你看到了什么？你本来期望看到什么？",
+    "f_steps": "如何重现？",
+    "f_steps_ph": "1. 开始故事模式\n2. …",
+    "f_version": "游戏版本",
+    "f_tv": "电视制式",
+    "f_tv_unknown": "不知道",
+    "f_platform": "你在哪里玩的？",
+    "f_platform_ph": "例如：模拟器的名称和版本，或使用闪存卡带的 Atari 2600 实机",
+    "note": "你需要一个免费的 GitHub 帐号。报告是公开的，请勿填写个人信息。在 GitHub 上可以附加截图和视频。",
+    "any_lang": "你可以用任何语言书写。",
+    "submit": "前往 GitHub 继续",
+    "other": "不确定是不是错误？到 {discussions} 问问社区吧。"
+  },
+  "contact": {
+    "title": "联系",
+    "business_title": "授权与商务",
+    "business": "授权、发行、实体版、媒体及其他商业事宜，请发邮件至 {email}。",
+    "community_title": "社区",
+    "community": "问题、想法、同人画和同人作品：欢迎到 {discussions} 加入讨论。",
+    "social_title": "关注 Aladu",
+    "social": "西行路上的新闻和短片。"
+  },
+  "nojs": {
+    "title": "Aladu 正在等待 JavaScript",
+    "text": "本页面需要 JavaScript 才能运行。开启它，来玩吧，你不会后悔的。",
+    "hint": "在浏览器设置中找到 JavaScript，允许本网站使用，然后重新加载页面。",
+    "reload": "重新加载页面"
+  },
+  "footer": {
+    "motion": "页面切换",
+    "motion_full": "完整",
+    "motion_calm": "柔和",
+    "languages": "语言",
+    "copyright": "© {year} Matheus de Franco。Aladu 及其角色和美术均为 Matheus de Franco 的作品。",
+    "license": "许可证",
+    "source": "源代码",
+    "trademark": "Atari 和 Atari 2600 是 Atari Interactive, Inc. 的商标。Aladu Zero 是独立的自制游戏，与 Atari 无关。"
+  },
+  "notfound": {
+    "title": "迷失在 Umbral",
+    "text": "这个页面已化为沙土。走向上方的任意一扇门，或者回到起点。",
+    "home": "回到起点"
+  }
+}

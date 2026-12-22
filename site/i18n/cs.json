@@ -1,0 +1,273 @@
+{
+  "lang": {"name": "Čeština"},
+  "meta": {
+    "home_title": "Aladu Zero: duchařský roguelite pro Atari 2600",
+    "home_desc": "Aladu Zero je bezplatná homebrew hra pro Atari 2600: roguelite, kde stačí jeden zásah. Mlčenlivý pes s červenou šálou prochází pěti strašidelnými zónami, přebírá síly deseti duchů a utká se se Smrtí.",
+    "about_title": "O hře",
+    "about_desc": "Příběh Aladu Zero, snímky obrazovky, jak hrát, pravidla a průměrná herní doba tohoto roguelite pro Atari 2600.",
+    "ghosts_title": "Duchové",
+    "ghosts_desc": "Seznamte se s deseti duchy strážci z Aladu Zero a silou, kterou každý dává, s bloudícími duchy zón a se Smrtí, posledním bossem.",
+    "download_title": "Stáhnout demo",
+    "download_desc": "Stáhněte si bezplatné demo Aladu Zero pro Atari 2600: ROM pro NTSC, PAL-M, PAL, PAL60, PAL-N a SECAM, pro emulátory i skutečné konzole.",
+    "faq_title": "Časté dotazy",
+    "faq_desc": "Odpovědi o Aladu Zero: cena, fanouškovské projekty, jazyky a soukromí.",
+    "changelog_title": "Poslední změny",
+    "changelog_desc": "Všechny verze Aladu Zero a co se v každé změnilo.",
+    "troubleshooting_title": "Řešení problémů",
+    "troubleshooting_desc": "Řešení častých problémů s Aladu Zero v emulátorech i na skutečných konzolích a hlášení hráčů na GitHubu.",
+    "bug_title": "Nahlásit chybu",
+    "bug_desc": "Našli jste v Aladu Zero chybu? Popište ji tady a otevřete na GitHubu issue s již vyplněnými údaji.",
+    "contact_title": "Kontakt",
+    "contact_desc": "Kontakt pro licence a obchodní záležitosti Aladu Zero a komunita hráčů na GitHub Discussions."
+  },
+  "nav": {
+    "home": "Domů",
+    "about": "O hře",
+    "ghosts": "Duchové",
+    "download": "Stáhnout",
+    "changelog": "Změny",
+    "faq": "FAQ",
+    "troubleshooting": "Pomoc",
+    "bug": "Nahlásit chybu",
+    "contact": "Kontakt",
+    "community": "Komunita",
+    "wiki": "Wiki"
+  },
+  "links": {
+    "license": "licenci",
+    "bug": "formulář pro hlášení chyb"
+  },
+  "ui": {
+    "skip": "Přejít na obsah",
+    "language": "Jazyk",
+    "read_in": "Číst tento web česky",
+    "close": "Zavřít",
+    "menu": "Hlavní nabídka",
+    "game_label": "Aladu chodí mezi branami nabídky",
+    "hint_keys": "[← →] chůze · [↑] skok · [↓] vstoupit do brány · [Mezerník] úder · nebo klikněte na bránu",
+    "hint_touch": "Klepnutím na bránu vstoupíte",
+    "loading": "Načítání…",
+    "unreleased": "Ve vývoji",
+    "logo_alt": "Logo Aladu Zero na obrazovce CRT televize",
+    "og_alt": "Aladu, černý pes s červenou šálou, před rudým měsícem, obklopený deseti duchy"
+  },
+  "home": {
+    "eyebrow": "Atari 2600 · Roguelite · 1 nebo 2 hráči",
+    "title": "Projděte strašidelný západ. Vezměte sílu deseti duchů. Porazte Smrt.",
+    "text": "Aladu, mlčenlivý pes s červenou šálou, putuje na západ vstříc zapadajícímu slunci, aby došel do Umbralu, země mrtvých.",
+    "cta_download": "Stáhnout bezplatné demo",
+    "cta_ghosts": "Seznamte se s duchy",
+    "features_title": "Co vás čeká",
+    "features": [
+      {"t": "Jeden zásah, vždy férově", "d": "Každé zranění promění Aladua v písek, ale každý útok je ohlášen a o tři sekundy později jste zpátky na cestě."},
+      {"t": "Deset duchovních sil", "d": "Každý poražený strážce se stane novou šálou: let, chůze po stropě, procházení zdmi, výpad, blesky a další."},
+      {"t": "Nová mapa v každém běhu", "d": "Pět zón s vlastním počasím, duchy a tajemstvími, sestavených znovu při každém startu."},
+      {"t": "Versus pro dva", "d": "Dva hráči šplhají na věž, chytají duchy a používají jejich síly proti sobě."}
+    ],
+    "made_title": "Vytvořeno pro skutečnou konzoli",
+    "made_text": "Aladu Zero běží na neupraveném Atari 2600 s jeho 128 bajty RAM a v libovolném emulátoru Atari 2600."
+  },
+  "about": {
+    "title": "O hře",
+    "story_title": "Příběh",
+    "story": [
+      "Aladu je mlčenlivý pes s červenou šálou. Putuje na západ, vstříc zapadajícímu slunci, aby došel do Umbralu, země mrtvých, a postavil se samotné Smrti.",
+      "Cestu blokuje deset duchů strážců. Každý, koho porazí, zanechá svou sílu v Relikviáři."
+    ],
+    "zones": "Mezi Aladuem a Umbralem leží pět zón: Bambusový háj, Chrám, Hřbitov, Jeskyně a Hora. Každá má vlastní počasí, vlastní duchy a skrytou svatyni za falešnou zdí.",
+    "shots_title": "Snímky obrazovky",
+    "shots": {
+      "guardian": "Souboj se strážcem.",
+      "powers": "Síly duchů a ultimátní útok.",
+      "versus": "Versus: dva hráči bojují na věži."
+    },
+    "howto_title": "Jak hrát",
+    "howto_intro": "Potřebujete jeden joystick s jedním tlačítkem. Vše kromě chůze, skákání a úderu je gesto: rychlé ťuknutí páčkou nejvýše 0,2 sekundy po sobě.",
+    "controls": [
+      ["← →", "Chůze"],
+      ["↑", "Skok"],
+      ["↑↑", "Dvojskok"],
+      ["↓", "Přikrčení"],
+      ["↑ ↓", "Lezení po žebřících nahoru a dolů"],
+      ["Tlačítko", "Úder mečem nebo použití síly aktuální šály"],
+      ["Držené tlačítko, na místě", "Čakra: doplní ukazatel ducha"],
+      ["↓↓ na zemi", "Přepínání mezi mečem a získanými šálami"],
+      ["←← · →→", "Výpad, po poražení Oni"],
+      ["←←← · →→→", "Zrychlení, po poražení Raidžú"],
+      ["↑↑↑", "Let, po poražení Anděla"],
+      ["↓ + Tlačítko, plný ukazatel", "Ultimátní útok, po poražení všech deseti duchů"]
+    ],
+    "moves": {
+      "title": "Síla každého ducha",
+      "pause": "Pozastavit animace",
+      "play": "Přehrát animace"
+    },
+    "rules_title": "Pravidla",
+    "rules": [
+      "Jeden zásah a Aladu padne. O tři sekundy později je zpět ve startovní svatyni, bez jakýchkoli nabídek mezi tím.",
+      "Síly zůstávají v Relikviáři mezi běhy, dokud je konzole zapnutá, a poražení strážci se nevracejí.",
+      "Každá síla spotřebuje ukazatel ducha. Meč je zdarma.",
+      "Každý nepřátelský útok ohlásí póza, záblesk a zvuk."
+    ],
+    "versus_title": "Režim versus",
+    "versus": "Dva hráči, dva joysticky, jedna věž. Šplhejte, chytejte duchy, kteří se objeví v aréně, a používejte jejich síly proti sobě. Každý hráč má šest životů.",
+    "time_title": "Průměrná herní doba",
+    "time": [
+      ["Asi 15 minut", "na dokonalý běh"],
+      ["Asi 1 hodina", "do poražení Smrti, včetně smrtí a učení"]
+    ],
+    "time_note": "Jeden běh trvá pár minut, takže se hra vejde do krátké přestávky."
+  },
+  "ghosts": {
+    "title": "Duchové",
+    "intro": "Cestu do Umbralu blokuje deset duchů strážců, dva v každé zóně, a jejich pořadí se v každém běhu mění. Každý bojuje svou vlastní silou. Porazte ho a jeho duch vystoupí z písku: dotkněte se ho a ta síla se stane novou šálou pro Aladua.",
+    "fights": "Jak bojuje",
+    "power": "Co Aladu získá",
+    "scarf": "Šála",
+    "lives": "Životy",
+    "colors": {
+      "red": "červená", "white": "bílá", "cyan": "azurová", "purple": "fialová", "brown": "hnědá", "pink": "růžová",
+      "blue": "modrá", "orange": "oranžová", "green": "zelená", "ice": "ledově modrá", "yellow": "žlutá"
+    },
+    "list": {
+      "angel": {"name": "Anděl", "fights": "Létá vysoko, drží si odstup a střílí.", "power": "Let. S bílou šálou Aladu volně létá a ↑↑↑ mu umožní létat s jakoukoli šálou."},
+      "wraith": {"name": "Přízrak", "fights": "Zmizí a objeví se za vámi.", "power": "Obrácení gravitace. Aladu chodí po stropě v jakékoli místnosti."},
+      "phantom": {"name": "Fantom", "fights": "Při chůzi bliká a pak vyrazí.", "power": "Aura, která prochází zdmi. Držením ↓ propadnete i plošinami."},
+      "poltergeist": {"name": "Poltergeist", "fights": "Hází předměty v oblouku.", "power": "Pevné předměty, které se zastaví ve vzduchu, abyste na ně mohli vylézt. Telekineze umožní meči odrážet střely."},
+      "banshee": {"name": "Banshee", "fights": "Krátký výkřik.", "power": "Prstencová aura, která maže střely a odhání nepřátele. Meč střely maže také."},
+      "oni": {"name": "Oni", "fights": "Vyrazí ve výpadu.", "power": "Výpad, také pomocí ←← nebo →→. Aladu dokáže dokonce zadržet plošiny jókai, které by ho rozdrtily."},
+      "demon": {"name": "Démon", "fights": "Hází ohnivé koule z dálky.", "power": "Střela s dlouhým dosahem, která přeletí celou obrazovku. S plným ukazatelem Aladu běhá rychleji."},
+      "yokai": {"name": "Jókai", "fights": "Svolává blesk na váš sloupec.", "power": "Blesk do sloupce nepřítele. Varování nepřátel navíc trvají déle."},
+      "hantu": {"name": "Hantu", "fights": "Pošle po zemi běžící bodec. Přeskočte ho!", "power": "Kamenný bodec, který vyraší ze země. Celý výpad je nezranitelný."},
+      "raiju": {"name": "Raidžú", "fights": "Prolétne arénou ve zrychlení.", "power": "Zrychlení: Aladu prosviští na druhou stranu obrazovky skrz zdi, také pomocí ←←← nebo →→→."}
+    },
+    "death_title": "Smrt",
+    "death": "Poslední boss čeká v Umbralu. Má devět životů ve třech fázích po třech a každá fáze přináší nové výpady, ohnivé koule a střemhlavé útoky. Drží si odstup, objevuje se na druhé straně arény a po každém zásahu se stává nehmotnou.",
+    "ult_title": "Ultimátní útok",
+    "ult": "Se všemi deseti duchy v Relikviáři a plným ukazatelem ↓ + Tlačítko na půl sekundy převrátí barvy a zničí nepřítele na obrazovce. Strážce nebo Smrt přijde o jeden život.",
+    "spirits_title": "Bloudící duchové",
+    "spirits_intro": "Mezi strážci zóny straší duchové z brazilského folklóru. Některé místnosti žádné nemají: tam jsou nebezpečím jókai převlečení za plošiny.",
+    "kinds": {"chaser": "Pronásledovatel", "hopper": "Skokan", "keeper": "Střelec"},
+    "spirits": {
+      "hitodama": {"name": "Curacanga", "d": "Ohnivá koule s prokletou hlavou uvnitř. Přiblíží se a vyrazí."},
+      "kasa": {"name": "Saci", "d": "Jednonohý šibal, který k vám skáče."},
+      "gaki": {"name": "Corpo-Seco", "d": "Vyschlá duše, kterou nechtělo nebe ani peklo. Drží odstup a střílí."},
+      "onryo": {"name": "Mapinguari", "d": "Chlupatý jednooký obr, který vás pronásleduje."},
+      "chochin": {"name": "Cuia", "d": "Prokletá duše s obrovskou hlavou, která na vás skočí."},
+      "ittan": {"name": "Suindara", "d": "Sova, jejíž křik zní jako trhané plátno a věstí smrt. Střílí z dálky."}
+    }
+  },
+  "download": {
+    "title": "Stáhnout demo",
+    "intro": "Demo je bezplatná edice Aladu Zero sestavená z otevřeného repozitáře.",
+    "latest": "Nejnovější verze",
+    "released": "vydáno {date}",
+    "notes": "Poznámky k vydání",
+    "pick_title": "Vyberte televizní normu",
+    "pick_intro": "Každé vydání má jednu ROM pro každou televizní normu. Nevíte? Vyberte NTSC: běží v každém emulátoru. Pro skutečnou televizi v Česku vyberte PAL.",
+    "col_version": "Verze",
+    "col_where": "Kde",
+    "col_file": "Soubor",
+    "tv": {
+      "NTSC": "USA, Kanada, Mexiko, Japonsko a většina emulátorů",
+      "PAL-M": "Brazílie (je to ROM NTSC)",
+      "PAL": "Evropa, Austrálie a další země PAL",
+      "PAL60": "Konzole a televize PAL, které zvládnou 60 Hz",
+      "PAL-N": "Argentina, Paraguay a Uruguay",
+      "SECAM": "Francie a další země SECAM"
+    },
+    "button": "Stáhnout",
+    "all": "Všechna vydání na GitHubu",
+    "none": "Zatím nevyšlo žádné vydání. Objeví se tady, jakmile bude zveřejněno.",
+    "error": "GitHub teď není dostupný. Tlačítka místo toho otevřou stránku vydání.",
+    "steps_title": "Jak spustit ROM",
+    "steps": [
+      "Stáhněte .zip pro svou televizní normu a rozbalte ho.",
+      "Otevřete soubor .bin v emulátoru Atari 2600 na počítači nebo telefonu.",
+      "Na skutečném Atari 2600 nebo 7800 zkopírujte .bin na flash cartridge."
+    ],
+    "source": "Chcete si ho sestavit sami? Zdrojový kód a postup sestavení najdete na {github}."
+  },
+  "faq": {
+    "title": "Časté dotazy",
+    "items": [
+      ["Je zdarma?", "Ano. Demo si můžete zdarma stáhnout, hrát a sdílet. Komerční edice je samostatný produkt a bezplatná licence se na ni nevztahuje; přečtěte si {license}."],
+      ["Mohu udělat port, hack nebo fanouškovskou hru?", "Ano, pokud ji neprodáváte. Podrobnosti najdete, když si přečtete {license}."],
+      ["Je hra v mém jazyce?", "Hra nemá skoro žádný text: jen dvě slova v nabídce a titulky. Tento web je ve 31 jazycích."],
+      ["Sbírá tento web moje data?", "Ne. Nejsou tu cookies ani sledování. Stránka načítá engine Phaser z jsDelivr a z GitHubu čte veřejná data o vydáních a hlášeních."]
+    ]
+  },
+  "changelog": {
+    "title": "Poslední změny",
+    "intro": "Všechny verze Aladu Zero a co se změnilo. Poznámky jsou v angličtině, stejně jako v repozitáři.",
+    "full": "Úplný seznam změn na GitHubu"
+  },
+  "troubleshooting": {
+    "title": "Řešení problémů",
+    "items": [
+      ["Obraz roluje nebo nesedí barvy", "ROM neodpovídá vaší televizní normě. Některé emulátory poznají normu podle názvu souboru; v ostatních ji vyberte v nastavení. {pick}"],
+      ["Joystick nic nedělá", "V emulátoru přiřaďte klávesnici nebo gamepad k levému joysticku pro hráče 1 a k pravému pro hráče 2."],
+      ["Gesto nefunguje", "Ťuknutí musí být rychlá. Některé pohyby fungují až po poražení jejich ducha. {howto}"],
+      ["Hra se na mé flash cartridgi nespustí", "Aladu Zero používá cartridge 32K se standardním bankswitchingem F4. Ověřte, že ho vaše cartridge podporuje a že soubor má příponu .bin."],
+      ["Hra působí pomaleji", "Verze PAL, PAL-N a SECAM běží na 50 snímcích za sekundu, stejně jako tyto televize. Na obrazovce 60 Hz zvolte NTSC nebo PAL60."]
+    ],
+    "reported_title": "Nahlášeno hráči",
+    "reported_intro": "Hlášení otevřená na GitHubu. Uzavřená byla opravena nebo zodpovězena.",
+    "open": "Otevřené",
+    "closed": "Uzavřené",
+    "updated": "aktualizováno {date}",
+    "none": "Zatím žádná hlášení.",
+    "error": "Hlášení se teď nepodařilo načíst.",
+    "all": "Všechna hlášení na GitHubu",
+    "still": "Pořád to nejde? Použijte {bug} nebo se zeptejte komunity na {discussions}."
+  },
+  "bug": {
+    "title": "Nahlásit chybu",
+    "intro": "Našli jste chybu? Řekněte nám, co se stalo. Tlačítko otevře nové issue na GitHubu s již vyplněným formulářem: zkontrolujte ho a odešlete.",
+    "f_title": "Krátký název",
+    "f_title_ph": "Příklad: Aladu propadne podlahou v Jeskyních",
+    "f_what": "Co se stalo?",
+    "f_what_ph": "Co jste viděli a co jste čekali?",
+    "f_steps": "Jak to můžeme zopakovat?",
+    "f_steps_ph": "1. Spusťte příběhový režim\n2. …",
+    "f_version": "Verze hry",
+    "f_tv": "Televizní norma",
+    "f_tv_unknown": "Nevím",
+    "f_platform": "Kde jste hráli?",
+    "f_platform_ph": "Příklad: název a verze emulátoru nebo skutečné Atari 2600 s flash cartridgí",
+    "note": "Potřebujete bezplatný účet na GitHubu. Hlášení je veřejné, proto neuvádějte osobní údaje. Na GitHubu můžete přiložit snímky obrazovky a videa.",
+    "any_lang": "Můžete psát v jakémkoli jazyce.",
+    "submit": "Pokračovat na GitHub",
+    "other": "Nejste si jistí, že jde o chybu? Zeptejte se komunity na {discussions}."
+  },
+  "contact": {
+    "title": "Kontakt",
+    "business_title": "Licence a obchod",
+    "business": "Ohledně licencí, vydávání, fyzických edic, tisku a dalších obchodních záležitostí pište na {email}.",
+    "community_title": "Komunita",
+    "community": "Dotazy, nápady, fan art a fanouškovské projekty: zapojte se do debaty na {discussions}.",
+    "social_title": "Sledujte Aladua",
+    "social": "Novinky a klipy z cesty na západ."
+  },
+  "nojs": {
+    "title": "Aladu čeká na JavaScript",
+    "text": "Tato stránka potřebuje ke svému fungování JavaScript. Zapněte ho a pojďte si zahrát: nebudete litovat.",
+    "hint": "V nastavení prohlížeče vyhledejte JavaScript a povolte ho pro tento web. Potom stránku načtěte znovu.",
+    "reload": "Načíst stránku znovu"
+  },
+  "footer": {
+    "motion": "Přechod mezi stránkami",
+    "motion_full": "Plný",
+    "motion_calm": "Klidný",
+    "languages": "Jazyky",
+    "copyright": "© {year} Matheus de Franco. Aladu, jeho postavy a grafika jsou díla Matheuse de Franco.",
+    "license": "Licence",
+    "source": "Zdrojový kód",
+    "trademark": "Atari a Atari 2600 jsou ochranné známky společnosti Atari Interactive, Inc. Aladu Zero je nezávislá homebrew hra bez vazby na Atari."
+  },
+  "notfound": {
+    "title": "Ztraceni v Umbralu",
+    "text": "Tato stránka se rozpadla v písek. Dojděte k jedné z bran nahoře nebo se vraťte na začátek.",
+    "home": "Zpět na začátek"
+  }
+}

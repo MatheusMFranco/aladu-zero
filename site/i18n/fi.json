@@ -1,0 +1,273 @@
+{
+  "lang": {"name": "Suomi"},
+  "meta": {
+    "home_title": "Aladu Zero: aaveroguelite Atari 2600:lle",
+    "home_desc": "Aladu Zero on ilmainen homebrew-peli Atari 2600:lle: roguelite, jossa yksi osuma riittää. Hiljainen, punahuivinen koira kulkee viiden kummitusalueen halki, ottaa kymmenen aaveen voimat ja kohtaa Kuoleman.",
+    "about_title": "Tietoa pelistä",
+    "about_desc": "Aladu Zeron tarina, kuvakaappaukset, pelaamisen ohjeet, säännöt ja keskimääräinen peliaika tässä Atari 2600 -roguelitessa.",
+    "ghosts_title": "Aaveet",
+    "ghosts_desc": "Tutustu Aladu Zeron kymmeneen vartija-aaveeseen ja voimaan, jonka kukin antaa, alueiden vaeltaviin henkiin sekä Kuolemaan, viimeiseen pomoon.",
+    "download_title": "Lataa demo",
+    "download_desc": "Lataa Aladu Zeron ilmainen demo Atari 2600:lle: ROMit NTSC-, PAL-M-, PAL-, PAL60-, PAL-N- ja SECAM-järjestelmiin, emulaattoreille ja oikeille konsoleille.",
+    "faq_title": "Usein kysytyt kysymykset",
+    "faq_desc": "Vastauksia Aladu Zerosta: hinta, fanien projektit, kielet ja yksityisyys.",
+    "changelog_title": "Viimeisimmät muutokset",
+    "changelog_desc": "Kaikki Aladu Zeron versiot ja mitä kussakin muuttui.",
+    "troubleshooting_title": "Vianmääritys",
+    "troubleshooting_desc": "Ratkaisuja Aladu Zeron yleisiin ongelmiin emulaattoreissa ja oikeilla konsoleilla sekä pelaajien GitHubiin ilmoittamat issuet.",
+    "bug_title": "Ilmoita bugista",
+    "bug_desc": "Löysitkö bugin Aladu Zerosta? Kuvaile se tässä ja avaa GitHub-issue, jossa tiedot on jo täytetty.",
+    "contact_title": "Yhteystiedot",
+    "contact_desc": "Yhteydenotot Aladu Zeron lisensointiin ja liiketoimintaan liittyen sekä pelaajayhteisö GitHub Discussionsissa."
+  },
+  "nav": {
+    "home": "Etusivu",
+    "about": "Tietoa",
+    "ghosts": "Aaveet",
+    "download": "Lataa",
+    "changelog": "Muutokset",
+    "faq": "UKK",
+    "troubleshooting": "Apua",
+    "bug": "Ilmoita bugi",
+    "contact": "Yhteys",
+    "community": "Yhteisö",
+    "wiki": "Wiki"
+  },
+  "links": {
+    "license": "lisenssistä",
+    "bug": "bugi-ilmoituslomaketta"
+  },
+  "ui": {
+    "skip": "Siirry sisältöön",
+    "language": "Kieli",
+    "read_in": "Lue sivusto suomeksi",
+    "close": "Sulje",
+    "menu": "Päävalikko",
+    "game_label": "Aladu kävelee valikon porttien välissä",
+    "hint_keys": "[← →] kävele · [↑] hyppää · [↓] astu porttiin · [Välilyönti] lyö · tai napsauta porttia",
+    "hint_touch": "Napauta porttia astuaksesi sisään",
+    "loading": "Ladataan…",
+    "unreleased": "Kehityksessä",
+    "logo_alt": "Aladu Zeron logo kuvaputkinäytöllä",
+    "og_alt": "Aladu, musta koira punaisessa huivissa, punaisen kuun edessä kymmenen aaveen ympäröimänä"
+  },
+  "home": {
+    "eyebrow": "Atari 2600 · Roguelite · 1 tai 2 pelaajaa",
+    "title": "Kulje kummittelevan lännen halki. Ota kymmenen aaveen voima. Voita Kuolema.",
+    "text": "Aladu, hiljainen koira punaisessa huivissa, matkaa länteen kohti auringonlaskua päästäkseen Umbraliin, kuolleiden maahan.",
+    "cta_download": "Lataa ilmainen demo",
+    "cta_ghosts": "Tutustu aaveisiin",
+    "features_title": "Mitä sinua odottaa",
+    "features": [
+      {"t": "Yksi osuma, aina reilusti", "d": "Mikä tahansa vahinko muuttaa Aladun hiekaksi, mutta jokainen hyökkäys ennakoidaan, ja kolmen sekunnin päästä olet taas tiellä."},
+      {"t": "Kymmenen aavevoimaa", "d": "Jokaisesta voitetusta vartijasta tulee uusi huivi: lento, kävely katossa, seinien läpi kulkeminen, syöksy, salamat ja muuta."},
+      {"t": "Uusi kartta joka kierroksella", "d": "Viisi aluetta omine säineen, henkineen ja salaisuuksineen, rakennettuina uudelleen joka aloituksella."},
+      {"t": "Versus kahdelle", "d": "Kaksi pelaajaa kiipeää torniin, nappaa aaveita ja käyttää niiden voimia toisiaan vastaan."}
+    ],
+    "made_title": "Tehty oikealle konsolille",
+    "made_text": "Aladu Zero toimii muokkaamattomalla Atari 2600:lla sen 128 tavun RAM-muistilla ja missä tahansa Atari 2600 -emulaattorissa."
+  },
+  "about": {
+    "title": "Tietoa pelistä",
+    "story_title": "Tarina",
+    "story": [
+      "Aladu on hiljainen koira punaisessa huivissa. Hän matkaa länteen, kohti auringonlaskua, päästäkseen Umbraliin, kuolleiden maahan, ja kohdatakseen itse Kuoleman.",
+      "Kymmenen vartija-aavetta tukkii tien. Jokainen voitettu jättää voimansa Pyhäinjäännöslippaaseen."
+    ],
+    "zones": "Aladun ja Umbralin välissä on viisi aluetta: Bambulehto, Temppeli, Hautausmaa, Luolat ja Vuori. Jokaisella on oma säänsä, omat henkensä ja salainen pyhäkkö valeseinän takana.",
+    "shots_title": "Kuvakaappaukset",
+    "shots": {
+      "guardian": "Vartijataistelu.",
+      "powers": "Aavevoimat ja ylin hyökkäys.",
+      "versus": "Versus: kaksi pelaajaa taistelee tornissa."
+    },
+    "howto_title": "Näin pelaat",
+    "howto_intro": "Tarvitset yhden ohjaimen, jossa on yksi nappi. Kaikki kävelyä, hyppyä ja lyöntiä pidemmälle menevä on elettä: nopeita napautuksia sauvaan enintään 0,2 sekunnin välein.",
+    "controls": [
+      ["← →", "Kävele"],
+      ["↑", "Hyppy"],
+      ["↑↑", "Tuplahyppy"],
+      ["↓", "Kyykky"],
+      ["↑ ↓", "Kiipeä tikkaita ylös ja alas"],
+      ["Nappi", "Lyö miekalla tai käytä nykyisen huivin voimaa"],
+      ["Nappi pohjassa, paikallaan", "Chakra: täyttää henkipalkin"],
+      ["↓↓ maassa", "Vaihda miekan ja voitettujen huivien välillä"],
+      ["←← · →→", "Syöksy, kun olet voittanut Onin"],
+      ["←←← · →→→", "Tehostus, kun olet voittanut Raijūn"],
+      ["↑↑↑", "Lennä, kun olet voittanut Enkelin"],
+      ["↓ + Nappi, täysi palkki", "Ylin hyökkäys, kun olet voittanut kaikki kymmenen aavetta"]
+    ],
+    "moves": {
+      "title": "Jokaisen aaveen voima",
+      "pause": "Pysäytä animaatiot",
+      "play": "Toista animaatiot"
+    },
+    "rules_title": "Säännöt",
+    "rules": [
+      "Yksi osuma ja Aladu kaatuu. Kolmen sekunnin päästä hän on taas lähtöpyhäkössä ilman välivalikoita.",
+      "Voimat pysyvät lippaassa kierrosten välillä niin kauan kuin konsoli on päällä, eivätkä voitetut vartijat palaa.",
+      "Jokainen voima kuluttaa henkipalkkia. Miekka on ilmainen.",
+      "Jokaisen vihollisen hyökkäyksen ennakoi asento, välähdys ja ääni."
+    ],
+    "versus_title": "Versus-tila",
+    "versus": "Kaksi pelaajaa, kaksi ohjainta, yksi torni. Kiipeä, nappaa areenalle ilmestyvät aaveet ja käytä niiden voimia toisianne vastaan. Kullakin pelaajalla on kuusi elämää.",
+    "time_title": "Keskimääräinen peliaika",
+    "time": [
+      ["Noin 15 minuuttia", "täydelliseen kierrokseen"],
+      ["Noin 1 tunti", "Kuoleman voittamiseen kuolemat ja oppiminen mukaan lukien"]
+    ],
+    "time_note": "Yksi kierros kestää muutaman minuutin, joten peli mahtuu lyhyeen taukoon."
+  },
+  "ghosts": {
+    "title": "Aaveet",
+    "intro": "Kymmenen vartija-aavetta tukkii tien Umbraliin, kaksi kullakin alueella, ja niiden järjestys vaihtuu joka kierroksella. Jokainen taistelee omalla voimallaan. Voita se, niin sen aave nousee hiekasta: kosketa sitä, ja voimasta tulee Aladulle uusi huivi.",
+    "fights": "Miten se taistelee",
+    "power": "Mitä Aladu saa",
+    "scarf": "Huivi",
+    "lives": "Elämät",
+    "colors": {
+      "red": "punainen", "white": "valkoinen", "cyan": "syaani", "purple": "violetti", "brown": "ruskea", "pink": "vaaleanpunainen",
+      "blue": "sininen", "orange": "oranssi", "green": "vihreä", "ice": "jäänsininen", "yellow": "keltainen"
+    },
+    "list": {
+      "angel": {"name": "Enkeli", "fights": "Lentää korkealla, pitää etäisyyttä ja ampuu.", "power": "Lento. Valkoisella huivilla Aladu lentää vapaasti, ja ↑↑↑ saa hänet lentämään millä tahansa huivilla."},
+      "wraith": {"name": "Haamu", "fights": "Katoaa ja ilmestyy selkäsi taakse.", "power": "Painovoiman kääntö. Aladu kävelee katossa missä tahansa huoneessa."},
+      "phantom": {"name": "Fantomi", "fights": "Vilkkuu kävellessään ja syöksyy sitten.", "power": "Aura, joka kulkee seinien läpi. Kun pidät ↓ pohjassa, putoat myös tasojen läpi."},
+      "poltergeist": {"name": "Räyhähenki", "fights": "Heittää esineitä kaaressa.", "power": "Kiinteitä esineitä, jotka pysähtyvät ilmaan, jotta niiden päälle voi kiivetä. Telekinesia antaa miekan palauttaa ammukset."},
+      "banshee": {"name": "Banshee", "fights": "Lyhyt huuto.", "power": "Rengasaura, joka pyyhkii ammukset ja työntää viholliset kauemmas. Myös miekka pyyhkii ammuksia."},
+      "oni": {"name": "Oni", "fights": "Syöksyy rynnäkössä.", "power": "Syöksy, myös ←← tai →→. Aladu pystyy jopa pidättelemään yokai-tasoja, jotka muuten murskaisivat hänet."},
+      "demon": {"name": "Demoni", "fights": "Heittää tulipalloja kaukaa.", "power": "Pitkän kantaman laukaus, joka ylittää koko ruudun. Täydellä palkilla Aladu juoksee nopeammin."},
+      "yokai": {"name": "Yokai", "fights": "Kutsuu salaman sarakkeeseesi.", "power": "Salama vihollisen sarakkeeseen. Vihollisten varoitukset myös kestävät pidempään."},
+      "hantu": {"name": "Hantu", "fights": "Lähettää maata pitkin juoksevan piikin. Hyppää sen yli!", "power": "Kivipiikki, joka puhkeaa maasta. Koko syöksystä tulee haavoittumaton."},
+      "raiju": {"name": "Raijū", "fights": "Kiitää areenan poikki tehostuksella.", "power": "Tehostus: Aladu kiitää ruudun toiselle puolelle seinien läpi, myös ←←← tai →→→."}
+    },
+    "death_title": "Kuolema",
+    "death": "Viimeinen pomo odottaa Umbralissa. Kuolemalla on yhdeksän elämää kolmessa kolmen elämän vaiheessa, ja jokainen vaihe tuo uusia syöksyjä, tulipalloja ja syöksylentoja. Se pitää etäisyyttä, ilmestyy areenan toiselle puolelle ja muuttuu aineettomaksi jokaisen osuman jälkeen.",
+    "ult_title": "Ylin hyökkäys",
+    "ult": "Kun kaikki kymmenen aavetta ovat lippaassa ja palkki on täysi, ↓ + Nappi kääntää värit puoleksi sekunniksi ja tuhoaa ruudulla olevan vihollisen. Vartija tai Kuolema menettää yhden elämän.",
+    "spirits_title": "Vaeltavat henget",
+    "spirits_intro": "Vartijoiden välissä alueilla kummittelee brasilialaisen kansanperinteen henkiä. Joissakin huoneissa niitä ei ole: siellä vaarana ovat tasoiksi naamioituneet yokait.",
+    "kinds": {"chaser": "Jahtaaja", "hopper": "Hyppijä", "keeper": "Ampuja"},
+    "spirits": {
+      "hitodama": {"name": "Curacanga", "d": "Tulipallo, jonka sisällä on kirottu pää. Se lähestyy ja syöksyy."},
+      "kasa": {"name": "Saci", "d": "Yksijalkainen kujeilija, joka hyppii sinua kohti."},
+      "gaki": {"name": "Corpo-Seco", "d": "Kuivunut sielu, jota ei huolittu taivaaseen eikä helvettiin. Se pitää etäisyyttä ja ampuu."},
+      "onryo": {"name": "Mapinguari", "d": "Karvainen yksisilmäinen jättiläinen, joka jahtaa sinua."},
+      "chochin": {"name": "Cuia", "d": "Kirottu, valtavapäinen sielu, joka loikkaa päällesi."},
+      "ittan": {"name": "Suindara", "d": "Pöllö, jonka huuto kuulostaa repeävältä kankaalta ja ennustaa kuolemaa. Se ampuu kaukaa."}
+    }
+  },
+  "download": {
+    "title": "Lataa demo",
+    "intro": "Demo on Aladu Zeron ilmainen versio, joka on koottu avoimesta repositoriosta.",
+    "latest": "Uusin versio",
+    "released": "julkaistu {date}",
+    "notes": "Julkaisutiedot",
+    "pick_title": "Valitse TV-järjestelmäsi",
+    "pick_intro": "Jokaisessa julkaisussa on yksi ROM kutakin TV-järjestelmää kohden. Etkö ole varma? Valitse NTSC: se toimii kaikissa emulaattoreissa. Oikeaa televisiota varten Suomessa valitse PAL.",
+    "col_version": "Versio",
+    "col_where": "Missä",
+    "col_file": "Tiedosto",
+    "tv": {
+      "NTSC": "Yhdysvallat, Kanada, Meksiko, Japani ja useimmat emulaattorit",
+      "PAL-M": "Brasilia (se on NTSC-ROM)",
+      "PAL": "Eurooppa, Australia ja muut PAL-maat",
+      "PAL60": "PAL-konsolit ja -televisiot, jotka tukevat 60 Hz:ä",
+      "PAL-N": "Argentiina, Paraguay ja Uruguay",
+      "SECAM": "Ranska ja muut SECAM-maat"
+    },
+    "button": "Lataa",
+    "all": "Kaikki julkaisut GitHubissa",
+    "none": "Julkaisua ei ole vielä. Se ilmestyy tähän heti, kun se julkaistaan.",
+    "error": "GitHubiin ei juuri nyt saatu yhteyttä. Painikkeet avaavat julkaisusivun.",
+    "steps_title": "Näin pelaat ROMia",
+    "steps": [
+      "Lataa TV-järjestelmäsi .zip ja pura se.",
+      "Avaa .bin-tiedosto Atari 2600 -emulaattorissa tietokoneella tai puhelimella.",
+      "Oikealla Atari 2600:lla tai 7800:lla kopioi .bin flash-kasetille."
+    ],
+    "source": "Haluatko koota sen itse? Lähdekoodi ja kokoamisohjeet ovat palvelussa {github}."
+  },
+  "faq": {
+    "title": "Usein kysytyt kysymykset",
+    "items": [
+      ["Onko se ilmainen?", "On. Demon saa ladata, pelata ja jakaa ilmaiseksi. Kaupallinen versio on erillinen tuote, eikä ilmainen lisenssi koske sitä; lue lisää {license}."],
+      ["Saanko tehdä portin, hackin tai fanipelin?", "Saat, kunhan et myy sitä. Lue lisää {license}."],
+      ["Onko peli minun kielelläni?", "Pelissä ei ole juuri lainkaan tekstiä: vain kaksi valikkosanaa ja lopputekstit. Tämä sivusto on saatavilla 31 kielellä."],
+      ["Kerääkö sivusto tietojani?", "Ei. Evästeitä ja seurantaa ei ole. Sivu lataa Phaser-moottorin jsDelivristä ja lukee GitHubista julkiset tiedot julkaisuista ja issueista."]
+    ]
+  },
+  "changelog": {
+    "title": "Viimeisimmät muutokset",
+    "intro": "Kaikki Aladu Zeron versiot ja mitä muuttui. Muistiinpanot ovat englanniksi, kuten repositoriossa.",
+    "full": "Koko muutosloki GitHubissa"
+  },
+  "troubleshooting": {
+    "title": "Vianmääritys",
+    "items": [
+      ["Kuva vierii tai värit ovat väärin", "ROM ei vastaa TV-järjestelmääsi. Osa emulaattoreista lukee järjestelmän tiedostonimestä; muissa valitse se asetuksista. {pick}"],
+      ["Ohjain ei tee mitään", "Määritä emulaattorissa näppäimistö tai peliohjain vasemmalle ohjaimelle pelaajalle 1 ja oikealle ohjaimelle pelaajalle 2."],
+      ["Ele ei toimi", "Napautusten on oltava nopeita. Osa liikkeistä toimii vasta, kun olet voittanut niiden aaveen. {howto}"],
+      ["Peli ei käynnisty flash-kasetillani", "Aladu Zero käyttää 32K-kasettia ja tavallista F4-pankinvaihtoa. Tarkista, että kasettisi tukee sitä ja että tiedostolla on yhä .bin-pääte."],
+      ["Peli tuntuu hitaammalta", "PAL-, PAL-N- ja SECAM-versiot pyörivät 50 kuvaa sekunnissa, kuten niiden televisiot. Valitse 60 Hz:n näytöllä NTSC tai PAL60."]
+    ],
+    "reported_title": "Pelaajien ilmoittamat",
+    "reported_intro": "GitHubissa avatut issuet. Suljetut on korjattu tai niihin on vastattu.",
+    "open": "Avoin",
+    "closed": "Suljettu",
+    "updated": "päivitetty {date}",
+    "none": "Issueita ei ole vielä ilmoitettu.",
+    "error": "Issueita ei juuri nyt voitu ladata.",
+    "all": "Kaikki issuet GitHubissa",
+    "still": "Vieläkin jumissa? Käytä {bug} tai kysy yhteisöltä: {discussions}."
+  },
+  "bug": {
+    "title": "Ilmoita bugista",
+    "intro": "Löysitkö bugin? Kerro, mitä tapahtui. Painike avaa GitHubiin uuden issuen, jossa tämä lomake on jo täytetty: tarkista se ja lähetä.",
+    "f_title": "Lyhyt otsikko",
+    "f_title_ph": "Esimerkki: Aladu putoaa lattian läpi Luolissa",
+    "f_what": "Mitä tapahtui?",
+    "f_what_ph": "Mitä näit, ja mitä odotit näkeväsi?",
+    "f_steps": "Miten saamme sen toistumaan?",
+    "f_steps_ph": "1. Aloita tarinatila\n2. …",
+    "f_version": "Pelin versio",
+    "f_tv": "TV-järjestelmä",
+    "f_tv_unknown": "En tiedä",
+    "f_platform": "Missä pelasit?",
+    "f_platform_ph": "Esimerkki: emulaattorin nimi ja versio tai oikea Atari 2600 flash-kasetilla",
+    "note": "Tarvitset ilmaisen GitHub-tilin. Ilmoitus on julkinen, joten jätä henkilötiedot pois. GitHubissa voit liittää kuvakaappauksia ja videoita.",
+    "any_lang": "Voit kirjoittaa millä kielellä tahansa.",
+    "submit": "Jatka GitHubiin",
+    "other": "Etkö ole varma, onko kyse bugista? Kysy yhteisöltä: {discussions}."
+  },
+  "contact": {
+    "title": "Yhteystiedot",
+    "business_title": "Lisensointi ja liiketoiminta",
+    "business": "Lisensointi-, julkaisu-, fyysisten versioiden, lehdistön ja muiden kaupallisten asioiden osalta kirjoita osoitteeseen {email}.",
+    "community_title": "Yhteisö",
+    "community": "Kysymykset, ideat, fanitaide ja faniprojektit: liity keskusteluun, {discussions}.",
+    "social_title": "Seuraa Aladua",
+    "social": "Uutisia ja klippejä tieltä länteen."
+  },
+  "nojs": {
+    "title": "Aladu odottaa JavaScriptiä",
+    "text": "Tämä sivu tarvitsee JavaScriptin toimiakseen. Ota se käyttöön ja tule pelaamaan: et tule katumaan.",
+    "hint": "Etsi selaimen asetuksista JavaScript ja salli se tällä sivustolla. Lataa sitten sivu uudelleen.",
+    "reload": "Lataa sivu uudelleen"
+  },
+  "footer": {
+    "motion": "Sivusiirtymä",
+    "motion_full": "Täysi",
+    "motion_calm": "Rauhallinen",
+    "languages": "Kielet",
+    "copyright": "© {year} Matheus de Franco. Aladu, sen hahmot ja grafiikka ovat Matheus de Francon teoksia.",
+    "license": "Lisenssi",
+    "source": "Lähdekoodi",
+    "trademark": "Atari ja Atari 2600 ovat Atari Interactive, Inc:n tavaramerkkejä. Aladu Zero on itsenäinen homebrew-peli, joka ei liity Atariin."
+  },
+  "notfound": {
+    "title": "Eksyksissä Umbralissa",
+    "text": "Tämä sivu mureni hiekaksi. Kävele johonkin yllä olevista porteista tai palaa alkuun.",
+    "home": "Takaisin alkuun"
+  }
+}

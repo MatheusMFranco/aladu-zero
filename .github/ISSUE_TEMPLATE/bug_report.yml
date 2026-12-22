@@ -1,0 +1,43 @@
+name: Bug report
+description: Something in Aladu Zero does not work as it should.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping to improve Aladu Zero. Please describe one problem per report. You can write in any language.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect to see?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen again?
+      placeholder: |
+        1. Start story mode
+        2. ...
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      description: The version in the ROM file name, like 1.0.0.
+  - type: input
+    id: tv
+    attributes:
+      label: TV standard
+      description: NTSC, PAL-M, PAL, PAL60, PAL-N or SECAM.
+  - type: input
+    id: platform
+    attributes:
+      label: Where did you play?
+      placeholder: The emulator's name and version, or a real Atari 2600 with a flash cartridge
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots, videos or anything else
+      description: Drag files here to attach them.
