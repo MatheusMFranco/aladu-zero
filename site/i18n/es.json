@@ -2,7 +2,7 @@
   "lang": {"name": "Español (España)"},
   "meta": {
     "home_title": "Aladu Zero: un roguelite de fantasmas para Atari 2600",
-    "home_desc": "Aladu Zero es un juego homebrew gratuito para Atari 2600: un roguelite en el que un golpe basta para caer, y un perro silencioso con bufanda roja cruza cinco zonas encantadas, toma los poderes de diez fantasmas y se enfrenta a la Muerte.",
+    "home_desc": "Aladu Zero es un juego homebrew para Atari 2600: un roguelite en el que un golpe basta para caer, y un perro silencioso con bufanda roja cruza cinco zonas encantadas, toma los poderes de diez fantasmas y se enfrenta a la Muerte.",
     "about_title": "Sobre el juego",
     "about_desc": "La historia de Aladu Zero, capturas de pantalla, cómo jugar, las reglas y el tiempo medio de juego de este roguelite para Atari 2600.",
     "ghosts_title": "Los fantasmas",
@@ -159,7 +159,7 @@
   },
   "download": {
     "title": "Descarga la demo",
-    "intro": "La demo es la edición gratuita de Aladu Zero, compilada desde el repositorio abierto.",
+    "intro": "Solo la demo de Atari 2600 es gratuita. Se compila desde el repositorio abierto.",
     "latest": "Última versión",
     "released": "publicada el {date}",
     "notes": "Notas de la versión",
@@ -191,7 +191,7 @@
   "faq": {
     "title": "Preguntas frecuentes",
     "items": [
-      ["¿Es gratis?", "Sí. La demo se puede descargar, jugar y compartir gratis. La edición comercial es un producto aparte y no está cubierta por la {license} gratuita."],
+      ["¿Es gratis?", "Solo la demo de Atari 2600 se puede descargar, jugar y compartir gratis. La edición comercial es un producto aparte y no está cubierta por la {license} gratuita."],
       ["¿Puedo hacer un port, un hack o un fangame?", "Sí, siempre que no lo vendas. Los detalles están en la {license}."],
       ["¿El juego está en mi idioma?", "El juego casi no tiene texto: solo dos palabras de menú y los créditos. Este sitio está en 31 idiomas."],
       ["¿Este sitio recoge mis datos?", "No. No hay cookies ni seguimiento. La página carga el motor Phaser desde jsDelivr y lee de GitHub los datos públicos de versiones e incidencias."]

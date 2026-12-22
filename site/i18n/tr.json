@@ -2,7 +2,7 @@
   "lang": {"name": "Türkçe"},
   "meta": {
     "home_title": "Aladu Zero: Atari 2600 için hayaletli bir roguelite",
-    "home_desc": "Aladu Zero, Atari 2600 için ücretsiz bir homebrew oyun: tek vuruşun yettiği bir roguelite. Kırmızı atkılı sessiz bir köpek beş perili bölgeyi aşar, on hayaletin gücünü alır ve Ölüm'le yüzleşir.",
+    "home_desc": "Aladu Zero, Atari 2600 için bir homebrew oyun: tek vuruşun yettiği bir roguelite. Kırmızı atkılı sessiz bir köpek beş perili bölgeyi aşar, on hayaletin gücünü alır ve Ölüm'le yüzleşir.",
     "about_title": "Oyun hakkında",
     "about_desc": "Aladu Zero'nun hikâyesi, ekran görüntüleri, nasıl oynanır, kurallar ve bu Atari 2600 roguelite'ının ortalama oynanış süresi.",
     "ghosts_title": "Hayaletler",
@@ -159,7 +159,7 @@
   },
   "download": {
     "title": "Demoyu indir",
-    "intro": "Demo, açık depodan derlenen ücretsiz Aladu Zero sürümüdür.",
+    "intro": "Yalnızca Atari 2600 demosu ücretsizdir. Açık depodan derlenir.",
     "latest": "En son sürüm",
     "released": "{date} tarihinde yayımlandı",
     "notes": "Sürüm notları",
@@ -191,7 +191,7 @@
   "faq": {
     "title": "Sık sorulan sorular",
     "items": [
-      ["Ücretsiz mi?", "Evet. Demo ücretsiz indirilebilir, oynanabilir ve paylaşılabilir. Ticari sürüm ayrı bir üründür ve ücretsiz lisansın kapsamında değildir; ayrıntılar için {license} okuyun."],
+      ["Ücretsiz mi?", "Yalnızca Atari 2600 demosu ücretsiz indirilebilir, oynanabilir ve paylaşılabilir. Ticari sürüm ayrı bir üründür ve ücretsiz lisansın kapsamında değildir; ayrıntılar için {license} okuyun."],
       ["Port, hack ya da hayran oyunu yapabilir miyim?", "Evet, satmadığınız sürece. Ayrıntılar için {license} okuyun."],
       ["Oyun benim dilimde mi?", "Oyunda neredeyse hiç metin yok: yalnızca iki menü kelimesi ve jenerik. Bu site 31 dilde."],
       ["Bu site verilerimi topluyor mu?", "Hayır. Çerez ve izleme yok. Sayfa Phaser motorunu jsDelivr'dan yükler ve GitHub'dan sürümler ile sorunlara ait herkese açık verileri okur."]

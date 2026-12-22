@@ -141,9 +141,9 @@ raisons dans [docs/ADR.md](docs/ADR.md), tous deux en anglais.
 
 ## Licence
 
-Vous pouvez partager gratuitement le jeu de ce dépôt et faire des portages, des hacks et
-des fangames d'Aladu, à condition de ne pas les vendre ni d'en tirer de l'argent de
-quelque façon que ce soit. Citez Aladu Zero, indiquez clairement que votre travail n'est
-pas officiel et partagez-le aux mêmes conditions. Rien de tout cela ne s'applique à
-l'édition commerciale vendue dans les boutiques officielles. Le texte complet se trouve
-dans [LICENSE](LICENSE), en anglais.
+Seule la démo pour Atari 2600 de ce dépôt est gratuite. Vous pouvez la partager et faire
+des portages, des hacks et des fangames d'Aladu, à condition de ne pas les vendre ni d'en
+tirer de l'argent de quelque façon que ce soit. Citez Aladu Zero, indiquez clairement que
+votre travail n'est pas officiel et partagez-le aux mêmes conditions. Rien de tout cela ne
+s'applique à l'édition commerciale vendue dans les boutiques officielles. Le texte complet
+se trouve dans [LICENSE](LICENSE), en anglais.

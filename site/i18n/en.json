@@ -2,7 +2,7 @@
   "lang": {"name": "English"},
   "meta": {
     "home_title": "Aladu Zero: a ghost roguelite for the Atari 2600",
-    "home_desc": "Aladu Zero is a free homebrew game for the Atari 2600: a one-hit-kill roguelite where a silent dog with a red scarf crosses five haunted zones, takes the powers of ten ghosts and faces Death.",
+    "home_desc": "Aladu Zero is a homebrew game for the Atari 2600: a one-hit-kill roguelite where a silent dog with a red scarf crosses five haunted zones, takes the powers of ten ghosts and faces Death.",
     "about_title": "About the game",
     "about_desc": "The story of Aladu Zero, screenshots, how to play, the rules and the average playtime of this Atari 2600 roguelite.",
     "ghosts_title": "The ghosts",
@@ -159,7 +159,7 @@
   },
   "download": {
     "title": "Download the demo",
-    "intro": "The demo is the free edition of Aladu Zero, built from the open repository.",
+    "intro": "Only the Atari 2600 demo is free. It is built from the open repository.",
     "latest": "Latest version",
     "released": "released on {date}",
     "notes": "Release notes",
@@ -191,7 +191,7 @@
   "faq": {
     "title": "Frequently asked questions",
     "items": [
-      ["Is it free?", "Yes. The demo is free to download, play and share. The commercial edition is a separate product and is not covered by the free {license}."],
+      ["Is it free?", "Only the Atari 2600 demo is free to download, play and share. The commercial edition is a separate product and is not covered by the free {license}."],
       ["Can I make a port, a hack or a fangame?", "Yes, as long as you do not sell it. The details are in the {license}."],
       ["Is the game in my language?", "The game has almost no text: only two menu words and the credits. This site is in 31 languages."],
       ["Does this site collect my data?", "No. There are no cookies and no tracking. The page loads the Phaser engine from jsDelivr and reads public release and issue data from GitHub."]

@@ -2,7 +2,7 @@
   "lang": {"name": "Bahasa Indonesia"},
   "meta": {
     "home_title": "Aladu Zero: roguelite hantu untuk Atari 2600",
-    "home_desc": "Aladu Zero adalah game homebrew gratis untuk Atari 2600: roguelite di mana satu serangan sudah cukup. Seekor anjing pendiam berselendang merah melintasi lima zona berhantu, mengambil kekuatan sepuluh hantu, dan menghadapi Maut.",
+    "home_desc": "Aladu Zero adalah game homebrew untuk Atari 2600: roguelite di mana satu serangan sudah cukup. Seekor anjing pendiam berselendang merah melintasi lima zona berhantu, mengambil kekuatan sepuluh hantu, dan menghadapi Maut.",
     "about_title": "Tentang game",
     "about_desc": "Kisah Aladu Zero, tangkapan layar, cara bermain, aturan, dan rata-rata waktu bermain roguelite Atari 2600 ini.",
     "ghosts_title": "Para hantu",
@@ -159,7 +159,7 @@
   },
   "download": {
     "title": "Unduh demo",
-    "intro": "Demo adalah edisi gratis Aladu Zero yang dibangun dari repositori terbuka.",
+    "intro": "Hanya demo Atari 2600 yang gratis. Demo ini dibangun dari repositori terbuka.",
     "latest": "Versi terbaru",
     "released": "dirilis {date}",
     "notes": "Catatan rilis",
@@ -191,7 +191,7 @@
   "faq": {
     "title": "Pertanyaan umum",
     "items": [
-      ["Apakah gratis?", "Ya. Demo ini gratis diunduh, dimainkan, dan dibagikan. Edisi komersial adalah produk terpisah dan tidak tercakup lisensi gratis; baca {license}."],
+      ["Apakah gratis?", "Hanya demo Atari 2600 yang gratis diunduh, dimainkan, dan dibagikan. Edisi komersial adalah produk terpisah dan tidak tercakup lisensi gratis; baca {license}."],
       ["Bolehkah saya membuat port, hack, atau fangame?", "Boleh, selama tidak dijual. Detailnya ada di {license}."],
       ["Apakah game ini tersedia dalam bahasa saya?", "Game ini hampir tidak punya teks: hanya dua kata di menu dan kredit. Situs ini tersedia dalam 31 bahasa."],
       ["Apakah situs ini mengumpulkan data saya?", "Tidak. Tidak ada cookie dan tidak ada pelacakan. Halaman ini memuat mesin Phaser dari jsDelivr dan membaca data publik rilis dan issue dari GitHub."]

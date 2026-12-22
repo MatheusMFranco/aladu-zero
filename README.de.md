@@ -140,9 +140,9 @@ Gründe in [docs/ADR.md](docs/ADR.md), beide auf Englisch.
 
 ## Lizenz
 
-Du darfst das Spiel aus diesem Repository kostenlos weitergeben und Ports, Hacks und
-Fangames von Aladu machen, solange du sie nicht verkaufst und auf keine Weise Geld damit
-verdienst. Nenne Aladu Zero als Quelle, mach klar, dass deine Arbeit inoffiziell ist, und
-gib sie unter denselben Bedingungen weiter. Nichts davon gilt für die kommerzielle
-Ausgabe, die in den offiziellen Shops verkauft wird. Der vollständige Text steht in
-[LICENSE](LICENSE), auf Englisch.
+Nur die Demo für das Atari 2600 in diesem Repository ist kostenlos. Du darfst sie
+weitergeben und Ports, Hacks und Fangames von Aladu machen, solange du sie nicht verkaufst
+und auf keine Weise Geld damit verdienst. Nenne Aladu Zero als Quelle, mach klar, dass
+deine Arbeit inoffiziell ist, und gib sie unter denselben Bedingungen weiter. Nichts davon
+gilt für die kommerzielle Ausgabe, die in den offiziellen Shops verkauft wird. Der
+vollständige Text steht in [LICENSE](LICENSE), auf Englisch.

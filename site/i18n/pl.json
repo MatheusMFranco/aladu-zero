@@ -2,7 +2,7 @@
   "lang": {"name": "Polski"},
   "meta": {
     "home_title": "Aladu Zero: duchowy roguelite na Atari 2600",
-    "home_desc": "Aladu Zero to darmowa gra homebrew na Atari 2600: roguelite, w którym jedno trafienie wystarczy, by upaść. Milczący pies w czerwonym szaliku przemierza pięć nawiedzonych stref, przejmuje moce dziesięciu duchów i staje do walki ze Śmiercią.",
+    "home_desc": "Aladu Zero to gra homebrew na Atari 2600: roguelite, w którym jedno trafienie wystarczy, by upaść. Milczący pies w czerwonym szaliku przemierza pięć nawiedzonych stref, przejmuje moce dziesięciu duchów i staje do walki ze Śmiercią.",
     "about_title": "O grze",
     "about_desc": "Historia Aladu Zero, zrzuty ekranu, jak grać, zasady i średni czas gry w tym roguelite na Atari 2600.",
     "ghosts_title": "Duchy",
@@ -159,7 +159,7 @@
   },
   "download": {
     "title": "Pobierz demo",
-    "intro": "Demo to darmowa edycja Aladu Zero, zbudowana z otwartego repozytorium.",
+    "intro": "Darmowe jest tylko demo na Atari 2600. Powstaje z otwartego repozytorium.",
     "latest": "Najnowsza wersja",
     "released": "wydana {date}",
     "notes": "Informacje o wydaniu",
@@ -191,7 +191,7 @@
   "faq": {
     "title": "Najczęstsze pytania",
     "items": [
-      ["Czy to jest darmowe?", "Tak. Demo można za darmo pobrać, grać w nie i udostępniać. Edycja komercyjna to osobny produkt, którego nie obejmuje darmowa {license}."],
+      ["Czy to jest darmowe?", "Darmowe jest tylko demo na Atari 2600: można je pobrać, grać w nie i udostępniać. Edycja komercyjna to osobny produkt, którego nie obejmuje darmowa {license}."],
       ["Czy mogę zrobić port, hack albo fangrę?", "Tak, o ile jej nie sprzedajesz. Szczegóły opisuje {license}."],
       ["Czy gra jest w moim języku?", "Gra prawie nie ma tekstu: tylko dwa słowa w menu i napisy końcowe. Ta strona jest dostępna w 31 językach."],
       ["Czy ta strona zbiera moje dane?", "Nie. Nie ma plików cookie ani śledzenia. Strona wczytuje silnik Phaser z jsDelivr i pobiera z GitHuba publiczne dane o wydaniach i zgłoszeniach."]

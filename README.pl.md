@@ -136,9 +136,9 @@ a decyzje i ich powody w [docs/ADR.md](docs/ADR.md), oba po angielsku.
 
 ## Licencja
 
-Możesz za darmo udostępniać grę z tego repozytorium, robić jej porty i hacki oraz tworzyć
-gry fanowskie o Aladu, o ile ich nie sprzedajesz i w żaden sposób na nich nie zarabiasz.
-Podaj Aladu Zero jako źródło, zaznacz wyraźnie, że twoja praca jest nieoficjalna, i
-udostępniaj ją na tych samych warunkach. Nic z tego nie dotyczy wersji komercyjnej
-sprzedawanej w oficjalnych sklepach. Pełny tekst znajduje się w pliku [LICENSE](LICENSE),
-po angielsku.
+Darmowe jest tylko demo na Atari 2600 z tego repozytorium. Możesz je udostępniać, robić
+jego porty i hacki oraz tworzyć gry fanowskie o Aladu, o ile ich nie sprzedajesz i w żaden
+sposób na nich nie zarabiasz. Podaj Aladu Zero jako źródło, zaznacz wyraźnie, że twoja
+praca jest nieoficjalna, i udostępniaj ją na tych samych warunkach. Nic z tego nie dotyczy
+wersji komercyjnej sprzedawanej w oficjalnych sklepach. Pełny tekst znajduje się w pliku
+[LICENSE](LICENSE), po angielsku.

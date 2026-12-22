@@ -2,7 +2,7 @@
   "lang": {"name": "Tiếng Việt"},
   "meta": {
     "home_title": "Aladu Zero: game roguelite về hồn ma cho Atari 2600",
-    "home_desc": "Aladu Zero là game homebrew miễn phí cho Atari 2600: một roguelite mà chỉ một đòn là đủ. Chú chó lặng lẽ quàng khăn đỏ băng qua năm vùng bị ma ám, lấy sức mạnh của mười hồn ma và đối mặt với Tử Thần.",
+    "home_desc": "Aladu Zero là game homebrew cho Atari 2600: một roguelite mà chỉ một đòn là đủ. Chú chó lặng lẽ quàng khăn đỏ băng qua năm vùng bị ma ám, lấy sức mạnh của mười hồn ma và đối mặt với Tử Thần.",
     "about_title": "Giới thiệu",
     "about_desc": "Câu chuyện của Aladu Zero, ảnh chụp màn hình, cách chơi, luật chơi và thời gian chơi trung bình của game roguelite Atari 2600 này.",
     "ghosts_title": "Các hồn ma",
@@ -159,7 +159,7 @@
   },
   "download": {
     "title": "Tải bản demo",
-    "intro": "Bản demo là phiên bản miễn phí của Aladu Zero, được dựng từ kho mã mở.",
+    "intro": "Chỉ bản demo cho Atari 2600 là miễn phí. Bản này được dựng từ kho mã mở.",
     "latest": "Phiên bản mới nhất",
     "released": "phát hành ngày {date}",
     "notes": "Ghi chú phát hành",
@@ -191,7 +191,7 @@
   "faq": {
     "title": "Câu hỏi thường gặp",
     "items": [
-      ["Game có miễn phí không?", "Có. Bản demo được tải, chơi và chia sẻ miễn phí. Phiên bản thương mại là sản phẩm riêng và không thuộc phạm vi {license} miễn phí."],
+      ["Game có miễn phí không?", "Chỉ bản demo cho Atari 2600 được tải, chơi và chia sẻ miễn phí. Phiên bản thương mại là sản phẩm riêng và không thuộc phạm vi {license} miễn phí."],
       ["Tôi có thể làm bản port, bản hack hay fangame không?", "Có, miễn là bạn không bán. Chi tiết có trong {license}."],
       ["Game có ngôn ngữ của tôi không?", "Game gần như không có chữ: chỉ hai từ trong menu và phần credit. Trang web này có 31 ngôn ngữ."],
       ["Trang web có thu thập dữ liệu của tôi không?", "Không. Không có cookie và không theo dõi. Trang tải engine Phaser từ jsDelivr và đọc dữ liệu công khai về các bản phát hành và issue từ GitHub."]

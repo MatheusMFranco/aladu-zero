@@ -2,7 +2,7 @@
   "lang": {"name": "Português (Portugal)"},
   "meta": {
     "home_title": "Aladu Zero: um roguelite de fantasmas para Atari 2600",
-    "home_desc": "Aladu Zero é um jogo homebrew gratuito para Atari 2600: um roguelite em que um golpe basta para cair, e um cão silencioso de cachecol vermelho atravessa cinco zonas assombradas, toma os poderes de dez fantasmas e enfrenta a Morte.",
+    "home_desc": "Aladu Zero é um jogo homebrew para Atari 2600: um roguelite em que um golpe basta para cair, e um cão silencioso de cachecol vermelho atravessa cinco zonas assombradas, toma os poderes de dez fantasmas e enfrenta a Morte.",
     "about_title": "Sobre o jogo",
     "about_desc": "A história de Aladu Zero, capturas de ecrã, como jogar, as regras e o tempo médio de jogo deste roguelite para Atari 2600.",
     "ghosts_title": "Os fantasmas",
@@ -159,7 +159,7 @@
   },
   "download": {
     "title": "Transferir a demo",
-    "intro": "A demo é a edição gratuita de Aladu Zero, gerada a partir do repositório aberto.",
+    "intro": "Só a demo de Atari 2600 é gratuita. É gerada a partir do repositório aberto.",
     "latest": "Versão mais recente",
     "released": "lançada a {date}",
     "notes": "Notas da versão",
@@ -191,7 +191,7 @@
   "faq": {
     "title": "Perguntas frequentes",
     "items": [
-      ["É gratuito?", "Sim. A demo é gratuita para transferir, jogar e partilhar. A edição comercial é um produto à parte e não está abrangida pela {license} gratuita."],
+      ["É gratuito?", "Só a demo de Atari 2600 é gratuita para transferir, jogar e partilhar. A edição comercial é um produto à parte e não está abrangida pela {license} gratuita."],
       ["Posso fazer um port, um hack ou um fangame?", "Sim, desde que não o venda. Os detalhes estão na {license}."],
       ["O jogo está na minha língua?", "O jogo quase não tem texto: só duas palavras de menu e os créditos. Este site está em 31 línguas."],
       ["Este site recolhe os meus dados?", "Não. Não há cookies nem rastreamento. A página carrega o motor Phaser a partir do jsDelivr e lê do GitHub os dados públicos das versões e das issues."]

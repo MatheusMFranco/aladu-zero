@@ -137,8 +137,9 @@ en [docs/ADR.md](docs/ADR.md), ambos en inglés.
 
 ## Licencia
 
-Puedes compartir gratis el juego de este repositorio y hacer ports, hacks y fangames de
-Aladu, siempre que no los vendas ni ganes dinero con ellos de ninguna forma. Da crédito a
-Aladu Zero, deja claro que tu trabajo no es oficial y compártelo con estas mismas
-condiciones. Nada de esto se aplica a la versión comercial que se vende en las tiendas
-oficiales. El texto completo está en [LICENSE](LICENSE), en inglés.
+Solo la demo de Atari 2600 de este repositorio es gratuita. Puedes compartirla y hacer
+ports, hacks y fangames de Aladu, siempre que no los vendas ni ganes dinero con ellos de
+ninguna forma. Da crédito a Aladu Zero, deja claro que tu trabajo no es oficial y
+compártelo con estas mismas condiciones. Nada de esto se aplica a la versión comercial que
+se vende en las tiendas oficiales. El texto completo está en [LICENSE](LICENSE), en
+inglés.
