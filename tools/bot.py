@@ -102,7 +102,7 @@ def wait_enemy(b, states=(3,), limit=400):
 
 
 def combat_room(b, wave=4, first_seed=1):
-    lad = ladder_tables()['LadX']
+    lad = ladder_tables(b)['LadX']
     n = len(lad) // 2
     b.wait(5)
     room = None
@@ -1153,8 +1153,9 @@ def sc_tsurube(b):
     return warned and died
 
 
-def ladder_tables():
-    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'build', 'gen', 'maptab.inc')
+def ladder_tables(b):
+    folder, name = os.path.split(os.path.splitext(b.romfile)[0])
+    path = os.path.join(folder, name.replace('aladu', 'gen', 1), 'maptab.inc')
     tabs, cur = {}, None
     for ln in open(path):
         ln = ln.strip()
@@ -1175,7 +1176,7 @@ def ladder_tables():
 
 
 def ladder_room(b):
-    T = ladder_tables()
+    T = ladder_tables(b)
     n = len(T['LadX']) // 2
     b.wait(5)
     for seed in range(1, 300):
@@ -1698,7 +1699,7 @@ def sc_explore(b, max_frames=9000, snaps=True):
     stuck = 0
     lastx = None
     plan = []
-    T = ladder_tables()
+    T = ladder_tables(b)
     nl = len(T['LadX']) // 2
     climb = None
     for _ in range(max_frames):
