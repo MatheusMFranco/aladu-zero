@@ -1,0 +1,126 @@
+name: Build and release
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  DASM_VERSION: v2.20.18
+  DASM_SHA256: 44e67abd9d742b3269574a6c6e3fc455ef53fffe5ff81d9e8e8afc15b88767c5
+
+jobs:
+  build:
+    name: build (${{ matrix.tv }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: true
+      matrix:
+        tv: [NTSC, PAL, PAL60, PALN, SECAM]
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Install DASM
+        run: |
+          zip="$RUNNER_TEMP/dasm.zip"
+          curl -fsSL -o "$zip" \
+            "https://github.com/dasm-assembler/dasm/releases/download/${DASM_VERSION}/dasm-${DASM_VERSION}-linux.zip"
+          echo "${DASM_SHA256}  $zip" | sha256sum -c -
+          unzip -q "$zip" -d "$RUNNER_TEMP/dasm"
+          bin=$(find "$RUNNER_TEMP/dasm" -type f -name dasm | head -n 1)
+          test -n "$bin"
+          chmod +x "$bin"
+          echo "DASM=$bin" >> "$GITHUB_ENV"
+
+      - name: Build the ROM
+        run: |
+          bash tools/build.sh "${{ matrix.tv }}"
+          if [ "${{ matrix.tv }}" = NTSC ]; then rom=build/aladu.bin; else rom="build/aladu-$(echo '${{ matrix.tv }}' | tr '[:upper:]' '[:lower:]').bin"; fi
+          echo "ROM=$rom" >> "$GITHUB_ENV"
+
+      - name: Check the changelog
+        run: |
+          version=$(python tools/release_notes.py version)
+          echo "Latest version in CHANGELOG.md: ${version:-none yet}"
+
+      - name: Smoke test in the simulator
+        run: |
+          pip install --quiet pillow
+          python tools/bot.py "$ROM"
+
+      - name: ROM checksum
+        run: |
+          echo "SHA-1 of the ${{ matrix.tv }} ROM: \`$(sha1sum "$ROM" | cut -d' ' -f1)\`" >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: aladu-zero-${{ matrix.tv }}
+          path: ${{ env.ROM }}
+          if-no-files-found: error
+
+  release:
+    needs: build
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: release
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: aladu-zero-*
+          path: rom
+
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(python tools/release_notes.py version)
+          if [ -z "$version" ]; then
+            echo "CHANGELOG.md has no version yet: nothing to publish." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          tag="v$version"
+          if gh release view "$tag" > /dev/null 2>&1; then
+            echo "Release $tag already exists: nothing to publish." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          python tools/release_notes.py notes "$version" > notes.md
+          good="Aladu Zero (V$version)"
+          mkdir -p dist
+          assets=()
+          pack() {
+            name="$good$3 [!]"
+            mkdir -p "pack/$2"
+            cp "$1" "pack/$2/$name.bin"
+            (cd "pack/$2" && python -m zipfile -c "../../dist/aladu-zero-$tag-$2.zip" "$name.bin")
+            assets+=("dist/aladu-zero-$tag-$2.zip#$name.zip")
+            echo "- \`$name.bin\`" >> "$GITHUB_STEP_SUMMARY"
+          }
+          pack rom/aladu-zero-NTSC/aladu.bin NTSC ''
+          pack rom/aladu-zero-NTSC/aladu.bin PAL-M ' (PAL-M)'
+          pack rom/aladu-zero-PAL/aladu-pal.bin PAL ' (PAL)'
+          pack rom/aladu-zero-PAL60/aladu-pal60.bin PAL60 ' (PAL60)'
+          pack rom/aladu-zero-PALN/aladu-paln.bin PAL-N ' (PAL-N)'
+          pack rom/aladu-zero-SECAM/aladu-secam.bin SECAM ' (SECAM)'
+          gh release create "$tag" "${assets[@]}" \
+            --target "$GITHUB_SHA" \
+            --title "Aladu Zero $tag" \
+            --notes-file notes.md
+          echo "Published release $tag." >> "$GITHUB_STEP_SUMMARY"

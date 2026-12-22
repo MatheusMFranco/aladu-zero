@@ -1,0 +1,273 @@
+{
+  "lang": {"name": "Türkçe"},
+  "meta": {
+    "home_title": "Aladu Zero: Atari 2600 için hayaletli bir roguelite",
+    "home_desc": "Aladu Zero, Atari 2600 için ücretsiz bir homebrew oyun: tek vuruşun yettiği bir roguelite. Kırmızı atkılı sessiz bir köpek beş perili bölgeyi aşar, on hayaletin gücünü alır ve Ölüm'le yüzleşir.",
+    "about_title": "Oyun hakkında",
+    "about_desc": "Aladu Zero'nun hikâyesi, ekran görüntüleri, nasıl oynanır, kurallar ve bu Atari 2600 roguelite'ının ortalama oynanış süresi.",
+    "ghosts_title": "Hayaletler",
+    "ghosts_desc": "Aladu Zero'nun on muhafız hayaletini ve her birinin verdiği gücü, bölgelerin gezgin ruhlarını ve son boss olan Ölüm'ü tanıyın.",
+    "download_title": "Demoyu indir",
+    "download_desc": "Atari 2600 için ücretsiz Aladu Zero demosunu indirin: NTSC, PAL-M, PAL, PAL60, PAL-N ve SECAM için ROM'lar, emülatörler ve gerçek konsollar için.",
+    "faq_title": "Sık sorulan sorular",
+    "faq_desc": "Aladu Zero hakkında yanıtlar: fiyat, hayran projeleri, diller ve gizlilik.",
+    "changelog_title": "Son değişiklikler",
+    "changelog_desc": "Aladu Zero'nun tüm sürümleri ve her birinde neyin değiştiği.",
+    "troubleshooting_title": "Sorun giderme",
+    "troubleshooting_desc": "Aladu Zero'nun emülatörlerde ve gerçek konsollarda sık görülen sorunlarına çözümler ve oyuncuların GitHub'da bildirdiği sorunlar.",
+    "bug_title": "Hata bildir",
+    "bug_desc": "Aladu Zero'da bir hata mı buldunuz? Burada anlatın ve ayrıntıları önceden doldurulmuş bir GitHub issue'su açın.",
+    "contact_title": "İletişim",
+    "contact_desc": "Aladu Zero lisanslama ve ticari konular için iletişim ve GitHub Discussions'taki oyuncu topluluğu."
+  },
+  "nav": {
+    "home": "Ana sayfa",
+    "about": "Hakkında",
+    "ghosts": "Hayaletler",
+    "download": "İndir",
+    "changelog": "Değişiklikler",
+    "faq": "SSS",
+    "troubleshooting": "Yardım",
+    "bug": "Hata bildir",
+    "contact": "İletişim",
+    "community": "Topluluk",
+    "wiki": "Wiki"
+  },
+  "links": {
+    "license": "lisansı",
+    "bug": "hata bildirim sayfasını"
+  },
+  "ui": {
+    "skip": "İçeriğe geç",
+    "language": "Dil",
+    "read_in": "Siteyi Türkçe okuyun",
+    "close": "Kapat",
+    "menu": "Ana menü",
+    "game_label": "Aladu menü kapıları arasında yürüyor",
+    "hint_keys": "[← →] yürü · [↑] zıpla · [↓] kapıdan gir · [Boşluk] vur · ya da bir kapıya tıkla",
+    "hint_touch": "Girmek için bir kapıya dokun",
+    "loading": "Yükleniyor…",
+    "unreleased": "Geliştiriliyor",
+    "logo_alt": "Tüplü televizyon ekranında Aladu Zero logosu",
+    "og_alt": "Kırmızı atkılı siyah bir köpek olan Aladu, kızıl bir ayın önünde, on hayaletle çevrili"
+  },
+  "home": {
+    "eyebrow": "Atari 2600 · Roguelite · 1 ya da 2 oyuncu",
+    "title": "Perili batıyı aş. On hayaletin gücünü al. Ölüm'ü yen.",
+    "text": "Kırmızı atkılı sessiz bir köpek olan Aladu, ölülerin diyarı Umbral'a ulaşmak için gün batımına doğru, batıya yolculuk eder.",
+    "cta_download": "Ücretsiz demoyu indir",
+    "cta_ghosts": "Hayaletlerle tanış",
+    "features_title": "Seni neler bekliyor",
+    "features": [
+      {"t": "Tek vuruş, her zaman adil", "d": "Her hasar Aladu'yu kuma çevirir ama her saldırı önceden belli edilir ve üç saniye sonra yeniden yoldasın."},
+      {"t": "On hayalet gücü", "d": "Yenilen her muhafız yeni bir atkıya dönüşür: uçuş, tavanda yürüme, duvarlardan geçme, atılma, yıldırım ve daha fazlası."},
+      {"t": "Her denemede yeni bir harita", "d": "Kendi havası, ruhları ve sırları olan beş bölge, her başladığında yeniden kurulur."},
+      {"t": "İki kişilik versus", "d": "İki oyuncu bir kuleye tırmanır, hayalet yakalar ve onların güçlerini birbirine karşı kullanır."}
+    ],
+    "made_title": "Gerçek konsol için yapıldı",
+    "made_text": "Aladu Zero, 128 bayt RAM'i ile değiştirilmemiş bir Atari 2600'de ve her Atari 2600 emülatöründe çalışır."
+  },
+  "about": {
+    "title": "Oyun hakkında",
+    "story_title": "Hikâye",
+    "story": [
+      "Aladu, kırmızı atkılı sessiz bir köpektir. Ölülerin diyarı Umbral'a ulaşmak ve bizzat Ölüm'le yüzleşmek için gün batımına doğru, batıya yolculuk eder.",
+      "On muhafız hayalet yolu keser. Yendiği her biri gücünü Kutsal Emanet Sandığı'na bırakır."
+    ],
+    "zones": "Aladu ile Umbral arasında beş bölge vardır: Bambu Korusu, Tapınak, Mezarlık, Mağaralar ve Dağ. Her birinin kendi havası, kendi ruhları ve sahte bir duvarın ardında gizli bir tapınağı vardır.",
+    "shots_title": "Ekran görüntüleri",
+    "shots": {
+      "guardian": "Bir muhafız dövüşü.",
+      "powers": "Hayalet güçleri ve nihai saldırı.",
+      "versus": "Versus: iki oyuncu bir kulede dövüşür."
+    },
+    "howto_title": "Nasıl oynanır",
+    "howto_intro": "Tek düğmeli bir joystick yeterli. Yürümek, zıplamak ve vurmanın ötesindeki her şey bir harekettir: kola en fazla 0,2 saniye arayla yapılan hızlı dokunuşlar.",
+    "controls": [
+      ["← →", "Yürü"],
+      ["↑", "Zıpla"],
+      ["↑↑", "Çift zıplama"],
+      ["↓", "Çömel"],
+      ["↑ ↓", "Merdivenlerden in ve çık"],
+      ["Düğme", "Kılıçla vur ya da mevcut atkının gücünü kullan"],
+      ["Basılı düğme, yerinde dururken", "Çakra: ruh çubuğunu doldurur"],
+      ["Yerdeyken ↓↓", "Kılıç ile kazandığın atkılar arasında geçiş yap"],
+      ["←← · →→", "Atılma, Oni'yi yendikten sonra"],
+      ["←←← · →→→", "Hamle, Raijū'yu yendikten sonra"],
+      ["↑↑↑", "Uç, Melek'i yendikten sonra"],
+      ["↓ + Düğme, dolu çubuk", "Nihai saldırı, on hayaletin hepsini yendikten sonra"]
+    ],
+    "moves": {
+      "title": "Her hayaletin gücü",
+      "pause": "Animasyonları duraklat",
+      "play": "Animasyonları oynat"
+    },
+    "rules_title": "Kurallar",
+    "rules": [
+      "Tek vuruş ve Aladu düşer. Üç saniye sonra arada hiçbir menü olmadan başlangıç tapınağına geri döner.",
+      "Konsol açık kaldığı sürece güçler denemeler arasında sandıkta kalır ve yenilen muhafızlar geri gelmez.",
+      "Her güç ruh çubuğundan harcar. Kılıç bedavadır.",
+      "Her düşman saldırısı bir duruş, bir parlama ve bir sesle önceden belli edilir."
+    ],
+    "versus_title": "Versus modu",
+    "versus": "İki oyuncu, iki joystick, bir kule. Tırmanın, arenada beliren hayaletleri yakalayın ve güçlerini birbirinize karşı kullanın. Her oyuncunun altı canı vardır.",
+    "time_title": "Ortalama oynanış süresi",
+    "time": [
+      ["Yaklaşık 15 dakika", "kusursuz bir deneme için"],
+      ["Yaklaşık 1 saat", "ölümler ve öğrenme dahil, Ölüm'ü yenmek için"]
+    ],
+    "time_note": "Bir deneme birkaç dakika sürer, yani oyun kısa bir molaya sığar."
+  },
+  "ghosts": {
+    "title": "Hayaletler",
+    "intro": "On muhafız hayalet Umbral yolunu keser, her bölgede iki tane, ve sıraları her denemede değişir. Her biri kendi gücüyle savaşır. Onu yen, hayaleti kumdan yükselsin: ona dokun, o güç Aladu için yeni bir atkı olsun.",
+    "fights": "Nasıl savaşır",
+    "power": "Aladu ne kazanır",
+    "scarf": "Atkı",
+    "lives": "Can",
+    "colors": {
+      "red": "kırmızı", "white": "beyaz", "cyan": "camgöbeği", "purple": "mor", "brown": "kahverengi", "pink": "pembe",
+      "blue": "mavi", "orange": "turuncu", "green": "yeşil", "ice": "buz mavisi", "yellow": "sarı"
+    },
+    "list": {
+      "angel": {"name": "Melek", "fights": "Yükseklerde uçar, mesafesini korur ve ateş eder.", "power": "Uçuş. Beyaz atkıyla Aladu serbestçe uçar, ↑↑↑ ise onu herhangi bir atkıyla uçurur."},
+      "wraith": {"name": "Tayf", "fights": "Kaybolur ve arkanda belirir.", "power": "Yerçekimini ters çevirme. Aladu herhangi bir odada tavanda yürür."},
+      "phantom": {"name": "Karaltı", "fights": "Yürürken yanıp söner, sonra atılır.", "power": "Duvarlardan geçen bir aura. ↓ basılı tutulursa platformlardan da düşülür."},
+      "poltergeist": {"name": "Poltergeist", "fights": "Nesneleri yay çizerek fırlatır.", "power": "Üzerine çıkmak için havada duran katı nesneler. Telekinezisi sayesinde kılıç atışları geri gönderir."},
+      "banshee": {"name": "Banshee", "fights": "Kısa bir çığlık.", "power": "Atışları silen ve düşmanları iten halka biçimli bir aura. Kılıç da atışları siler."},
+      "oni": {"name": "Oni", "fights": "Bir atılışla saldırır.", "power": "Atılma, ←← ya da →→ ile de. Aladu onu ezecek yokai platformlarını bile tutabilir."},
+      "demon": {"name": "İblis", "fights": "Uzaktan ateş topları fırlatır.", "power": "Ekranı boydan boya geçen uzun menzilli bir atış. Çubuk doluyken Aladu daha hızlı koşar."},
+      "yokai": {"name": "Yokai", "fights": "Sütununa yıldırım indirir.", "power": "Düşmanın sütununa yıldırım. Düşman uyarıları da daha uzun sürer."},
+      "hantu": {"name": "Hantu", "fights": "Yerde koşan bir diken gönderir. Üstünden atla!", "power": "Yerden fışkıran taş bir diken. Tüm atılma hasar almaz hale gelir."},
+      "raiju": {"name": "Raijū", "fights": "Bir hamleyle arenayı geçer.", "power": "Hamle: Aladu duvarların içinden ekranın öbür ucuna fırlar, ←←← ya da →→→ ile de."}
+    },
+    "death_title": "Ölüm",
+    "death": "Son boss Umbral'da bekler. Üçer canlık üç evrede toplam dokuz canı vardır ve her evre yeni atılışlar, ateş topları ve dalışlar getirir. Mesafesini korur, arenanın öbür tarafında belirir ve her vuruştan sonra dokunulmaz olur.",
+    "ult_title": "Nihai saldırı",
+    "ult": "On hayaletin hepsi sandıktayken ve çubuk doluyken ↓ + Düğme renkleri yarım saniyeliğine ters çevirir ve ekrandaki düşmanı yok eder. Bir muhafız ya da Ölüm bir can kaybeder.",
+    "spirits_title": "Gezgin ruhlar",
+    "spirits_intro": "Muhafızların arasında bölgelere Brezilya folklorundan ruhlar musallat olur. Bazı odalarda hiç yoktur: oralarda tehlike, platform kılığına girmiş yokai'lerdir.",
+    "kinds": {"chaser": "Takipçi", "hopper": "Zıplayan", "keeper": "Nişancı"},
+    "spirits": {
+      "hitodama": {"name": "Curacanga", "d": "İçinde lanetli bir baş olan bir ateş topu. Yaklaşır ve atılır."},
+      "kasa": {"name": "Saci", "d": "Sana doğru zıplayan tek bacaklı bir yaramaz."},
+      "gaki": {"name": "Corpo-Seco", "d": "Ne cennetin ne cehennemin kabul ettiği kurumuş bir ruh. Mesafesini korur ve ateş eder."},
+      "onryo": {"name": "Mapinguari", "d": "Seni avlayan kıllı, tek gözlü bir dev."},
+      "chochin": {"name": "Cuia", "d": "Üzerine atlayan koca kafalı lanetli bir ruh."},
+      "ittan": {"name": "Suindara", "d": "Yırtılan kumaşı andıran çığlığı ölümü haber veren baykuş. Uzaktan ateş eder."}
+    }
+  },
+  "download": {
+    "title": "Demoyu indir",
+    "intro": "Demo, açık depodan derlenen ücretsiz Aladu Zero sürümüdür.",
+    "latest": "En son sürüm",
+    "released": "{date} tarihinde yayımlandı",
+    "notes": "Sürüm notları",
+    "pick_title": "TV standardını seç",
+    "pick_intro": "Her sürümde her TV standardı için bir ROM vardır. Emin değil misin? NTSC'yi seç: her emülatörde çalışır. Türkiye'de gerçek bir televizyon için PAL'ı seç.",
+    "col_version": "Sürüm",
+    "col_where": "Nerede",
+    "col_file": "Dosya",
+    "tv": {
+      "NTSC": "ABD, Kanada, Meksika, Japonya ve çoğu emülatör",
+      "PAL-M": "Brezilya (NTSC ROM'udur)",
+      "PAL": "Avrupa, Avustralya ve diğer PAL ülkeleri",
+      "PAL60": "60 Hz destekleyen PAL konsollar ve televizyonlar",
+      "PAL-N": "Arjantin, Paraguay ve Uruguay",
+      "SECAM": "Fransa ve diğer SECAM ülkeleri"
+    },
+    "button": "İndir",
+    "all": "GitHub'daki tüm sürümler",
+    "none": "Henüz yayımlanmış bir sürüm yok. Yayımlanır yayımlanmaz burada görünecek.",
+    "error": "Şu anda GitHub'a ulaşılamıyor. Düğmeler bunun yerine sürümler sayfasını açar.",
+    "steps_title": "ROM nasıl oynanır",
+    "steps": [
+      "TV standardının .zip dosyasını indir ve aç.",
+      "Bilgisayarda ya da telefonda, bir Atari 2600 emülatöründe .bin dosyasını aç.",
+      "Gerçek bir Atari 2600 ya da 7800'de, .bin dosyasını bir flash kartuşa kopyala."
+    ],
+    "source": "Kendin derlemek mi istersin? Kaynak kodu ve derleme adımları {github} üzerinde."
+  },
+  "faq": {
+    "title": "Sık sorulan sorular",
+    "items": [
+      ["Ücretsiz mi?", "Evet. Demo ücretsiz indirilebilir, oynanabilir ve paylaşılabilir. Ticari sürüm ayrı bir üründür ve ücretsiz lisansın kapsamında değildir; ayrıntılar için {license} okuyun."],
+      ["Port, hack ya da hayran oyunu yapabilir miyim?", "Evet, satmadığınız sürece. Ayrıntılar için {license} okuyun."],
+      ["Oyun benim dilimde mi?", "Oyunda neredeyse hiç metin yok: yalnızca iki menü kelimesi ve jenerik. Bu site 31 dilde."],
+      ["Bu site verilerimi topluyor mu?", "Hayır. Çerez ve izleme yok. Sayfa Phaser motorunu jsDelivr'dan yükler ve GitHub'dan sürümler ile sorunlara ait herkese açık verileri okur."]
+    ]
+  },
+  "changelog": {
+    "title": "Son değişiklikler",
+    "intro": "Aladu Zero'nun tüm sürümleri ve neyin değiştiği. Notlar, depoda olduğu gibi İngilizcedir.",
+    "full": "GitHub'daki tam değişiklik günlüğü"
+  },
+  "troubleshooting": {
+    "title": "Sorun giderme",
+    "items": [
+      ["Görüntü kayıyor ya da renkler yanlış", "ROM, TV standardınıza uymuyor. Bazı emülatörler standardı dosya adından okur; diğerlerinde ayarlardan seçin. {pick}"],
+      ["Joystick hiçbir şey yapmıyor", "Emülatörde klavyeyi ya da gamepad'i oyuncu 1 için sol joystick'e, oyuncu 2 için sağ joystick'e atayın."],
+      ["Bir hareket çalışmıyor", "Dokunuşlar hızlı olmalı. Bazı hareketler ancak ilgili hayaleti yendikten sonra çalışır. {howto}"],
+      ["Oyun flash kartuşumda açılmıyor", "Aladu Zero, standart F4 bankswitching'li 32K bir kartuş kullanır. Kartuşunuzun bunu desteklediğini ve dosyanın .bin uzantısını koruduğunu kontrol edin."],
+      ["Oyun daha yavaş geliyor", "PAL, PAL-N ve SECAM sürümleri, o televizyonlar gibi saniyede 50 karede çalışır. 60 Hz bir ekranda NTSC ya da PAL60'ı seçin."]
+    ],
+    "reported_title": "Oyuncuların bildirdikleri",
+    "reported_intro": "GitHub'da açılan sorunlar. Kapatılanlar düzeltildi ya da yanıtlandı.",
+    "open": "Açık",
+    "closed": "Kapalı",
+    "updated": "{date} tarihinde güncellendi",
+    "none": "Henüz bildirilen sorun yok.",
+    "error": "Sorunlar şu anda yüklenemedi.",
+    "all": "GitHub'daki tüm sorunlar",
+    "still": "Hâlâ takıldınız mı? Lütfen {bug} kullanın ya da {discussions} üzerinde topluluğa sorun."
+  },
+  "bug": {
+    "title": "Hata bildir",
+    "intro": "Bir hata mı buldunuz? Ne olduğunu anlatın. Düğme, bu form önceden doldurulmuş olarak GitHub'da yeni bir issue açar: gözden geçirin ve gönderin.",
+    "f_title": "Kısa başlık",
+    "f_title_ph": "Örnek: Aladu Mağaralar'da zeminden düşüyor",
+    "f_what": "Ne oldu?",
+    "f_what_ph": "Ne gördünüz ve ne görmeyi bekliyordunuz?",
+    "f_steps": "Bunu yeniden nasıl yaşatabiliriz?",
+    "f_steps_ph": "1. Hikâye modunu başlatın\n2. …",
+    "f_version": "Oyun sürümü",
+    "f_tv": "TV standardı",
+    "f_tv_unknown": "Bilmiyorum",
+    "f_platform": "Nerede oynadınız?",
+    "f_platform_ph": "Örnek: emülatörün adı ve sürümü ya da flash kartuşlu gerçek bir Atari 2600",
+    "note": "Ücretsiz bir GitHub hesabı gerekir. Bildirim herkese açıktır, bu yüzden kişisel veri eklemeyin. GitHub'da ekran görüntüsü ve video ekleyebilirsiniz.",
+    "any_lang": "Herhangi bir dilde yazabilirsiniz.",
+    "submit": "GitHub'da devam et",
+    "other": "Bunun bir hata olduğundan emin değil misiniz? {discussions} üzerinde topluluğa sorun."
+  },
+  "contact": {
+    "title": "İletişim",
+    "business_title": "Lisanslama ve iş",
+    "business": "Lisanslama, yayıncılık, fiziksel sürümler, basın ve diğer ticari konular için {email} adresine yazın.",
+    "community_title": "Topluluk",
+    "community": "Sorular, fikirler, hayran çizimleri ve hayran projeleri: {discussions} üzerindeki sohbete katılın.",
+    "social_title": "Aladu'yu takip edin",
+    "social": "Batıya giden yoldan haberler ve videolar."
+  },
+  "nojs": {
+    "title": "Aladu, JavaScript'i bekliyor",
+    "text": "Bu sayfanın çalışması için JavaScript gerekiyor. Aç ve oynamaya gel: pişman olmayacaksın.",
+    "hint": "Tarayıcı ayarlarında JavaScript'i bul ve bu site için izin ver. Ardından sayfayı yenile.",
+    "reload": "Sayfayı yenile"
+  },
+  "footer": {
+    "motion": "Sayfa geçişi",
+    "motion_full": "Tam",
+    "motion_calm": "Sakin",
+    "languages": "Diller",
+    "copyright": "© {year} Matheus de Franco. Aladu, karakterleri ve grafikleri Matheus de Franco'nun eserleridir.",
+    "license": "Lisans",
+    "source": "Kaynak kodu",
+    "trademark": "Atari ve Atari 2600, Atari Interactive, Inc.'in ticari markalarıdır. Aladu Zero, Atari ile bağlantısı olmayan bağımsız bir homebrew oyundur."
+  },
+  "notfound": {
+    "title": "Umbral'da kayboldunuz",
+    "text": "Bu sayfa kuma dönüştü. Yukarıdaki kapılardan birine yürüyün ya da başa dönün.",
+    "home": "Başa dön"
+  }
+}

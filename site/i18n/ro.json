@@ -1,0 +1,273 @@
+{
+  "lang": {"name": "Română"},
+  "meta": {
+    "home_title": "Aladu Zero: un roguelite cu fantome pentru Atari 2600",
+    "home_desc": "Aladu Zero este un joc homebrew gratuit pentru Atari 2600: un roguelite în care o singură lovitură e de ajuns. Un câine tăcut cu fular roșu traversează cinci zone bântuite, preia puterile a zece fantome și o înfruntă pe Moarte.",
+    "about_title": "Despre joc",
+    "about_desc": "Povestea Aladu Zero, capturi de ecran, cum se joacă, regulile și durata medie de joc a acestui roguelite pentru Atari 2600.",
+    "ghosts_title": "Fantomele",
+    "ghosts_desc": "Cunoaște cele zece fantome gardian din Aladu Zero și puterea pe care o dă fiecare, spiritele rătăcitoare ale zonelor și pe Moarte, ultimul boss.",
+    "download_title": "Descarcă demo-ul",
+    "download_desc": "Descarcă demo-ul gratuit Aladu Zero pentru Atari 2600: ROM-uri pentru NTSC, PAL-M, PAL, PAL60, PAL-N și SECAM, pentru emulatoare și console reale.",
+    "faq_title": "Întrebări frecvente",
+    "faq_desc": "Răspunsuri despre Aladu Zero: preț, proiecte ale fanilor, limbi și confidențialitate.",
+    "changelog_title": "Ultimele modificări",
+    "changelog_desc": "Toate versiunile Aladu Zero și ce s-a schimbat în fiecare.",
+    "troubleshooting_title": "Depanare",
+    "troubleshooting_desc": "Soluții pentru probleme frecvente cu Aladu Zero în emulatoare și pe console reale, plus problemele raportate de jucători pe GitHub.",
+    "bug_title": "Raportează o eroare",
+    "bug_desc": "Ai găsit o eroare în Aladu Zero? Descrie-o aici și deschide un issue pe GitHub cu detaliile deja completate.",
+    "contact_title": "Contact",
+    "contact_desc": "Contact pentru licențiere și afaceri legate de Aladu Zero, și comunitatea jucătorilor pe GitHub Discussions."
+  },
+  "nav": {
+    "home": "Acasă",
+    "about": "Despre",
+    "ghosts": "Fantome",
+    "download": "Descarcă",
+    "changelog": "Noutăți",
+    "faq": "Întrebări",
+    "troubleshooting": "Ajutor",
+    "bug": "Raportează",
+    "contact": "Contact",
+    "community": "Comunitate",
+    "wiki": "Wiki"
+  },
+  "links": {
+    "license": "licența",
+    "bug": "pagina de raportare a erorilor"
+  },
+  "ui": {
+    "skip": "Sari la conținut",
+    "language": "Limbă",
+    "read_in": "Citește site-ul în română",
+    "close": "Închide",
+    "menu": "Meniu principal",
+    "game_label": "Aladu merge printre porțile meniului",
+    "hint_keys": "[← →] mers · [↑] salt · [↓] intră pe o poartă · [Spațiu] lovitură · sau dă clic pe o poartă",
+    "hint_touch": "Atinge o poartă ca să intri",
+    "loading": "Se încarcă…",
+    "unreleased": "În dezvoltare",
+    "logo_alt": "Logoul Aladu Zero pe un ecran de televizor cu tub catodic",
+    "og_alt": "Aladu, un câine negru cu fular roșu, în fața unei luni roșii, înconjurat de zece fantome"
+  },
+  "home": {
+    "eyebrow": "Atari 2600 · Roguelite · 1 sau 2 jucători",
+    "title": "Traversează vestul bântuit. Ia puterea a zece fantome. Înfrânge Moartea.",
+    "text": "Aladu, un câine tăcut cu fular roșu, călătorește spre vest, spre apus, ca să ajungă în Umbral, tărâmul morților.",
+    "cta_download": "Descarcă demo-ul gratuit",
+    "cta_ghosts": "Cunoaște fantomele",
+    "features_title": "Ce te așteaptă",
+    "features": [
+      {"t": "O lovitură, mereu corect", "d": "Orice rană îl transformă pe Aladu în nisip, dar fiecare atac e anunțat, iar trei secunde mai târziu ești din nou pe drum."},
+      {"t": "Zece puteri fantomatice", "d": "Fiecare gardian învins devine un fular nou: zbor, mers pe tavan, trecere prin ziduri, năvală, fulgere și altele."},
+      {"t": "O hartă nouă la fiecare tură", "d": "Cinci zone cu vreme, spirite și secrete proprii, construite din nou de fiecare dată când începi."},
+      {"t": "Versus în doi", "d": "Doi jucători urcă într-un turn, prind fantome și își folosesc puterile unul împotriva celuilalt."}
+    ],
+    "made_title": "Făcut pentru consola adevărată",
+    "made_text": "Aladu Zero rulează pe un Atari 2600 nemodificat, cu cei 128 de octeți de RAM ai săi, și în orice emulator Atari 2600."
+  },
+  "about": {
+    "title": "Despre joc",
+    "story_title": "Povestea",
+    "story": [
+      "Aladu este un câine tăcut cu fular roșu. Călătorește spre vest, spre apus, ca să ajungă în Umbral, tărâmul morților, și s-o înfrunte pe Moarte însăși.",
+      "Zece fantome gardian blochează drumul. Fiecare pe care o învinge își lasă puterea în Racla de relicve."
+    ],
+    "zones": "Cinci zone îl despart pe Aladu de Umbral: Crângul de bambus, Templul, Cimitirul, Peșterile și Muntele. Fiecare are propria vreme, propriile spirite și un sanctuar ascuns în spatele unui zid fals.",
+    "shots_title": "Capturi de ecran",
+    "shots": {
+      "guardian": "Lupta cu un gardian.",
+      "powers": "Puterile fantomelor și atacul suprem.",
+      "versus": "Versus: doi jucători se luptă într-un turn."
+    },
+    "howto_title": "Cum se joacă",
+    "howto_intro": "Ai nevoie de un joystick cu un buton. Tot ce depășește mersul, săritul și lovitura este un gest: atingeri rapide ale manetei, la cel mult 0,2 secunde una de alta.",
+    "controls": [
+      ["← →", "Mers"],
+      ["↑", "Salt"],
+      ["↑↑", "Salt dublu"],
+      ["↓", "Ghemuire"],
+      ["↑ ↓", "Urcare și coborâre pe scări"],
+      ["Buton", "Lovește cu sabia sau folosește puterea fularului actual"],
+      ["Buton ținut apăsat, pe loc", "Chakra: umple bara de spirit"],
+      ["↓↓ pe sol", "Comută între sabie și fularele câștigate"],
+      ["←← · →→", "Năvală, după ce îl învingi pe Oni"],
+      ["←←← · →→→", "Avânt, după ce îl învingi pe Raijū"],
+      ["↑↑↑", "Zbor, după ce îl învingi pe Înger"],
+      ["↓ + Buton, bară plină", "Atac suprem, după ce învingi toate cele zece fantome"]
+    ],
+    "moves": {
+      "title": "Puterea fiecărei fantome",
+      "pause": "Pune animațiile pe pauză",
+      "play": "Redă animațiile"
+    },
+    "rules_title": "Regulile",
+    "rules": [
+      "O lovitură și Aladu cade. Trei secunde mai târziu e din nou în sanctuarul de start, fără niciun meniu între timp.",
+      "Puterile rămân în Racla de relicve între ture cât timp consola e pornită, iar gardienii învinși nu se mai întorc.",
+      "Fiecare putere consumă bara de spirit. Sabia e gratuită.",
+      "Fiecare atac inamic e anunțat de o poză, o sclipire și un sunet."
+    ],
+    "versus_title": "Modul versus",
+    "versus": "Doi jucători, două joystick-uri, un turn. Urcați, prindeți fantomele care apar în arenă și folosiți-le puterile unul împotriva celuilalt. Fiecare jucător are șase vieți.",
+    "time_title": "Durată medie de joc",
+    "time": [
+      ["Aproximativ 15 minute", "pentru o tură perfectă"],
+      ["Aproximativ 1 oră", "ca s-o învingi pe Moarte, cu tot cu morți și învățare"]
+    ],
+    "time_note": "O tură durează câteva minute, așa că jocul încape într-o pauză scurtă."
+  },
+  "ghosts": {
+    "title": "Fantomele",
+    "intro": "Zece fantome gardian blochează drumul spre Umbral, câte două în fiecare zonă, iar ordinea lor se schimbă la fiecare tură. Fiecare luptă cu propria putere. Învinge-o și fantoma ei se ridică din nisip: atinge-o, iar puterea aceea devine un fular nou pentru Aladu.",
+    "fights": "Cum luptă",
+    "power": "Ce câștigă Aladu",
+    "scarf": "Fular",
+    "lives": "Vieți",
+    "colors": {
+      "red": "roșu", "white": "alb", "cyan": "cyan", "purple": "mov", "brown": "maro", "pink": "roz",
+      "blue": "albastru", "orange": "portocaliu", "green": "verde", "ice": "albastru gheață", "yellow": "galben"
+    },
+    "list": {
+      "angel": {"name": "Înger", "fights": "Zboară sus, păstrează distanța și trage.", "power": "Zborul. Cu fularul alb Aladu zboară liber, iar ↑↑↑ îl face să zboare cu orice fular."},
+      "wraith": {"name": "Spectru", "fights": "Dispare și reapare în spatele tău.", "power": "Inversarea gravitației. Aladu merge pe tavan, în orice cameră."},
+      "phantom": {"name": "Nălucă", "fights": "Clipește în timp ce merge, apoi se năpustește.", "power": "O aură care trece prin ziduri. Ținând apăsat ↓ treci și prin platforme."},
+      "poltergeist": {"name": "Poltergeist", "fights": "Aruncă obiecte în arc.", "power": "Obiecte solide care se opresc în aer, ca să te urci pe ele. Telekinezia lui permite sabiei să trimită proiectilele înapoi."},
+      "banshee": {"name": "Banshee", "fights": "Un țipăt scurt.", "power": "O aură inelară care șterge proiectilele și împinge inamicii. Și sabia șterge proiectile."},
+      "oni": {"name": "Oni", "fights": "Se năpustește într-o năvală.", "power": "Năvala, și cu ←← sau →→. Aladu poate chiar opri platformele yokai care l-ar strivi."},
+      "demon": {"name": "Demon", "fights": "Aruncă mingi de foc de departe.", "power": "O lovitură cu rază lungă care traversează ecranul. Cu bara plină, Aladu aleargă mai repede."},
+      "yokai": {"name": "Yokai", "fights": "Cheamă fulgerul pe coloana ta.", "power": "Fulger pe coloana inamicului. Avertismentele inamicilor durează și ele mai mult."},
+      "hantu": {"name": "Hantu", "fights": "Trimite un țepuș care aleargă pe sol. Sari peste el!", "power": "Un țepuș de piatră care răsare din sol. Toată năvala devine invulnerabilă."},
+      "raiju": {"name": "Raijū", "fights": "Traversează arena dintr-un avânt.", "power": "Avântul: Aladu țâșnește în cealaltă parte a ecranului, prin ziduri, și cu ←←← sau →→→."}
+    },
+    "death_title": "Moartea",
+    "death": "Ultimul boss așteaptă în Umbral. Are nouă vieți în trei faze a câte trei, iar fiecare fază aduce noi năvăliri, mingi de foc și plonjări. Păstrează distanța, reapare în cealaltă parte a arenei și devine intangibilă după fiecare lovitură.",
+    "ult_title": "Atacul suprem",
+    "ult": "Cu toate cele zece fantome în Racla de relicve și bara plină, ↓ + Buton inversează culorile timp de o jumătate de secundă și distruge inamicul de pe ecran. Un gardian, sau Moartea, pierde o viață.",
+    "spirits_title": "Spirite rătăcitoare",
+    "spirits_intro": "Între gardieni, zonele sunt bântuite de spirite din folclorul brazilian. Unele camere nu au niciunul: acolo pericolul sunt yokai deghizați în platforme.",
+    "kinds": {"chaser": "Urmăritor", "hopper": "Săritor", "keeper": "Trăgător"},
+    "spirits": {
+      "hitodama": {"name": "Curacanga", "d": "O minge de foc cu un cap blestemat înăuntru. Se apropie și țâșnește."},
+      "kasa": {"name": "Saci", "d": "Un poznaș cu un singur picior care sare spre tine."},
+      "gaki": {"name": "Corpo-Seco", "d": "Un suflet uscat pe care nu l-au vrut nici raiul, nici iadul. Păstrează distanța și trage."},
+      "onryo": {"name": "Mapinguari", "d": "Un uriaș păros cu un singur ochi care te vânează."},
+      "chochin": {"name": "Cuia", "d": "Un suflet blestemat cu un cap uriaș care sare pe tine."},
+      "ittan": {"name": "Suindara", "d": "Bufnița al cărei țipăt sună ca o pânză sfâșiată și vestește moartea. Trage de departe."}
+    }
+  },
+  "download": {
+    "title": "Descarcă demo-ul",
+    "intro": "Demo-ul este ediția gratuită a Aladu Zero, construită din depozitul deschis.",
+    "latest": "Ultima versiune",
+    "released": "lansată pe {date}",
+    "notes": "Note de versiune",
+    "pick_title": "Alege standardul televizorului tău",
+    "pick_intro": "Fiecare versiune are un ROM pentru fiecare standard TV. Nu ești sigur? Alege NTSC: merge în orice emulator. Pentru un televizor real în România, alege PAL.",
+    "col_version": "Versiune",
+    "col_where": "Unde",
+    "col_file": "Fișier",
+    "tv": {
+      "NTSC": "SUA, Canada, Mexic, Japonia și majoritatea emulatoarelor",
+      "PAL-M": "Brazilia (este ROM-ul NTSC)",
+      "PAL": "Europa, Australia și alte țări PAL",
+      "PAL60": "Console și televizoare PAL care acceptă 60 Hz",
+      "PAL-N": "Argentina, Paraguay și Uruguay",
+      "SECAM": "Franța și alte țări SECAM"
+    },
+    "button": "Descarcă",
+    "all": "Toate versiunile pe GitHub",
+    "none": "Nu a apărut încă nicio versiune. Va apărea aici imediat ce e publicată.",
+    "error": "GitHub nu poate fi accesat acum. Butoanele deschid pagina cu versiuni.",
+    "steps_title": "Cum joci ROM-ul",
+    "steps": [
+      "Descarcă fișierul .zip pentru standardul TV și dezarhivează-l.",
+      "Deschide fișierul .bin într-un emulator Atari 2600 pe calculator sau telefon.",
+      "Pe un Atari 2600 sau 7800 real, copiază .bin pe un cartuș flash."
+    ],
+    "source": "Preferi să-l construiești singur? Codul sursă și pașii de compilare sunt pe {github}."
+  },
+  "faq": {
+    "title": "Întrebări frecvente",
+    "items": [
+      ["Este gratuit?", "Da. Demo-ul se poate descărca, juca și distribui gratuit. Ediția comercială este un produs separat și nu e acoperită de {license} gratuită."],
+      ["Pot face un port, un hack sau un fangame?", "Da, atât timp cât nu-l vinzi. Detaliile sunt în {license}."],
+      ["Jocul e în limba mea?", "Jocul aproape că nu are text: doar două cuvinte în meniu și genericul. Acest site este în 31 de limbi."],
+      ["Site-ul îmi colectează datele?", "Nu. Nu există cookie-uri și nici urmărire. Pagina încarcă motorul Phaser de pe jsDelivr și citește de pe GitHub datele publice despre versiuni și raportări."]
+    ]
+  },
+  "changelog": {
+    "title": "Ultimele modificări",
+    "intro": "Toate versiunile Aladu Zero și ce s-a schimbat. Notele sunt în engleză, ca în depozit.",
+    "full": "Jurnalul complet de modificări pe GitHub"
+  },
+  "troubleshooting": {
+    "title": "Depanare",
+    "items": [
+      ["Imaginea se derulează sau culorile sunt greșite", "ROM-ul nu se potrivește cu standardul televizorului. Unele emulatoare citesc standardul din numele fișierului; în altele, alege-l din setări. {pick}"],
+      ["Joystick-ul nu face nimic", "În emulator, atribuie tastatura sau gamepad-ul joystick-ului stâng pentru jucătorul 1 și celui drept pentru jucătorul 2."],
+      ["Un gest nu funcționează", "Atingerile trebuie să fie rapide. Unele mișcări merg doar după ce le învingi fantoma. {howto}"],
+      ["Jocul nu pornește pe cartușul meu flash", "Aladu Zero folosește un cartuș de 32K cu bankswitching F4 standard. Verifică dacă cartușul tău îl suportă și dacă fișierul păstrează extensia .bin."],
+      ["Jocul pare mai lent", "Versiunile PAL, PAL-N și SECAM rulează la 50 de cadre pe secundă, ca acele televizoare. Pe un ecran de 60 Hz, alege NTSC sau PAL60."]
+    ],
+    "reported_title": "Raportate de jucători",
+    "reported_intro": "Probleme deschise pe GitHub. Cele închise au fost rezolvate sau au primit răspuns.",
+    "open": "Deschis",
+    "closed": "Închis",
+    "updated": "actualizat pe {date}",
+    "none": "Încă nu s-a raportat nimic.",
+    "error": "Raportările nu au putut fi încărcate acum.",
+    "all": "Toate raportările pe GitHub",
+    "still": "Tot nu merge? Folosește {bug} sau întreabă comunitatea pe {discussions}."
+  },
+  "bug": {
+    "title": "Raportează o eroare",
+    "intro": "Ai găsit o eroare? Spune-ne ce s-a întâmplat. Butonul deschide un issue nou pe GitHub cu acest formular deja completat: verifică-l și trimite-l.",
+    "f_title": "Titlu scurt",
+    "f_title_ph": "Exemplu: Aladu cade prin podea în Peșteri",
+    "f_what": "Ce s-a întâmplat?",
+    "f_what_ph": "Ce ai văzut și ce te așteptai să vezi?",
+    "f_steps": "Cum putem face să se întâmple din nou?",
+    "f_steps_ph": "1. Pornește modul poveste\n2. …",
+    "f_version": "Versiunea jocului",
+    "f_tv": "Standard TV",
+    "f_tv_unknown": "Nu știu",
+    "f_platform": "Unde ai jucat?",
+    "f_platform_ph": "Exemplu: numele și versiunea emulatorului sau un Atari 2600 real cu un cartuș flash",
+    "note": "Ai nevoie de un cont GitHub gratuit. Raportul este public, așa că nu include date personale. Pe GitHub poți atașa capturi de ecran și videoclipuri.",
+    "any_lang": "Poți scrie în orice limbă.",
+    "submit": "Continuă pe GitHub",
+    "other": "Nu ești sigur că e o eroare? Întreabă comunitatea pe {discussions}."
+  },
+  "contact": {
+    "title": "Contact",
+    "business_title": "Licențiere și afaceri",
+    "business": "Pentru licențiere, publicare, ediții fizice, presă și alte chestiuni comerciale, scrie la {email}.",
+    "community_title": "Comunitate",
+    "community": "Întrebări, idei, fan art și proiecte ale fanilor: alătură-te conversației pe {discussions}.",
+    "social_title": "Urmărește-l pe Aladu",
+    "social": "Noutăți și clipuri de pe drumul spre vest."
+  },
+  "nojs": {
+    "title": "Aladu așteaptă JavaScript",
+    "text": "Această pagină are nevoie de JavaScript ca să funcționeze. Activează-l și vino să te joci: nu vei regreta.",
+    "hint": "În setările browserului, caută JavaScript și permite-l pentru acest site. Apoi reîncarcă pagina.",
+    "reload": "Reîncarcă pagina"
+  },
+  "footer": {
+    "motion": "Tranziția paginii",
+    "motion_full": "Completă",
+    "motion_calm": "Calmă",
+    "languages": "Limbi",
+    "copyright": "© {year} Matheus de Franco. Aladu, personajele și grafica sa sunt opere ale lui Matheus de Franco.",
+    "license": "Licență",
+    "source": "Cod sursă",
+    "trademark": "Atari și Atari 2600 sunt mărci comerciale ale Atari Interactive, Inc. Aladu Zero este un joc homebrew independent, fără legătură cu Atari."
+  },
+  "notfound": {
+    "title": "Rătăcit în Umbral",
+    "text": "Această pagină s-a prefăcut în nisip. Mergi la una dintre porțile de mai sus sau întoarce-te la început.",
+    "home": "Înapoi la început"
+  }
+}

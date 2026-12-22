@@ -1,0 +1,273 @@
+{
+  "lang": {"name": "Tiếng Việt"},
+  "meta": {
+    "home_title": "Aladu Zero: game roguelite về hồn ma cho Atari 2600",
+    "home_desc": "Aladu Zero là game homebrew miễn phí cho Atari 2600: một roguelite mà chỉ một đòn là đủ. Chú chó lặng lẽ quàng khăn đỏ băng qua năm vùng bị ma ám, lấy sức mạnh của mười hồn ma và đối mặt với Tử Thần.",
+    "about_title": "Giới thiệu",
+    "about_desc": "Câu chuyện của Aladu Zero, ảnh chụp màn hình, cách chơi, luật chơi và thời gian chơi trung bình của game roguelite Atari 2600 này.",
+    "ghosts_title": "Các hồn ma",
+    "ghosts_desc": "Làm quen với mười hồn ma hộ vệ trong Aladu Zero và sức mạnh mỗi hồn ma ban cho, các linh hồn lang thang trong từng vùng, và Tử Thần, trùm cuối.",
+    "download_title": "Tải bản demo",
+    "download_desc": "Tải bản demo miễn phí của Aladu Zero cho Atari 2600: ROM cho NTSC, PAL-M, PAL, PAL60, PAL-N và SECAM, dùng cho trình giả lập và máy thật.",
+    "faq_title": "Câu hỏi thường gặp",
+    "faq_desc": "Giải đáp về Aladu Zero: giá, dự án của người hâm mộ, ngôn ngữ và quyền riêng tư.",
+    "changelog_title": "Thay đổi gần đây",
+    "changelog_desc": "Tất cả các phiên bản của Aladu Zero và những gì thay đổi trong từng bản.",
+    "troubleshooting_title": "Khắc phục sự cố",
+    "troubleshooting_desc": "Cách xử lý các lỗi thường gặp của Aladu Zero trên trình giả lập và máy thật, cùng các issue người chơi đã báo trên GitHub.",
+    "bug_title": "Báo lỗi",
+    "bug_desc": "Bạn tìm thấy lỗi trong Aladu Zero? Mô tả tại đây rồi mở một issue trên GitHub với thông tin đã điền sẵn.",
+    "contact_title": "Liên hệ",
+    "contact_desc": "Liên hệ cấp phép và hợp tác kinh doanh cho Aladu Zero, cùng cộng đồng người chơi trên GitHub Discussions."
+  },
+  "nav": {
+    "home": "Trang chủ",
+    "about": "Giới thiệu",
+    "ghosts": "Hồn ma",
+    "download": "Tải về",
+    "changelog": "Thay đổi",
+    "faq": "Hỏi đáp",
+    "troubleshooting": "Trợ giúp",
+    "bug": "Báo lỗi",
+    "contact": "Liên hệ",
+    "community": "Cộng đồng",
+    "wiki": "Wiki"
+  },
+  "links": {
+    "license": "giấy phép",
+    "bug": "trang báo lỗi"
+  },
+  "ui": {
+    "skip": "Đến phần nội dung",
+    "language": "Ngôn ngữ",
+    "read_in": "Đọc trang web bằng tiếng Việt",
+    "close": "Đóng",
+    "menu": "Menu chính",
+    "game_label": "Aladu đi giữa các cổng của menu",
+    "hint_keys": "[← →] đi · [↑] nhảy · [↓] vào cổng · [Phím cách] chém · hoặc bấm vào một cổng",
+    "hint_touch": "Chạm vào cổng để vào",
+    "loading": "Đang tải…",
+    "unreleased": "Đang phát triển",
+    "logo_alt": "Logo Aladu Zero trên màn hình TV ống",
+    "og_alt": "Aladu, chú chó đen quàng khăn đỏ, trước vầng trăng đỏ, bao quanh là mười con ma"
+  },
+  "home": {
+    "eyebrow": "Atari 2600 · Roguelite · 1 hoặc 2 người chơi",
+    "title": "Băng qua miền tây ma ám. Lấy sức mạnh của mười hồn ma. Đánh bại Tử Thần.",
+    "text": "Aladu, chú chó lặng lẽ quàng khăn đỏ, đi về phía tây hướng mặt trời lặn để đến Umbral, vùng đất của người chết.",
+    "cta_download": "Tải bản demo miễn phí",
+    "cta_ghosts": "Gặp các hồn ma",
+    "features_title": "Điều gì đang chờ bạn",
+    "features": [
+      {"t": "Một đòn, luôn công bằng", "d": "Mọi sát thương đều biến Aladu thành cát, nhưng đòn tấn công nào cũng có báo trước, và ba giây sau bạn lại lên đường."},
+      {"t": "Mười sức mạnh hồn ma", "d": "Mỗi hộ vệ bị đánh bại trở thành một chiếc khăn mới: bay, đi trên trần, xuyên tường, lao tới, sét đánh và hơn thế nữa."},
+      {"t": "Bản đồ mới mỗi lượt chơi", "d": "Năm vùng với thời tiết, linh hồn và bí mật riêng, được dựng lại mỗi khi bạn bắt đầu."},
+      {"t": "Versus cho hai người", "d": "Hai người chơi leo lên một ngọn tháp, bắt hồn ma và dùng sức mạnh của chúng để đấu với nhau."}
+    ],
+    "made_title": "Làm cho máy thật",
+    "made_text": "Aladu Zero chạy trên Atari 2600 nguyên bản với 128 byte RAM, và trên mọi trình giả lập Atari 2600."
+  },
+  "about": {
+    "title": "Giới thiệu",
+    "story_title": "Câu chuyện",
+    "story": [
+      "Aladu là chú chó lặng lẽ quàng khăn đỏ. Cậu đi về phía tây, hướng mặt trời lặn, để đến Umbral, vùng đất của người chết, và đối mặt với chính Tử Thần.",
+      "Mười hồn ma hộ vệ chặn đường. Mỗi hồn ma cậu đánh bại để lại sức mạnh trong Hòm Thánh Tích."
+    ],
+    "zones": "Năm vùng ngăn cách Aladu với Umbral: Rừng Tre, Ngôi Đền, Nghĩa Địa, Hang Động và Ngọn Núi. Mỗi vùng có thời tiết riêng, linh hồn riêng và một miếu thờ ẩn sau bức tường giả.",
+    "shots_title": "Ảnh chụp màn hình",
+    "shots": {
+      "guardian": "Trận đấu với hộ vệ.",
+      "powers": "Các sức mạnh hồn ma và đòn tối thượng.",
+      "versus": "Versus: hai người chơi đấu nhau trên một ngọn tháp."
+    },
+    "howto_title": "Cách chơi",
+    "howto_intro": "Bạn cần một cần điều khiển có một nút. Mọi thứ ngoài đi, nhảy và chém đều là thao tác: gạt cần nhanh, mỗi lần cách nhau không quá 0,2 giây.",
+    "controls": [
+      ["← →", "Đi"],
+      ["↑", "Nhảy"],
+      ["↑↑", "Nhảy đôi"],
+      ["↓", "Cúi người"],
+      ["↑ ↓", "Leo lên và xuống thang"],
+      ["Nút", "Chém bằng kiếm, hoặc dùng sức mạnh của chiếc khăn hiện tại"],
+      ["Giữ nút, đứng yên", "Chakra: nạp đầy thanh linh lực"],
+      ["↓↓ trên mặt đất", "Đổi giữa kiếm và các chiếc khăn đã giành được"],
+      ["←← · →→", "Lao tới, sau khi đánh bại Oni"],
+      ["←←← · →→→", "Phóng vọt, sau khi đánh bại Raijū"],
+      ["↑↑↑", "Bay, sau khi đánh bại Thiên Thần"],
+      ["↓ + Nút, thanh đầy", "Đòn tối thượng, sau khi đánh bại cả mười hồn ma"]
+    ],
+    "moves": {
+      "title": "Sức mạnh của từng hồn ma",
+      "pause": "Tạm dừng hoạt ảnh",
+      "play": "Phát hoạt ảnh"
+    },
+    "rules_title": "Luật chơi",
+    "rules": [
+      "Một đòn là Aladu gục ngã. Ba giây sau cậu đã trở lại miếu khởi đầu, không có menu nào chen giữa.",
+      "Sức mạnh nằm lại trong Hòm Thánh Tích giữa các lượt chơi khi máy còn bật, và các hộ vệ đã bị đánh bại sẽ không quay lại.",
+      "Mỗi sức mạnh đều tốn thanh linh lực. Kiếm thì miễn phí.",
+      "Mỗi đòn tấn công của kẻ địch đều được báo trước bằng một tư thế, một tia sáng và một âm thanh."
+    ],
+    "versus_title": "Chế độ versus",
+    "versus": "Hai người chơi, hai cần điều khiển, một ngọn tháp. Leo lên, bắt những hồn ma xuất hiện trong đấu trường và dùng sức mạnh của chúng để đấu với nhau. Mỗi người chơi có sáu mạng.",
+    "time_title": "Thời gian chơi trung bình",
+    "time": [
+      ["Khoảng 15 phút", "cho một lượt chơi hoàn hảo"],
+      ["Khoảng 1 giờ", "để đánh bại Tử Thần, tính cả những lần chết và học hỏi"]
+    ],
+    "time_note": "Một lượt chơi chỉ mất vài phút, nên game vừa vặn với một giờ nghỉ ngắn."
+  },
+  "ghosts": {
+    "title": "Các hồn ma",
+    "intro": "Mười hồn ma hộ vệ chặn đường đến Umbral, mỗi vùng hai con, và thứ tự của chúng thay đổi mỗi lượt chơi. Mỗi con chiến đấu bằng sức mạnh của riêng nó. Đánh bại nó, hồn ma sẽ trỗi dậy từ cát: chạm vào, và sức mạnh ấy trở thành chiếc khăn mới cho Aladu.",
+    "fights": "Cách chiến đấu",
+    "power": "Aladu nhận được gì",
+    "scarf": "Khăn",
+    "lives": "Mạng",
+    "colors": {
+      "red": "đỏ", "white": "trắng", "cyan": "lục lam", "purple": "tím", "brown": "nâu", "pink": "hồng",
+      "blue": "xanh dương", "orange": "cam", "green": "xanh lá", "ice": "xanh băng", "yellow": "vàng"
+    },
+    "list": {
+      "angel": {"name": "Thiên Thần", "fights": "Bay cao, giữ khoảng cách và bắn.", "power": "Bay. Với chiếc khăn trắng, Aladu bay tự do, còn ↑↑↑ cho cậu bay với bất kỳ chiếc khăn nào."},
+      "wraith": {"name": "Vong Hồn", "fights": "Biến mất rồi hiện ra sau lưng bạn.", "power": "Đảo trọng lực. Aladu đi trên trần ở bất kỳ phòng nào."},
+      "phantom": {"name": "Bóng Ma", "fights": "Chập chờn khi đi, rồi lao tới.", "power": "Một luồng hào quang xuyên tường. Giữ ↓ cũng giúp rơi xuyên qua các bục."},
+      "poltergeist": {"name": "Poltergeist", "fights": "Ném đồ vật theo đường vòng cung.", "power": "Các vật rắn dừng lại giữa không trung để bạn trèo lên. Năng lực điều khiển vật của nó cho phép kiếm đánh bật đạn trở lại."},
+      "banshee": {"name": "Nữ Yêu", "fights": "Một tiếng thét ngắn.", "power": "Hào quang hình vòng xóa đạn và đẩy lùi kẻ địch. Kiếm cũng xóa được đạn."},
+      "oni": {"name": "Oni", "fights": "Lao tới tấn công.", "power": "Cú lao tới, cũng dùng được bằng ←← hoặc →→. Aladu thậm chí có thể chặn những bục yêu quái đáng lẽ sẽ đè bẹp cậu."},
+      "demon": {"name": "Ác Quỷ", "fights": "Ném cầu lửa từ xa.", "power": "Phát bắn tầm xa băng qua cả màn hình. Khi thanh đầy, Aladu chạy nhanh hơn."},
+      "yokai": {"name": "Yêu Quái", "fights": "Gọi sét xuống cột của bạn.", "power": "Sét đánh xuống cột của kẻ địch. Cảnh báo của kẻ địch cũng kéo dài hơn."},
+      "hantu": {"name": "Hantu", "fights": "Phóng một chiếc gai chạy dọc mặt đất. Nhảy qua nó!", "power": "Một chiếc gai đá trồi lên từ mặt đất. Cả cú lao tới đều bất khả xâm phạm."},
+      "raiju": {"name": "Raijū", "fights": "Phóng vọt băng qua đấu trường.", "power": "Phóng vọt: Aladu lao sang phía bên kia màn hình, xuyên qua tường, cũng dùng được bằng ←←← hoặc →→→."}
+    },
+    "death_title": "Tử Thần",
+    "death": "Trùm cuối chờ ở Umbral. Tử Thần có chín mạng chia làm ba giai đoạn, mỗi giai đoạn ba mạng, và mỗi giai đoạn mang đến những cú lao, quả cầu lửa và cú bổ nhào mới. Nó giữ khoảng cách, xuất hiện ở phía bên kia đấu trường và trở nên vô hình sau mỗi đòn trúng.",
+    "ult_title": "Đòn tối thượng",
+    "ult": "Khi có đủ mười hồn ma trong Hòm Thánh Tích và thanh đầy, ↓ + Nút đảo ngược màu sắc trong nửa giây và tiêu diệt kẻ địch trên màn hình. Một hộ vệ, hoặc Tử Thần, mất một mạng.",
+    "spirits_title": "Linh hồn lang thang",
+    "spirits_intro": "Giữa các hộ vệ, các vùng bị ám bởi những linh hồn trong truyện dân gian Brazil. Có phòng không có linh hồn nào: ở đó mối nguy là yêu quái giả dạng thành bục.",
+    "kinds": {"chaser": "Kẻ đuổi", "hopper": "Kẻ nhảy", "keeper": "Kẻ bắn"},
+    "spirits": {
+      "hitodama": {"name": "Curacanga", "d": "Quả cầu lửa chứa một cái đầu bị nguyền rủa. Nó áp sát rồi lao tới."},
+      "kasa": {"name": "Saci", "d": "Kẻ tinh quái một chân nhảy về phía bạn."},
+      "gaki": {"name": "Corpo-Seco", "d": "Linh hồn khô héo mà cả thiên đường lẫn địa ngục đều không nhận. Nó giữ khoảng cách và bắn."},
+      "onryo": {"name": "Mapinguari", "d": "Gã khổng lồ một mắt đầy lông lá săn đuổi bạn."},
+      "chochin": {"name": "Cuia", "d": "Linh hồn bị nguyền rủa với cái đầu khổng lồ vồ lấy bạn."},
+      "ittan": {"name": "Suindara", "d": "Con cú có tiếng kêu như vải rách, báo điềm chết chóc. Nó bắn từ xa."}
+    }
+  },
+  "download": {
+    "title": "Tải bản demo",
+    "intro": "Bản demo là phiên bản miễn phí của Aladu Zero, được dựng từ kho mã mở.",
+    "latest": "Phiên bản mới nhất",
+    "released": "phát hành ngày {date}",
+    "notes": "Ghi chú phát hành",
+    "pick_title": "Chọn hệ TV của bạn",
+    "pick_intro": "Mỗi bản phát hành có một ROM cho mỗi hệ TV. Không chắc? Hãy chọn NTSC: chạy được trên mọi trình giả lập. Với TV thật ở Việt Nam, hãy chọn PAL.",
+    "col_version": "Phiên bản",
+    "col_where": "Ở đâu",
+    "col_file": "Tệp",
+    "tv": {
+      "NTSC": "Mỹ, Canada, Mexico, Nhật Bản và hầu hết trình giả lập",
+      "PAL-M": "Brazil (đây là ROM NTSC)",
+      "PAL": "Châu Âu, Úc và các nước dùng PAL khác",
+      "PAL60": "Máy và TV PAL hỗ trợ 60 Hz",
+      "PAL-N": "Argentina, Paraguay và Uruguay",
+      "SECAM": "Pháp và các nước dùng SECAM khác"
+    },
+    "button": "Tải về",
+    "all": "Tất cả bản phát hành trên GitHub",
+    "none": "Chưa có bản phát hành nào. Bản phát hành sẽ xuất hiện ở đây ngay khi được công bố.",
+    "error": "Hiện không kết nối được GitHub. Các nút sẽ mở trang phát hành thay thế.",
+    "steps_title": "Cách chơi ROM",
+    "steps": [
+      "Tải tệp .zip cho hệ TV của bạn rồi giải nén.",
+      "Mở tệp .bin bằng trình giả lập Atari 2600 trên máy tính hoặc điện thoại.",
+      "Trên Atari 2600 hoặc 7800 thật, chép tệp .bin vào băng flash."
+    ],
+    "source": "Muốn tự build? Mã nguồn và các bước build có trên {github}."
+  },
+  "faq": {
+    "title": "Câu hỏi thường gặp",
+    "items": [
+      ["Game có miễn phí không?", "Có. Bản demo được tải, chơi và chia sẻ miễn phí. Phiên bản thương mại là sản phẩm riêng và không thuộc phạm vi {license} miễn phí."],
+      ["Tôi có thể làm bản port, bản hack hay fangame không?", "Có, miễn là bạn không bán. Chi tiết có trong {license}."],
+      ["Game có ngôn ngữ của tôi không?", "Game gần như không có chữ: chỉ hai từ trong menu và phần credit. Trang web này có 31 ngôn ngữ."],
+      ["Trang web có thu thập dữ liệu của tôi không?", "Không. Không có cookie và không theo dõi. Trang tải engine Phaser từ jsDelivr và đọc dữ liệu công khai về các bản phát hành và issue từ GitHub."]
+    ]
+  },
+  "changelog": {
+    "title": "Thay đổi gần đây",
+    "intro": "Tất cả các phiên bản của Aladu Zero và những gì đã thay đổi. Ghi chú viết bằng tiếng Anh, giống như trong kho mã.",
+    "full": "Nhật ký thay đổi đầy đủ trên GitHub"
+  },
+  "troubleshooting": {
+    "title": "Khắc phục sự cố",
+    "items": [
+      ["Hình bị trôi hoặc sai màu", "ROM không khớp với hệ TV của bạn. Một số trình giả lập đọc hệ TV từ tên tệp; với trình khác, hãy chọn trong phần cài đặt. {pick}"],
+      ["Cần điều khiển không phản hồi", "Trong trình giả lập, gán bàn phím hoặc tay cầm cho cần điều khiển trái cho người chơi 1 và cần điều khiển phải cho người chơi 2."],
+      ["Một thao tác không hoạt động", "Các lần gạt phải nhanh. Một số động tác chỉ dùng được sau khi bạn đánh bại hồn ma tương ứng. {howto}"],
+      ["Game không chạy trên băng flash của tôi", "Aladu Zero dùng băng 32K với bankswitching F4 tiêu chuẩn. Hãy kiểm tra băng của bạn có hỗ trợ không và tệp vẫn giữ đuôi .bin."],
+      ["Game có vẻ chậm hơn", "Các bản PAL, PAL-N và SECAM chạy ở 50 khung hình mỗi giây, giống các TV đó. Trên màn hình 60 Hz, hãy chọn NTSC hoặc PAL60."]
+    ],
+    "reported_title": "Người chơi đã báo",
+    "reported_intro": "Các issue được mở trên GitHub. Issue đã đóng là đã được sửa hoặc trả lời.",
+    "open": "Đang mở",
+    "closed": "Đã đóng",
+    "updated": "cập nhật ngày {date}",
+    "none": "Chưa có issue nào được báo.",
+    "error": "Hiện không tải được các issue.",
+    "all": "Tất cả issue trên GitHub",
+    "still": "Vẫn chưa được? Hãy dùng {bug} hoặc hỏi cộng đồng trên {discussions}."
+  },
+  "bug": {
+    "title": "Báo lỗi",
+    "intro": "Bạn tìm thấy lỗi? Hãy kể cho chúng tôi chuyện gì đã xảy ra. Nút bên dưới mở một issue mới trên GitHub với biểu mẫu này đã điền sẵn: xem lại rồi gửi.",
+    "f_title": "Tiêu đề ngắn",
+    "f_title_ph": "Ví dụ: Aladu rơi xuyên sàn ở Hang Động",
+    "f_what": "Chuyện gì đã xảy ra?",
+    "f_what_ph": "Bạn đã thấy gì, và bạn mong đợi thấy gì?",
+    "f_steps": "Làm sao để tái hiện lỗi?",
+    "f_steps_ph": "1. Bắt đầu chế độ cốt truyện\n2. …",
+    "f_version": "Phiên bản game",
+    "f_tv": "Hệ TV",
+    "f_tv_unknown": "Không biết",
+    "f_platform": "Bạn chơi trên gì?",
+    "f_platform_ph": "Ví dụ: tên và phiên bản trình giả lập, hoặc Atari 2600 thật với băng flash",
+    "note": "Bạn cần một tài khoản GitHub miễn phí. Báo cáo là công khai, nên đừng ghi thông tin cá nhân. Trên GitHub bạn có thể đính kèm ảnh chụp màn hình và video.",
+    "any_lang": "Bạn có thể viết bằng bất kỳ ngôn ngữ nào.",
+    "submit": "Tiếp tục trên GitHub",
+    "other": "Không chắc đó là lỗi? Hãy hỏi cộng đồng trên {discussions}."
+  },
+  "contact": {
+    "title": "Liên hệ",
+    "business_title": "Cấp phép và kinh doanh",
+    "business": "Về cấp phép, phát hành, phiên bản vật lý, báo chí và các vấn đề thương mại khác, hãy gửi email tới {email}.",
+    "community_title": "Cộng đồng",
+    "community": "Câu hỏi, ý tưởng, fan art và dự án của người hâm mộ: hãy tham gia trò chuyện trên {discussions}.",
+    "social_title": "Theo dõi Aladu",
+    "social": "Tin tức và clip trên đường về miền tây."
+  },
+  "nojs": {
+    "title": "Aladu đang chờ JavaScript",
+    "text": "Trang này cần JavaScript để hoạt động. Hãy bật lên và vào chơi: bạn sẽ không hối hận.",
+    "hint": "Trong phần cài đặt trình duyệt, tìm JavaScript và cho phép trên trang web này. Sau đó tải lại trang.",
+    "reload": "Tải lại trang"
+  },
+  "footer": {
+    "motion": "Hiệu ứng chuyển trang",
+    "motion_full": "Đầy đủ",
+    "motion_calm": "Nhẹ nhàng",
+    "languages": "Ngôn ngữ",
+    "copyright": "© {year} Matheus de Franco. Aladu cùng các nhân vật và hình ảnh đều là tác phẩm của Matheus de Franco.",
+    "license": "Giấy phép",
+    "source": "Mã nguồn",
+    "trademark": "Atari và Atari 2600 là nhãn hiệu của Atari Interactive, Inc. Aladu Zero là game homebrew độc lập, không liên kết với Atari."
+  },
+  "notfound": {
+    "title": "Lạc giữa Umbral",
+    "text": "Trang này đã tan thành cát. Hãy đi đến một trong các cổng phía trên, hoặc quay về từ đầu.",
+    "home": "Về trang chủ"
+  }
+}

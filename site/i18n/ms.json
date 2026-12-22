@@ -1,0 +1,273 @@
+{
+  "lang": {"name": "Bahasa Melayu"},
+  "meta": {
+    "home_title": "Aladu Zero: roguelite hantu untuk Atari 2600",
+    "home_desc": "Aladu Zero ialah permainan homebrew percuma untuk Atari 2600: roguelite yang satu pukulan sudah memadai. Seekor anjing pendiam berselendang merah merentas lima zon berhantu, mengambil kuasa sepuluh hantu dan berdepan dengan Maut.",
+    "about_title": "Tentang permainan",
+    "about_desc": "Kisah Aladu Zero, tangkapan skrin, cara bermain, peraturan dan purata masa bermain roguelite Atari 2600 ini.",
+    "ghosts_title": "Hantu-hantu",
+    "ghosts_desc": "Kenali sepuluh hantu penjaga dalam Aladu Zero dan kuasa yang diberikan setiap satu, roh pengembara di setiap zon dan Maut, bos terakhir.",
+    "download_title": "Muat turun demo",
+    "download_desc": "Muat turun demo percuma Aladu Zero untuk Atari 2600: ROM untuk NTSC, PAL-M, PAL, PAL60, PAL-N dan SECAM, untuk emulator dan konsol sebenar.",
+    "faq_title": "Soalan lazim",
+    "faq_desc": "Jawapan tentang Aladu Zero: harga, projek peminat, bahasa dan privasi.",
+    "changelog_title": "Perubahan terkini",
+    "changelog_desc": "Semua versi Aladu Zero dan apa yang berubah dalam setiap versi.",
+    "troubleshooting_title": "Penyelesaian masalah",
+    "troubleshooting_desc": "Penyelesaian bagi masalah lazim Aladu Zero dalam emulator dan konsol sebenar, serta isu yang dilaporkan pemain di GitHub.",
+    "bug_title": "Laporkan pepijat",
+    "bug_desc": "Jumpa pepijat dalam Aladu Zero? Terangkan di sini dan buka isu GitHub dengan butiran yang sudah diisi.",
+    "contact_title": "Hubungi",
+    "contact_desc": "Hubungan untuk pelesenan dan urusan perniagaan Aladu Zero, serta komuniti pemain di GitHub Discussions."
+  },
+  "nav": {
+    "home": "Utama",
+    "about": "Tentang",
+    "ghosts": "Hantu",
+    "download": "Muat turun",
+    "changelog": "Perubahan",
+    "faq": "Soalan lazim",
+    "troubleshooting": "Bantuan",
+    "bug": "Lapor pepijat",
+    "contact": "Hubungi",
+    "community": "Komuniti",
+    "wiki": "Wiki"
+  },
+  "links": {
+    "license": "lesennya",
+    "bug": "halaman laporan pepijat"
+  },
+  "ui": {
+    "skip": "Langkau ke kandungan",
+    "language": "Bahasa",
+    "read_in": "Baca laman ini dalam Bahasa Melayu",
+    "close": "Tutup",
+    "menu": "Menu utama",
+    "game_label": "Aladu berjalan di antara gerbang menu",
+    "hint_keys": "[← →] jalan · [↑] lompat · [↓] masuk gerbang · [Space] tetak · atau klik gerbang",
+    "hint_touch": "Ketik gerbang untuk masuk",
+    "loading": "Memuatkan…",
+    "unreleased": "Dalam pembangunan",
+    "logo_alt": "Logo Aladu Zero pada skrin TV tiub",
+    "og_alt": "Aladu, anjing hitam berselendang merah, di hadapan bulan merah, dikelilingi sepuluh hantu"
+  },
+  "home": {
+    "eyebrow": "Atari 2600 · Roguelite · 1 atau 2 pemain",
+    "title": "Rentasi barat yang berhantu. Ambil kuasa sepuluh hantu. Tewaskan Maut.",
+    "text": "Aladu, anjing pendiam berselendang merah, mengembara ke barat ke arah matahari terbenam untuk sampai ke Umbral, negeri orang mati.",
+    "cta_download": "Muat turun demo percuma",
+    "cta_ghosts": "Kenali hantu-hantu",
+    "features_title": "Apa yang menanti anda",
+    "features": [
+      {"t": "Satu pukulan, sentiasa adil", "d": "Sebarang kecederaan menukar Aladu menjadi pasir, tetapi setiap serangan diberi isyarat, dan tiga saat kemudian anda kembali ke jalan."},
+      {"t": "Sepuluh kuasa hantu", "d": "Setiap penjaga yang ditewaskan menjadi selendang baharu: terbang, berjalan di siling, menembusi dinding, meluru, petir dan banyak lagi."},
+      {"t": "Peta baharu setiap pusingan", "d": "Lima zon dengan cuaca, roh dan rahsia tersendiri, dibina semula setiap kali anda bermula."},
+      {"t": "Versus untuk dua orang", "d": "Dua pemain memanjat menara, menangkap hantu dan menggunakan kuasa mereka sesama sendiri."}
+    ],
+    "made_title": "Dibuat untuk konsol sebenar",
+    "made_text": "Aladu Zero berjalan pada Atari 2600 tanpa ubah suai dengan RAM 128 baitnya, dan dalam mana-mana emulator Atari 2600."
+  },
+  "about": {
+    "title": "Tentang permainan",
+    "story_title": "Kisahnya",
+    "story": [
+      "Aladu ialah anjing pendiam berselendang merah. Dia mengembara ke barat, ke arah matahari terbenam, untuk sampai ke Umbral, negeri orang mati, dan berdepan dengan Maut sendiri.",
+      "Sepuluh hantu penjaga menghalang jalan. Setiap hantu yang ditewaskannya meninggalkan kuasanya dalam Peti Relik."
+    ],
+    "zones": "Lima zon memisahkan Aladu daripada Umbral: Hutan Buluh, Kuil, Tanah Perkuburan, Gua dan Gunung. Setiap satu mempunyai cuaca, roh dan tempat suci tersembunyi di sebalik dinding palsu.",
+    "shots_title": "Tangkapan skrin",
+    "shots": {
+      "guardian": "Pertarungan penjaga.",
+      "powers": "Kuasa hantu dan serangan muktamad.",
+      "versus": "Versus: dua pemain bertarung di sebuah menara."
+    },
+    "howto_title": "Cara bermain",
+    "howto_intro": "Anda perlukan satu kayu bedik dengan satu butang. Semua perkara selain berjalan, melompat dan menetak ialah gerak isyarat: ketikan pantas pada tuil, selang tidak lebih 0.2 saat.",
+    "controls": [
+      ["← →", "Berjalan"],
+      ["↑", "Lompat"],
+      ["↑↑", "Lompat berganda"],
+      ["↓", "Mencangkung"],
+      ["↑ ↓", "Naik dan turun tangga"],
+      ["Butang", "Tetak dengan pedang, atau guna kuasa selendang semasa"],
+      ["Butang ditekan lama, tidak bergerak", "Cakra: mengisi bar roh"],
+      ["↓↓ di tanah", "Tukar antara pedang dan selendang yang telah diperoleh"],
+      ["←← · →→", "Meluru, selepas menewaskan Oni"],
+      ["←←← · →→→", "Pecutan, selepas menewaskan Raijū"],
+      ["↑↑↑", "Terbang, selepas menewaskan Malaikat"],
+      ["↓ + Butang, bar penuh", "Serangan muktamad, selepas menewaskan kesemua sepuluh hantu"]
+    ],
+    "moves": {
+      "title": "Kuasa setiap hantu",
+      "pause": "Jeda animasi",
+      "play": "Mainkan animasi"
+    },
+    "rules_title": "Peraturan",
+    "rules": [
+      "Satu pukulan dan Aladu jatuh. Tiga saat kemudian dia kembali ke tempat suci permulaan, tanpa sebarang menu di antaranya.",
+      "Kuasa kekal dalam Peti Relik antara pusingan selagi konsol dihidupkan, dan penjaga yang ditewaskan tidak kembali.",
+      "Setiap kuasa menggunakan bar roh. Pedang adalah percuma.",
+      "Setiap serangan musuh diberi isyarat dengan gaya, kilauan dan bunyi."
+    ],
+    "versus_title": "Mod versus",
+    "versus": "Dua pemain, dua kayu bedik, satu menara. Panjat, tangkap hantu yang muncul di arena dan gunakan kuasa mereka sesama sendiri. Setiap pemain ada enam nyawa.",
+    "time_title": "Purata masa bermain",
+    "time": [
+      ["Kira-kira 15 minit", "untuk pusingan sempurna"],
+      ["Kira-kira 1 jam", "untuk menewaskan Maut, termasuk mati dan belajar"]
+    ],
+    "time_note": "Satu pusingan mengambil masa beberapa minit, jadi permainan ini muat dalam rehat singkat."
+  },
+  "ghosts": {
+    "title": "Hantu-hantu",
+    "intro": "Sepuluh hantu penjaga menghalang jalan ke Umbral, dua di setiap zon, dan susunannya berubah setiap pusingan. Setiap satu bertarung dengan kuasanya sendiri. Tewaskannya dan hantunya bangkit dari pasir: sentuh, dan kuasa itu menjadi selendang baharu untuk Aladu.",
+    "fights": "Cara bertarung",
+    "power": "Apa yang Aladu peroleh",
+    "scarf": "Selendang",
+    "lives": "Nyawa",
+    "colors": {
+      "red": "merah", "white": "putih", "cyan": "sian", "purple": "ungu", "brown": "coklat", "pink": "merah jambu",
+      "blue": "biru", "orange": "jingga", "green": "hijau", "ice": "biru ais", "yellow": "kuning"
+    },
+    "list": {
+      "angel": {"name": "Malaikat", "fights": "Terbang tinggi, menjaga jarak dan menembak.", "power": "Terbang. Dengan selendang putih Aladu terbang bebas, dan ↑↑↑ membolehkannya terbang dengan mana-mana selendang."},
+      "wraith": {"name": "Puaka", "fights": "Hilang dan muncul semula di belakang anda.", "power": "Graviti terbalik. Aladu berjalan di siling, di mana-mana bilik."},
+      "phantom": {"name": "Lembaga", "fights": "Berkelip semasa berjalan, kemudian menerkam.", "power": "Aura yang menembusi dinding. Menahan ↓ juga membuatkan anda jatuh menembusi platform."},
+      "poltergeist": {"name": "Poltergeist", "fights": "Melontar objek dalam lengkungan.", "power": "Objek pepejal yang berhenti di udara supaya boleh dipanjat. Telekinesisnya membolehkan pedang memantulkan tembakan."},
+      "banshee": {"name": "Banshee", "fights": "Jeritan pendek.", "power": "Aura cincin yang memadam tembakan dan menolak musuh. Pedang juga memadam tembakan."},
+      "oni": {"name": "Oni", "fights": "Menerkam dengan meluru.", "power": "Meluru, juga dengan ←← atau →→. Aladu malah boleh menahan platform yokai yang sepatutnya menghimpitnya."},
+      "demon": {"name": "Iblis", "fights": "Melontar bebola api dari jauh.", "power": "Tembakan jarak jauh yang merentas skrin. Dengan bar penuh, Aladu berlari lebih laju."},
+      "yokai": {"name": "Yokai", "fights": "Menyeru petir ke lajur anda.", "power": "Petir di lajur musuh. Amaran musuh juga bertahan lebih lama."},
+      "hantu": {"name": "Hantu Tanah", "fights": "Menghantar duri yang meluncur di tanah. Lompatinya!", "power": "Duri batu yang menjulang dari tanah. Seluruh luruan menjadi kebal."},
+      "raiju": {"name": "Raijū", "fights": "Memecut merentasi arena.", "power": "Pecutan: Aladu meluncur ke sisi lain skrin, menembusi dinding, juga dengan ←←← atau →→→."}
+    },
+    "death_title": "Maut",
+    "death": "Bos terakhir menanti di Umbral. Maut mempunyai sembilan nyawa dalam tiga fasa yang setiap satunya tiga, dan setiap fasa membawa luruan, bebola api dan junaman baharu. Ia menjaga jarak, muncul di sisi lain arena dan menjadi tidak dapat disentuh selepas setiap pukulan.",
+    "ult_title": "Serangan muktamad",
+    "ult": "Dengan kesemua sepuluh hantu dalam Peti Relik dan bar penuh, ↓ + Butang menterbalikkan warna selama setengah saat dan memusnahkan musuh di skrin. Penjaga, atau Maut, kehilangan satu nyawa.",
+    "spirits_title": "Roh pengembara",
+    "spirits_intro": "Di antara penjaga, zon-zon dihantui roh daripada cerita rakyat Brazil. Sesetengah bilik tiada roh langsung: di situ bahayanya ialah yokai yang menyamar sebagai platform.",
+    "kinds": {"chaser": "Pemburu", "hopper": "Pelompat", "keeper": "Penembak"},
+    "spirits": {
+      "hitodama": {"name": "Curacanga", "d": "Bebola api dengan kepala terkutuk di dalamnya. Ia mendekat lalu menerpa."},
+      "kasa": {"name": "Saci", "d": "Si nakal berkaki satu yang melompat ke arah anda."},
+      "gaki": {"name": "Corpo-Seco", "d": "Jiwa kering yang ditolak syurga dan neraka. Ia menjaga jarak dan menembak."},
+      "onryo": {"name": "Mapinguari", "d": "Gergasi berbulu bermata satu yang memburu anda."},
+      "chochin": {"name": "Cuia", "d": "Jiwa terkutuk berkepala besar yang menerkam anda."},
+      "ittan": {"name": "Suindara", "d": "Burung hantu yang jeritannya seperti kain koyak dan menandakan kematian. Ia menembak dari jauh."}
+    }
+  },
+  "download": {
+    "title": "Muat turun demo",
+    "intro": "Demo ialah edisi percuma Aladu Zero yang dibina daripada repositori terbuka.",
+    "latest": "Versi terkini",
+    "released": "dikeluarkan {date}",
+    "notes": "Nota keluaran",
+    "pick_title": "Pilih piawaian TV anda",
+    "pick_intro": "Setiap keluaran mempunyai satu ROM bagi setiap piawaian TV. Tidak pasti? Pilih NTSC: ia berjalan dalam semua emulator. Untuk TV sebenar di Malaysia, pilih PAL.",
+    "col_version": "Versi",
+    "col_where": "Di mana",
+    "col_file": "Fail",
+    "tv": {
+      "NTSC": "AS, Kanada, Mexico, Jepun dan kebanyakan emulator",
+      "PAL-M": "Brazil (ini ROM NTSC)",
+      "PAL": "Eropah, Australia dan negara PAL lain",
+      "PAL60": "Konsol dan TV PAL yang menyokong 60 Hz",
+      "PAL-N": "Argentina, Paraguay dan Uruguay",
+      "SECAM": "Perancis dan negara SECAM lain"
+    },
+    "button": "Muat turun",
+    "all": "Semua keluaran di GitHub",
+    "none": "Belum ada keluaran. Ia akan muncul di sini sebaik sahaja diterbitkan.",
+    "error": "GitHub tidak dapat dicapai sekarang. Butang akan membuka halaman keluaran sebagai ganti.",
+    "steps_title": "Cara memainkan ROM",
+    "steps": [
+      "Muat turun .zip untuk piawaian TV anda dan nyahzipkannya.",
+      "Buka fail .bin dalam emulator Atari 2600 pada komputer atau telefon.",
+      "Pada Atari 2600 atau 7800 sebenar, salin .bin ke kartrij flash."
+    ],
+    "source": "Mahu membinanya sendiri? Kod sumber dan langkah binaan ada di {github}."
+  },
+  "faq": {
+    "title": "Soalan lazim",
+    "items": [
+      ["Adakah ia percuma?", "Ya. Demo ini percuma untuk dimuat turun, dimainkan dan dikongsi. Edisi komersial ialah produk berasingan dan tidak dilindungi oleh lesen percuma; baca {license}."],
+      ["Bolehkah saya membuat port, hack atau fangame?", "Boleh, asalkan anda tidak menjualnya. Butirannya ada dalam {license}."],
+      ["Adakah permainan ini dalam bahasa saya?", "Permainan ini hampir tiada teks: hanya dua perkataan menu dan kredit. Laman ini tersedia dalam 31 bahasa."],
+      ["Adakah laman ini mengumpul data saya?", "Tidak. Tiada kuki dan tiada penjejakan. Halaman ini memuatkan enjin Phaser dari jsDelivr dan membaca data awam keluaran dan isu dari GitHub."]
+    ]
+  },
+  "changelog": {
+    "title": "Perubahan terkini",
+    "intro": "Semua versi Aladu Zero dan apa yang berubah. Nota ditulis dalam bahasa Inggeris, sama seperti dalam repositori.",
+    "full": "Log perubahan penuh di GitHub"
+  },
+  "troubleshooting": {
+    "title": "Penyelesaian masalah",
+    "items": [
+      ["Gambar menatal atau warnanya salah", "ROM tidak sepadan dengan piawaian TV anda. Sesetengah emulator membaca piawaian daripada nama fail; dalam emulator lain, pilih dalam tetapan. {pick}"],
+      ["Kayu bedik tidak berfungsi", "Dalam emulator, petakan papan kekunci atau gamepad ke kayu bedik kiri untuk pemain 1 dan kayu bedik kanan untuk pemain 2."],
+      ["Gerak isyarat tidak berfungsi", "Ketikan mesti pantas. Sesetengah gerakan hanya berfungsi selepas anda menewaskan hantunya. {howto}"],
+      ["Permainan tidak bermula pada kartrij flash saya", "Aladu Zero menggunakan kartrij 32K dengan bankswitching F4 standard. Pastikan kartrij anda menyokongnya dan fail mengekalkan sambungan .bin."],
+      ["Permainan terasa lebih perlahan", "Versi PAL, PAL-N dan SECAM berjalan pada 50 bingkai sesaat, sama seperti TV tersebut. Pada skrin 60 Hz, pilih NTSC atau PAL60."]
+    ],
+    "reported_title": "Dilaporkan oleh pemain",
+    "reported_intro": "Isu yang dibuka di GitHub. Yang ditutup sudah dibaiki atau dijawab.",
+    "open": "Terbuka",
+    "closed": "Ditutup",
+    "updated": "dikemas kini {date}",
+    "none": "Belum ada isu dilaporkan.",
+    "error": "Isu tidak dapat dimuatkan sekarang.",
+    "all": "Semua isu di GitHub",
+    "still": "Masih tersekat? Gunakan {bug} atau tanya komuniti di {discussions}."
+  },
+  "bug": {
+    "title": "Laporkan pepijat",
+    "intro": "Jumpa pepijat? Beritahu kami apa yang berlaku. Butang ini membuka isu baharu di GitHub dengan borang ini sudah diisi: semak dan hantar.",
+    "f_title": "Tajuk ringkas",
+    "f_title_ph": "Contoh: Aladu jatuh menembusi lantai di Gua",
+    "f_what": "Apa yang berlaku?",
+    "f_what_ph": "Apa yang anda lihat, dan apa yang anda jangkakan?",
+    "f_steps": "Bagaimana kami boleh mengulanginya?",
+    "f_steps_ph": "1. Mulakan mod cerita\n2. …",
+    "f_version": "Versi permainan",
+    "f_tv": "Piawaian TV",
+    "f_tv_unknown": "Tidak tahu",
+    "f_platform": "Di mana anda bermain?",
+    "f_platform_ph": "Contoh: nama dan versi emulator, atau Atari 2600 sebenar dengan kartrij flash",
+    "note": "Anda perlukan akaun GitHub percuma. Laporan ini terbuka kepada umum, jadi jangan masukkan data peribadi. Di GitHub anda boleh melampirkan tangkapan skrin dan video.",
+    "any_lang": "Anda boleh menulis dalam apa-apa bahasa.",
+    "submit": "Teruskan ke GitHub",
+    "other": "Tidak pasti itu pepijat? Tanya komuniti di {discussions}."
+  },
+  "contact": {
+    "title": "Hubungi",
+    "business_title": "Pelesenan dan perniagaan",
+    "business": "Untuk pelesenan, penerbitan, edisi fizikal, media dan hal komersial lain, e-mel ke {email}.",
+    "community_title": "Komuniti",
+    "community": "Soalan, idea, seni peminat dan projek peminat: sertai perbualan di {discussions}.",
+    "social_title": "Ikuti Aladu",
+    "social": "Berita dan klip dari perjalanan ke barat."
+  },
+  "nojs": {
+    "title": "Aladu sedang menunggu JavaScript",
+    "text": "Halaman ini memerlukan JavaScript untuk berfungsi. Hidupkannya dan marilah bermain: anda tidak akan menyesal.",
+    "hint": "Dalam tetapan pelayar, cari JavaScript dan benarkannya untuk laman ini. Kemudian, muat semula halaman.",
+    "reload": "Muat semula halaman"
+  },
+  "footer": {
+    "motion": "Peralihan halaman",
+    "motion_full": "Penuh",
+    "motion_calm": "Tenang",
+    "languages": "Bahasa",
+    "copyright": "© {year} Matheus de Franco. Aladu, wataknya dan grafiknya ialah karya Matheus de Franco.",
+    "license": "Lesen",
+    "source": "Kod sumber",
+    "trademark": "Atari dan Atari 2600 ialah tanda dagangan Atari Interactive, Inc. Aladu Zero ialah permainan homebrew bebas yang tidak bergabung dengan Atari."
+  },
+  "notfound": {
+    "title": "Sesat di Umbral",
+    "text": "Halaman ini telah hancur menjadi pasir. Berjalanlah ke salah satu gerbang di atas, atau kembali ke permulaan.",
+    "home": "Kembali ke permulaan"
+  }
+}

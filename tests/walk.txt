@@ -1,0 +1,15 @@
+frames 30
+snap idle
+press p0 right
+frames 20
+snap run
+press p0 up
+frames 6
+snap jumpup
+release p0 up
+frames 14
+snap fall
+release p0 all
+frames 40
+snap land
+lines

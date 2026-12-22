@@ -1,0 +1,24 @@
+frames 100
+snap c_spawn
+frames 60
+snap c_move
+ram estate etype ex ey etimer hx hstate
+press p0 right
+frames 30
+release p0 right
+ram estate ex ey etimer hx hstate
+frames 10
+press p0 fire
+frames 2
+snap c_slash
+release p0 fire
+frames 4
+ram estate ex ey etimer hx hstate bttl bx by
+frames 20
+snap c_dying
+ram estate ex ey etimer pourN pourC
+frames 30
+snap c_pour
+ram estate ex ey etimer pourN grains sand
+frames 30
+snap c_after

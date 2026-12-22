@@ -1,0 +1,273 @@
+{
+  "lang": {"name": "Magyar"},
+  "meta": {
+    "home_title": "Aladu Zero: szellemes roguelite Atari 2600-ra",
+    "home_desc": "Az Aladu Zero ingyenes homebrew játék Atari 2600-ra: roguelite, amelyben egyetlen találat elég. Egy csendes, piros sálas kutya öt kísértetjárta zónán kel át, tíz szellem erejét veszi át, és szembeszáll a Halállal.",
+    "about_title": "A játékról",
+    "about_desc": "Az Aladu Zero története, képernyőképek, a játékmenet, a szabályok és az átlagos játékidő ebben az Atari 2600-as roguelite-ban.",
+    "ghosts_title": "A szellemek",
+    "ghosts_desc": "Ismerd meg az Aladu Zero tíz őrszellemét és az erőt, amit mindegyik ad, a zónák bolyongó lelkeit és a Halált, az utolsó főellenséget.",
+    "download_title": "A demó letöltése",
+    "download_desc": "Töltsd le az Aladu Zero ingyenes demóját Atari 2600-ra: ROM-ok NTSC, PAL-M, PAL, PAL60, PAL-N és SECAM rendszerhez, emulátorokhoz és valódi konzolokhoz.",
+    "faq_title": "Gyakori kérdések",
+    "faq_desc": "Válaszok az Aladu Zeróról: ár, rajongói projektek, nyelvek és adatvédelem.",
+    "changelog_title": "Legutóbbi változások",
+    "changelog_desc": "Az Aladu Zero összes verziója, és hogy mi változott bennük.",
+    "troubleshooting_title": "Hibaelhárítás",
+    "troubleshooting_desc": "Megoldások az Aladu Zero gyakori problémáira emulátorokban és valódi konzolokon, valamint a játékosok GitHubon jelzett hibái.",
+    "bug_title": "Hiba bejelentése",
+    "bug_desc": "Hibát találtál az Aladu Zeróban? Írd le itt, és nyiss egy GitHub-issue-t előre kitöltött adatokkal.",
+    "contact_title": "Kapcsolat",
+    "contact_desc": "Kapcsolat az Aladu Zero licencelésével és üzleti ügyeivel kapcsolatban, valamint a játékosközösség a GitHub Discussionsön."
+  },
+  "nav": {
+    "home": "Kezdőlap",
+    "about": "Rólunk",
+    "ghosts": "Szellemek",
+    "download": "Letöltés",
+    "changelog": "Változások",
+    "faq": "GYIK",
+    "troubleshooting": "Súgó",
+    "bug": "Hibajelentés",
+    "contact": "Kapcsolat",
+    "community": "Közösség",
+    "wiki": "Wiki"
+  },
+  "links": {
+    "license": "licencet",
+    "bug": "hibabejelentő oldalt"
+  },
+  "ui": {
+    "skip": "Ugrás a tartalomra",
+    "language": "Nyelv",
+    "read_in": "Olvasd az oldalt magyarul",
+    "close": "Bezárás",
+    "menu": "Főmenü",
+    "game_label": "Aladu a menü kapui között sétál",
+    "hint_keys": "[← →] séta · [↑] ugrás · [↓] belépés a kapun · [Szóköz] csapás · vagy kattints egy kapura",
+    "hint_touch": "Koppints egy kapura a belépéshez",
+    "loading": "Betöltés…",
+    "unreleased": "Fejlesztés alatt",
+    "logo_alt": "Az Aladu Zero logója egy képcsöves tévé képernyőjén",
+    "og_alt": "Aladu, a fekete, piros sálas kutya egy vörös hold előtt, tíz szellemmel körülvéve"
+  },
+  "home": {
+    "eyebrow": "Atari 2600 · Roguelite · 1 vagy 2 játékos",
+    "title": "Kelj át a kísértetjárta nyugaton. Vedd át tíz szellem erejét. Győzd le a Halált.",
+    "text": "Aladu, a csendes, piros sálas kutya nyugat felé, a naplemente felé vándorol, hogy elérje Umbralt, a holtak földjét.",
+    "cta_download": "Töltsd le az ingyenes demót",
+    "cta_ghosts": "Ismerd meg a szellemeket",
+    "features_title": "Mi vár rád",
+    "features": [
+      {"t": "Egy találat, mindig tisztességesen", "d": "Bármilyen sebzés homokká változtatja Aladut, de minden támadást előre jelez a játék, és három másodperc múlva újra úton vagy."},
+      {"t": "Tíz szellemerő", "d": "Minden legyőzött őr új sállá válik: repülés, séta a plafonon, átjárás a falakon, roham, villámok és még sok más."},
+      {"t": "Minden futásban új térkép", "d": "Öt zóna saját időjárással, lelkekkel és titkokkal, minden indításkor újraépítve."},
+      {"t": "Versus kettesben", "d": "Két játékos mászik fel egy toronyba, szellemeket fog, és egymás ellen fordítja az erejüket."}
+    ],
+    "made_title": "Az igazi konzolra készült",
+    "made_text": "Az Aladu Zero módosítatlan Atari 2600-on fut a maga 128 bájt RAM-jával, és bármelyik Atari 2600 emulátorban."
+  },
+  "about": {
+    "title": "A játékról",
+    "story_title": "A történet",
+    "story": [
+      "Aladu csendes, piros sálas kutya. Nyugat felé, a naplemente felé vándorol, hogy elérje Umbralt, a holtak földjét, és szembeszálljon magával a Halállal.",
+      "Tíz őrszellem állja el az utat. Mindegyik, amelyet legyőz, az Ereklyetartóban hagyja az erejét."
+    ],
+    "zones": "Öt zóna választja el Aladut Umbraltól: a Bambuszliget, a Templom, a Temető, a Barlangok és a Hegy. Mindegyiknek saját időjárása, saját lelkei és egy álfal mögé rejtett szentélye van.",
+    "shots_title": "Képernyőképek",
+    "shots": {
+      "guardian": "Harc egy őrrel.",
+      "powers": "A szellemerők és a végső támadás.",
+      "versus": "Versus: két játékos harcol egy tornyon."
+    },
+    "howto_title": "Így játssz",
+    "howto_intro": "Egy egygombos joystick kell. Ami túlmegy a sétán, az ugráson és a csapáson, az mind gesztus: gyors koppintások a karral, legfeljebb 0,2 másodperc különbséggel.",
+    "controls": [
+      ["← →", "Séta"],
+      ["↑", "Ugrás"],
+      ["↑↑", "Dupla ugrás"],
+      ["↓", "Guggolás"],
+      ["↑ ↓", "Mászás a létrákon fel és le"],
+      ["Gomb", "Csapás a karddal, vagy a jelenlegi sál erejének használata"],
+      ["Nyomva tartott gomb, egy helyben", "Csakra: feltölti a szellemcsíkot"],
+      ["↓↓ a földön", "Váltás a kard és a megszerzett sálak között"],
+      ["←← · →→", "Roham, miután legyőzted az Onit"],
+      ["←←← · →→→", "Lökés, miután legyőzted a Raijūt"],
+      ["↑↑↑", "Repülés, miután legyőzted az Angyalt"],
+      ["↓ + Gomb, tele csík", "Végső támadás, miután mind a tíz szellemet legyőzted"]
+    ],
+    "moves": {
+      "title": "Minden szellem ereje",
+      "pause": "Animációk szüneteltetése",
+      "play": "Animációk lejátszása"
+    },
+    "rules_title": "A szabályok",
+    "rules": [
+      "Egy találat, és Aladu elesik. Három másodperccel később újra a kezdő szentélyben van, menük nélkül.",
+      "Az erők a futások között az Ereklyetartóban maradnak, amíg a konzol be van kapcsolva, a legyőzött őrök pedig nem térnek vissza.",
+      "Minden erő a szellemcsíkot fogyasztja. A kard ingyenes.",
+      "Minden ellenséges támadást egy póz, egy villanás és egy hang jelez előre."
+    ],
+    "versus_title": "Versus mód",
+    "versus": "Két játékos, két joystick, egy torony. Másszatok fel, fogjátok el az arénában megjelenő szellemeket, és fordítsátok az erejüket egymás ellen. Minden játékosnak hat élete van.",
+    "time_title": "Átlagos játékidő",
+    "time": [
+      ["Körülbelül 15 perc", "egy tökéletes futás"],
+      ["Körülbelül 1 óra", "a Halál legyőzéséig, a halálokkal és a tanulással együtt"]
+    ],
+    "time_note": "Egy futás néhány percig tart, így a játék belefér egy rövid szünetbe."
+  },
+  "ghosts": {
+    "title": "A szellemek",
+    "intro": "Tíz őrszellem állja el az Umbralba vezető utat, minden zónában kettő, és a sorrendjük minden futásban változik. Mindegyik a saját erejével harcol. Győzd le, és a szelleme felemelkedik a homokból: érintsd meg, és az ereje új sállá válik Aladu számára.",
+    "fights": "Hogyan harcol",
+    "power": "Mit kap Aladu",
+    "scarf": "Sál",
+    "lives": "Életek",
+    "colors": {
+      "red": "piros", "white": "fehér", "cyan": "ciánkék", "purple": "lila", "brown": "barna", "pink": "rózsaszín",
+      "blue": "kék", "orange": "narancs", "green": "zöld", "ice": "jégkék", "yellow": "sárga"
+    },
+    "list": {
+      "angel": {"name": "Angyal", "fights": "Magasan repül, távolságot tart és lő.", "power": "Repülés. A fehér sállal Aladu szabadon repül, a ↑↑↑ pedig bármelyik sállal repülni engedi."},
+      "wraith": {"name": "Kísértet", "fights": "Eltűnik, és mögötted bukkan fel.", "power": "Gravitációfordítás. Aladu bármelyik teremben a plafonon jár."},
+      "phantom": {"name": "Fantom", "fights": "Járás közben villog, aztán rád veti magát.", "power": "Aura, amely átjár a falakon. A ↓ nyomva tartásával a platformokon is átesel."},
+      "poltergeist": {"name": "Kopogószellem", "fights": "Ívben dobálja a tárgyakat.", "power": "Szilárd tárgyak, amelyek megállnak a levegőben, hogy felmászhass rájuk. A telekinézise révén a kard visszaüti a lövéseket."},
+      "banshee": {"name": "Banshee", "fights": "Egy rövid sikoly.", "power": "Gyűrű alakú aura, amely eltörli a lövéseket és ellöki az ellenségeket. A kard is eltörli a lövéseket."},
+      "oni": {"name": "Oni", "fights": "Rohammal ront rád.", "power": "A roham, a ←← vagy →→ gesztussal is. Aladu még a rá zuhanó yokai-platformokat is képes megtartani."},
+      "demon": {"name": "Démon", "fights": "Messziről tűzgolyókat dob.", "power": "Nagy hatótávú lövés, amely átszeli a képernyőt. Tele csíkkal Aladu gyorsabban fut."},
+      "yokai": {"name": "Yokai", "fights": "Villámot hív az oszlopodra.", "power": "Villám az ellenség oszlopára. Az ellenségek figyelmeztetései is tovább tartanak."},
+      "hantu": {"name": "Hantu", "fights": "A földön futó tüskét küld. Ugord át!", "power": "A földből kinövő kőtüske. Az egész roham sebezhetetlenné válik."},
+      "raiju": {"name": "Raijū", "fights": "Lökéssel száguld át az arénán.", "power": "A lökés: Aladu a képernyő másik oldalára száguld, a falakon át, a ←←← vagy →→→ gesztussal is."}
+    },
+    "death_title": "A Halál",
+    "death": "Az utolsó főellenség Umbralban vár. Kilenc élete van három, egyenként háromszakaszos fázisban, és minden fázis új rohamokat, tűzgolyókat és zuhanórepüléseket hoz. Távolságot tart, az aréna másik oldalán bukkan fel, és minden találat után megfoghatatlanná válik.",
+    "ult_title": "A végső támadás",
+    "ult": "Ha mind a tíz szellem az Ereklyetartóban van és a csík tele, a ↓ + Gomb fél másodpercre megfordítja a színeket, és elpusztítja a képernyőn lévő ellenséget. Egy őr vagy a Halál egy életet veszít.",
+    "spirits_title": "Bolyongó lelkek",
+    "spirits_intro": "Az őrök között a brazil folklór lelkei kísértenek a zónákban. Némelyik teremben nincs egy sem: ott a platformnak álcázott yokaik jelentik a veszélyt.",
+    "kinds": {"chaser": "Üldöző", "hopper": "Ugráló", "keeper": "Lövész"},
+    "spirits": {
+      "hitodama": {"name": "Curacanga", "d": "Tűzgolyó, benne egy elátkozott fejjel. Közeledik, majd rád ront."},
+      "kasa": {"name": "Saci", "d": "Féllábú csínytevő, aki feléd ugrál."},
+      "gaki": {"name": "Corpo-Seco", "d": "Kiszáradt lélek, amely sem a mennynek, sem a pokolnak nem kellett. Távolságot tart és lő."},
+      "onryo": {"name": "Mapinguari", "d": "Szőrös, egyszemű óriás, aki vadászik rád."},
+      "chochin": {"name": "Cuia", "d": "Elátkozott lélek hatalmas fejjel, amely rád ugrik."},
+      "ittan": {"name": "Suindara", "d": "Bagoly, amelynek szakadó vászonra emlékeztető rikoltása halált jósol. Messziről lő."}
+    }
+  },
+  "download": {
+    "title": "A demó letöltése",
+    "intro": "A demó az Aladu Zero ingyenes kiadása, a nyílt tárolóból építve.",
+    "latest": "Legújabb verzió",
+    "released": "megjelent: {date}",
+    "notes": "Kiadási megjegyzések",
+    "pick_title": "Válaszd ki a tévéd szabványát",
+    "pick_intro": "Minden kiadásban tévészabványonként egy ROM van. Nem tudod biztosan? Válaszd az NTSC-t: minden emulátor futtatja. Valódi tévéhez Magyarországon válaszd a PAL-t.",
+    "col_version": "Verzió",
+    "col_where": "Hol",
+    "col_file": "Fájl",
+    "tv": {
+      "NTSC": "USA, Kanada, Mexikó, Japán és a legtöbb emulátor",
+      "PAL-M": "Brazília (ez az NTSC ROM)",
+      "PAL": "Európa, Ausztrália és más PAL országok",
+      "PAL60": "60 Hz-et fogadó PAL konzolok és tévék",
+      "PAL-N": "Argentína, Paraguay és Uruguay",
+      "SECAM": "Franciaország és más SECAM országok"
+    },
+    "button": "Letöltés",
+    "all": "Minden kiadás a GitHubon",
+    "none": "Még nem jelent meg kiadás. Itt fog megjelenni, amint közzéteszik.",
+    "error": "A GitHub most nem érhető el. A gombok a kiadások oldalát nyitják meg.",
+    "steps_title": "Így futtasd a ROM-ot",
+    "steps": [
+      "Töltsd le a tévéd szabványához tartozó .zip fájlt, és csomagold ki.",
+      "Nyisd meg a .bin fájlt egy Atari 2600 emulátorban számítógépen vagy telefonon.",
+      "Valódi Atari 2600-on vagy 7800-on másold a .bin fájlt egy flash kazettára."
+    ],
+    "source": "Inkább magad építenéd meg? A forráskód és a lépések itt vannak: {github}."
+  },
+  "faq": {
+    "title": "Gyakori kérdések",
+    "items": [
+      ["Ingyenes?", "Igen. A demó ingyen letölthető, játszható és megosztható. A kereskedelmi kiadás külön termék, arra nem vonatkozik az ingyenes licenc; olvasd el a {license}."],
+      ["Készíthetek portot, hacket vagy rajongói játékot?", "Igen, amíg nem árulod. A részletekért olvasd el a {license}."],
+      ["Az én nyelvemen van a játék?", "A játékban szinte nincs szöveg: csak két menüszó és a stáblista. Ez az oldal 31 nyelven érhető el."],
+      ["Gyűjti az oldal az adataimat?", "Nem. Nincsenek sütik és nincs követés. Az oldal a jsDelivrről tölti be a Phaser motort, és a GitHubról olvassa a kiadások és bejelentések nyilvános adatait."]
+    ]
+  },
+  "changelog": {
+    "title": "Legutóbbi változások",
+    "intro": "Az Aladu Zero összes verziója, és hogy mi változott. A jegyzetek angolul vannak, ahogy a tárolóban.",
+    "full": "Teljes változásnapló a GitHubon"
+  },
+  "troubleshooting": {
+    "title": "Hibaelhárítás",
+    "items": [
+      ["A kép gördül, vagy rosszak a színek", "A ROM nem illik a tévéd szabványához. Egyes emulátorok a fájlnévből olvassák ki a szabványt; a többiben a beállításokban válaszd ki. {pick}"],
+      ["A joystick nem csinál semmit", "Az emulátorban rendeld a billentyűzetet vagy a kontrollert a bal joystickhoz az 1. játékosnak, a jobbhoz a 2. játékosnak."],
+      ["Egy gesztus nem működik", "A koppintásoknak gyorsnak kell lenniük. Néhány mozdulat csak a hozzá tartozó szellem legyőzése után működik. {howto}"],
+      ["A játék nem indul a flash kazettámon", "Az Aladu Zero 32K-s kazettát használ szabványos F4 bankváltással. Ellenőrizd, hogy a kazettád támogatja-e, és hogy a fájl megtartotta-e a .bin kiterjesztést."],
+      ["A játék lassabbnak tűnik", "A PAL, PAL-N és SECAM verziók másodpercenként 50 képkockával futnak, ahogy azok a tévék. 60 Hz-es képernyőn válaszd az NTSC-t vagy a PAL60-at."]
+    ],
+    "reported_title": "A játékosok jelezték",
+    "reported_intro": "A GitHubon nyitott bejelentések. A lezártakat javították vagy megválaszolták.",
+    "open": "Nyitott",
+    "closed": "Lezárt",
+    "updated": "frissítve: {date}",
+    "none": "Még nincs bejelentés.",
+    "error": "A bejelentéseket most nem sikerült betölteni.",
+    "all": "Minden bejelentés a GitHubon",
+    "still": "Még mindig elakadtál? Használd a {bug}, vagy kérdezd a közösséget: {discussions}."
+  },
+  "bug": {
+    "title": "Hiba bejelentése",
+    "intro": "Hibát találtál? Mondd el, mi történt. A gomb új issue-t nyit a GitHubon ezzel az előre kitöltött űrlappal: nézd át, és küldd el.",
+    "f_title": "Rövid cím",
+    "f_title_ph": "Példa: Aladu átesik a padlón a Barlangokban",
+    "f_what": "Mi történt?",
+    "f_what_ph": "Mit láttál, és mit vártál?",
+    "f_steps": "Hogyan idézhetjük elő újra?",
+    "f_steps_ph": "1. Indítsd el a történet módot\n2. …",
+    "f_version": "Játékverzió",
+    "f_tv": "Tévészabvány",
+    "f_tv_unknown": "Nem tudom",
+    "f_platform": "Hol játszottál?",
+    "f_platform_ph": "Példa: az emulátor neve és verziója, vagy valódi Atari 2600 flash kazettával",
+    "note": "Ingyenes GitHub-fiók kell hozzá. A bejelentés nyilvános, ezért ne írj bele személyes adatot. A GitHubon képernyőképeket és videókat is csatolhatsz.",
+    "any_lang": "Bármilyen nyelven írhatsz.",
+    "submit": "Tovább a GitHubra",
+    "other": "Nem vagy biztos benne, hogy hiba? Kérdezd a közösséget: {discussions}."
+  },
+  "contact": {
+    "title": "Kapcsolat",
+    "business_title": "Licencelés és üzlet",
+    "business": "Licencelés, kiadás, fizikai kiadások, sajtó és egyéb kereskedelmi ügyek kapcsán írj ide: {email}.",
+    "community_title": "Közösség",
+    "community": "Kérdések, ötletek, rajongói rajzok és projektek: csatlakozz a beszélgetéshez itt: {discussions}.",
+    "social_title": "Kövesd Aladut",
+    "social": "Hírek és klipek a nyugatra vezető útról."
+  },
+  "nojs": {
+    "title": "Aladu a JavaScriptre vár",
+    "text": "Ennek az oldalnak JavaScriptre van szüksége a működéshez. Kapcsold be, és gyere játszani: nem fogod megbánni.",
+    "hint": "Keresd meg a JavaScriptet a böngésző beállításaiban, és engedélyezd ezen a webhelyen. Utána töltsd újra az oldalt.",
+    "reload": "Oldal újratöltése"
+  },
+  "footer": {
+    "motion": "Oldalváltás",
+    "motion_full": "Teljes",
+    "motion_calm": "Nyugodt",
+    "languages": "Nyelvek",
+    "copyright": "© {year} Matheus de Franco. Az Aladu, a szereplői és a grafikája Matheus de Franco művei.",
+    "license": "Licenc",
+    "source": "Forráskód",
+    "trademark": "Az Atari és az Atari 2600 az Atari Interactive, Inc. védjegyei. Az Aladu Zero független homebrew játék, nem kapcsolódik az Atarihoz."
+  },
+  "notfound": {
+    "title": "Eltévedtél Umbralban",
+    "text": "Ez az oldal homokká omlott. Sétálj el valamelyik fenti kapuhoz, vagy menj vissza az elejére.",
+    "home": "Vissza az elejére"
+  }
+}
