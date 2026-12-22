@@ -323,8 +323,9 @@ A short log, with the date and the reason for each decision.
   footer no longer links to it. The owner asked for this because the game has no official
   rating from the Play Store or Steam yet. The icons of the footer stay, marked as an estimate.
 * The website has its own link cover, `site/cover.png`, drawn by `tools/site_cover.py` with the
-  face of the site icon, the title logo and the sprites and colors of the ten guardians. The
-  owner asked for it. It is 1200x630 and under 600 KB, as the
+  title logo, the face of the site icon and a sunset in the colors of the game. Nothing else, so
+  it stays readable at the size of a chat preview, and both ends of the scarf fit in the picture.
+  The owner asked for it. It is 1200x630 and under 600 KB, as the
   [WhatsApp rules](https://developers.facebook.com/documentation/business-messaging/whatsapp/link-previews)
   read on 2026-12-22 ask, and the logo and Aladu fit the central square that some apps crop.
   `docs/media/social-preview.png` stays as the image of the GitHub repository.
