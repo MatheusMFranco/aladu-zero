@@ -14,8 +14,8 @@
   const EDGE = 40;
   const GY = FLOOR - 26;
   const STEP = 1000 / 60;
-  const skyIndex = Number(body.dataset.sky) || 0;
-  const skyBands = D.sky[skyIndex];
+  let skyIndex = Number(body.dataset.sky) || 0;
+  let skyBands = D.sky[skyIndex];
   const forms = D.forms;
   const scarf = (f) => D.scarf[Math.max(0, forms.indexOf(f))];
   const num = (c) => parseInt(c.slice(1), 16);
@@ -116,7 +116,7 @@
       }));
       this.landG = this.add.graphics().setDepth(3);
       gates.forEach((g) => {
-        if (!g.current) g.img = this.add.image(0, 0, 'g_' + g.form).setDepth(6);
+        g.img = this.add.image(0, 0, 'g_' + g.form).setDepth(6).setVisible(!g.current);
       });
       this.backG = this.add.graphics().setDepth(8);
       this.scarfG = this.add.graphics().setDepth(9);
@@ -604,7 +604,7 @@
       let best = 999;
       for (const g of gates) {
         const d = (g.x - h.x) * h.f;
-        if (g.img && !g.taken && d > 4 && d < 120 && d < best) {
+        if (g.img && !g.current && !g.taken && d > 4 && d < 120 && d < best) {
           best = d;
           x = g.x;
         }
@@ -691,7 +691,7 @@
       const h = this.hero;
       const boxes = [{ x: h.x - 3, y: h.flip ? h.y : h.y - 15, w: 6, h: 15 }, ...this.hitBoxes()];
       for (const g of gates) {
-        if (!g.img || g.taken) continue;
+        if (!g.img || g.current || g.taken) continue;
         const gb = { x: g.x - 7, y: g.y - 7, w: 14, h: 14 };
         if (boxes.some((b) => overlap(b, gb))) {
           this.capture(g);
@@ -759,6 +759,8 @@
     leave(g) {
       if (this.leaving) return;
       this.leaving = true;
+      const url = new URL(g.a.href, window.location.href);
+      const inside = url.origin === window.location.origin;
       try {
         sessionStorage.setItem('aladu-arrive', g.form);
       } catch (e) {
@@ -767,8 +769,50 @@
       const r = host.getBoundingClientRect();
       const x = r.left + (g.x - this.cameras.main.scrollX) * this.view.zoom;
       const y = clamp(r.top + g.y * this.view.zoom, 0, window.innerHeight);
-      if (window.aladuWarp && window.aladuWarp(g.a.href, g.form, x, y)) return;
+      if (window.aladuWarp && window.aladuWarp(g.a.href, g.form, x, y)) {
+        if (inside) {
+          this.cap = null;
+          this.leaving = false;
+          this.ectoImg.setVisible(false);
+        }
+        return;
+      }
       window.location.assign(g.a.href);
+    }
+
+    switchPage(form, sky) {
+      const nextSky = Number(sky) || 0;
+      if (nextSky !== skyIndex && D.sky[nextSky]) {
+        skyIndex = nextSky;
+        skyBands = D.sky[skyIndex];
+        this.cameras.main.setBackgroundColor(skyBands[0]);
+        this.drawSky();
+        this.drawFar();
+        this.drawLand();
+        this.initWeather();
+      }
+      this.cap = null;
+      this.leaving = false;
+      this.ectoImg.setVisible(false);
+      gates.forEach((g) => {
+        g.current = g.a.getAttribute('aria-current') === 'page';
+        g.taken = false;
+        if (g.img) g.img.setVisible(!g.current);
+      });
+      const h = this.hero;
+      const nextForm = form || body.dataset.form || 'sword';
+      if (h.form !== nextForm) {
+        h.form = nextForm;
+        if (h.flip && h.form !== 'wraith') {
+          h.flip = false;
+          h.ground = false;
+          h.vy = 2.5;
+        }
+        if (h.form !== 'angel') h.fly = false;
+        h.glint = 18;
+        this.burst(h.x, h.flip ? h.y + 8 : h.y - 8, scarf(h.form), 16);
+      }
+      for (const k of ['--c', '--ci']) stage.style.removeProperty(k);
     }
 
     comeBack() {
@@ -778,7 +822,7 @@
       this.ectoImg.setVisible(false);
       gates.forEach((g) => {
         g.taken = false;
-        if (g.img) g.img.setVisible(true);
+        if (g.img) g.img.setVisible(!g.current);
       });
       Object.assign(h, {
         y: FLOOR, vx: 0, vy: 0, ground: true, form: body.dataset.form || 'sword', act: null, dash: null, flip: false,
@@ -858,7 +902,7 @@
     draw() {
       const h = this.hero;
       for (const g of gates) {
-        if (!g.img || g.taken) continue;
+        if (!g.img || g.current || g.taken) continue;
         g.y = GY + Math.round(Math.sin(this.t * 0.05 + g.i) * 1.5);
         g.img.setPosition(g.x, g.y);
       }
@@ -1226,6 +1270,10 @@
       scene.relayout(false);
     }, 150);
   });
+
+  window.aladuStage = (form, sky) => {
+    if (scene) scene.switchPage(form, sky);
+  };
 
   if ('IntersectionObserver' in window) {
     new IntersectionObserver((entries) => {

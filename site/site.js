@@ -265,9 +265,15 @@
     check();
   }
 
+  const initPage = (name) => {
+    if (name === 'download') releases();
+    if (name === 'troubleshooting') issues();
+    if (name === 'bug') bugForm();
+    if (name === 'about') clips();
+  };
+
+  window.aladuInit = initPage;
+
   suggestLanguage();
-  if (page === 'download') releases();
-  if (page === 'troubleshooting') issues();
-  if (page === 'bug') bugForm();
-  if (page === 'about') clips();
+  initPage(page);
 })();
