@@ -22,7 +22,18 @@ const local = () => window.localStorage;
 const motion = () => store(local, PREF) || (reduce.matches ? 'calm' : 'full');
 const wait = (ms) => new Promise((done) => setTimeout(done, ms));
 const frame = () => Promise.race([new Promise((done) => requestAnimationFrame(done)), wait(120)]);
-const viewport = () => ({ w: root.clientWidth, h: window.innerHeight });
+
+function bounds() {
+  const w = root.clientWidth;
+  const vh = window.innerHeight;
+  const topEl = document.querySelector('.top');
+  const stageEl = document.getElementById('stage');
+  let top = 0;
+  if (topEl) top = Math.max(top, Math.round(topEl.getBoundingClientRect().bottom));
+  if (stageEl) top = Math.max(top, Math.round(stageEl.getBoundingClientRect().bottom));
+  top = Math.max(0, Math.min(vh, top));
+  return { top, w, h: Math.max(0, vh - top) };
+}
 
 let lib = null;
 const three = import('three').then((m) => (lib = m)).catch(() => null);
@@ -61,7 +72,7 @@ function bevel(g, r, c) {
   g.closePath();
 }
 
-function words(g, node, cs, h) {
+function words(g, node, cs, top, h) {
   const text = node.data;
   if (!text.trim()) return;
   const range = document.createRange();
@@ -85,7 +96,7 @@ function words(g, node, cs, h) {
       return;
     }
     const r = rects[0];
-    if (r.bottom < 0 || r.top > h || r.width < 1) return;
+    if (r.bottom < top || r.top > top + h || r.width < 1) return;
     const s = text.slice(from, to);
     g.fillText(up ? s.toLocaleUpperCase(root.lang) : s, r.left, r.top + (r.height + line.fontBoundingBoxAscent - line.fontBoundingBoxDescent) / 2);
   };
@@ -115,7 +126,7 @@ function vector(g, svg, r) {
   g.restore();
 }
 
-function still(w, h) {
+function still(w, h, top = 0) {
   const k = Math.min(2, window.devicePixelRatio || 1, Math.sqrt(4e6 / (w * h)));
   const canvas = document.createElement('canvas');
   canvas.width = Math.round(w * k);
@@ -124,18 +135,19 @@ function still(w, h) {
   g.scale(canvas.width / w, canvas.height / h);
   g.fillStyle = '#0d070a';
   g.fillRect(0, 0, w, h);
+  g.translate(0, -top);
   const late = [];
 
-  const visit = (el, top) => {
-    if (el.classList.contains('warp') || el.tagName === 'SCRIPT') return;
+  const visit = (el, topPass) => {
+    if (el.classList.contains('warp') || el.classList.contains('top') || el.id === 'stage' || el.id === 'run' || el.tagName === 'SCRIPT') return;
     const cs = getComputedStyle(el);
     if (cs.display === 'none' || cs.opacity === '0') return;
-    if (!top && (cs.position === 'fixed' || cs.position === 'sticky' || Number(cs.zIndex) > 0)) {
+    if (!topPass && (cs.position === 'fixed' || cs.position === 'sticky' || Number(cs.zIndex) > 0)) {
       late.push([Number(cs.zIndex) || 0, el]);
       return;
     }
     const q = el.getBoundingClientRect();
-    if (q.width && q.height && (q.bottom < 0 || q.top > h || q.right < 0 || q.left > w)) return;
+    if (q.width && q.height && (q.bottom < top || q.top > top + h || q.right < 0 || q.left > w)) return;
     if (cs.clip !== 'auto' && q.width <= 1) return;
     const r = { x: q.left, y: q.top, w: q.width, h: q.height };
     g.save();
@@ -214,7 +226,7 @@ function still(w, h) {
       }
       for (const n of el.childNodes) {
         if (n.nodeType === 1) visit(n, false);
-        else if (n.nodeType === 3 && shown) words(g, n, cs, h);
+        else if (n.nodeType === 3 && shown) words(g, n, cs, top, h);
       }
     }
     g.restore();
@@ -321,15 +333,17 @@ const rng = (seed) => () => {
 const tint = (form) => D.scarf[Math.max(0, D.forms.indexOf(form))];
 
 class Warp {
-  constructor(state) {
+  constructor(state, box) {
     const T = lib;
-    const { w, h } = viewport();
+    const { w, h } = box;
     this.state = state;
+    this.box = box;
     this.time = TIMES[state.mode];
     this.size = { w, h };
     this.canvas = document.createElement('canvas');
     this.canvas.className = 'warp';
     this.canvas.setAttribute('aria-hidden', 'true');
+    this.place(box);
     T.ColorManagement.enabled = false;
     this.renderer = new T.WebGLRenderer({ canvas: this.canvas, antialias: true, powerPreference: 'high-performance' });
     this.renderer.outputColorSpace = T.LinearSRGBColorSpace;
@@ -344,6 +358,12 @@ class Warp {
     this.scene.add(this.pixels(T, w, h));
     this.on = true;
     this.loop = this.loop.bind(this);
+  }
+
+  place(box) {
+    this.box = box;
+    this.canvas.style.setProperty('--warp-top', box.top + 'px');
+    this.canvas.style.setProperty('--warp-h', box.h + 'px');
   }
 
   pixels(T, w, h) {
@@ -465,16 +485,109 @@ class Warp {
 }
 
 let current = null;
+let lastPath = window.location.pathname;
 
-async function depart(url, form, x, y, inside) {
-  const { w, h } = viewport();
+function syncLinks(curList, nextList) {
+  const len = Math.min(curList.length, nextList.length);
+  for (let i = 0; i < len; i++) {
+    const a = curList[i];
+    const b = nextList[i];
+    const href = b.getAttribute('href');
+    if (href !== null) a.setAttribute('href', href);
+    const aria = b.getAttribute('aria-current');
+    if (aria) a.setAttribute('aria-current', aria);
+    else a.removeAttribute('aria-current');
+    const imgA = a.querySelector('img');
+    const imgB = b.querySelector('img');
+    if (imgA && imgB) imgA.setAttribute('src', imgB.getAttribute('src'));
+  }
+}
+
+function syncChrome(doc) {
+  document.title = doc.title;
+  body.dataset.page = doc.body.dataset.page || '';
+  body.dataset.form = doc.body.dataset.form || 'sword';
+  body.dataset.sky = doc.body.dataset.sky || '0';
+  body.style.cssText = doc.body.style.cssText;
+
+  for (const sel of ['.brand', '.btn-bug']) {
+    const a = document.querySelector(sel);
+    const b = doc.querySelector(sel);
+    if (a && b) a.setAttribute('href', b.getAttribute('href'));
+  }
+  syncLinks(document.querySelectorAll('#menu nav a'), doc.querySelectorAll('#menu nav a'));
+  syncLinks(document.querySelectorAll('#stage .gate'), doc.querySelectorAll('#stage .gate'));
+
+  const selA = document.getElementById('lang-select');
+  const selB = doc.getElementById('lang-select');
+  if (selA && selB) {
+    const optsA = selA.options;
+    const optsB = selB.options;
+    for (let i = 0; i < Math.min(optsA.length, optsB.length); i++) {
+      optsA[i].value = optsB[i].value;
+      optsA[i].defaultSelected = optsB[i].defaultSelected;
+      optsA[i].selected = optsB[i].defaultSelected;
+    }
+  }
+
+  const dataA = document.getElementById('site-data');
+  const dataB = doc.getElementById('site-data');
+  if (dataA && dataB) dataA.textContent = dataB.textContent;
+
+  const mainA = document.getElementById('main');
+  const mainB = doc.getElementById('main');
+  if (mainA && mainB) mainA.replaceWith(document.importNode(mainB, true));
+
+  if (window.aladuStage) window.aladuStage(body.dataset.form, body.dataset.sky);
+  if (window.aladuInit) window.aladuInit(body.dataset.page);
+}
+
+function refit(warp, box) {
+  if (box.w === warp.size.w && box.h === warp.size.h) {
+    if (box.top !== warp.box.top) warp.place(box);
+    return warp;
+  }
+  const fresh = new Warp(warp.state, box);
+  fresh.draw();
+  body.append(fresh.canvas);
+  warp.close();
+  current = fresh;
+  requestAnimationFrame(fresh.loop);
+  return fresh;
+}
+
+window.addEventListener('scroll', () => {
+  if (current && current.canvas) current.place(bounds());
+}, { passive: true });
+
+async function depart(url, form, x, y, inside, push = true) {
+  const box = bounds();
   const mode = motion();
+  const fetching = inside ? fetch(url).then((r) => (r.ok ? r.text() : null)).catch(() => null) : null;
+  if (box.h < 60) {
+    current = null;
+    if (fetching) {
+      const html = await fetching;
+      if (html) {
+        const doc = new DOMParser().parseFromString(html, 'text/html');
+        if (doc.documentElement.lang === root.lang && doc.documentElement.dir === root.dir && doc.getElementById('main')) {
+          if (push) history.pushState(null, '', url);
+          lastPath = window.location.pathname;
+          syncChrome(doc);
+          return;
+        }
+      }
+    }
+    window.location.assign(url);
+    return;
+  }
   if (!lib) await Promise.race([three, wait(600)]);
   let warp = null;
   try {
     if (!lib) throw new Error('three');
-    warp = new Warp({ form, mode, x: x / w, y: y / h, at: Date.now() });
-    warp.page(still(w, h));
+    const ny = Math.max(0, Math.min(1, (y - box.top) / box.h));
+    warp = new Warp({ form, mode, x: x / box.w, y: ny, at: Date.now() }, box);
+    warp.page(still(box.w, box.h, box.top));
     warp.state.at = Date.now();
     warp.draw();
   } catch (e) {
@@ -486,9 +599,49 @@ async function depart(url, form, x, y, inside) {
   current = warp;
   body.append(warp.canvas);
   requestAnimationFrame(warp.loop);
-  if (inside) fetch(url).catch(() => null);
-  await wait(warp.time.go);
+
+  const [html] = await Promise.all([fetching, wait(warp.time.go)]);
   if (current !== warp) return;
+
+  if (inside && html) {
+    const doc = new DOMParser().parseFromString(html, 'text/html');
+    if (doc.documentElement.lang === root.lang && doc.documentElement.dir === root.dir && doc.getElementById('main')) {
+      const holdLeft = Math.max(0, warp.state.at + warp.time.hold - Date.now());
+      if (holdLeft > 0) await wait(holdLeft);
+      if (current !== warp) return;
+
+      if (push) history.pushState(null, '', url);
+      lastPath = window.location.pathname;
+      syncChrome(doc);
+
+      const target = new URL(url, window.location.href);
+      const anchor = target.hash ? document.getElementById(target.hash.slice(1)) : null;
+      if (anchor) anchor.scrollIntoView({ behavior: 'instant' });
+      else if (window.scrollY > 0) window.scrollTo(0, 0);
+
+      if (document.fonts) await Promise.race([document.fonts.ready, wait(200)]);
+      await frame();
+      await frame();
+      if (current !== warp) return;
+
+      const nextBox = bounds();
+      if (nextBox.h < 60) {
+        reset();
+        return;
+      }
+      warp = refit(warp, nextBox);
+      warp.page(still(nextBox.w, nextBox.h, nextBox.top));
+      warp.landing = Date.now();
+      await wait(warp.time.in + 30);
+      if (current !== warp) return;
+      warp.canvas.style.transition = 'opacity 0.14s linear';
+      warp.canvas.style.opacity = '0';
+      await wait(160);
+      if (current === warp) reset();
+      return;
+    }
+  }
+
   if (inside) store(session, KEY, JSON.stringify(warp.state));
   window.location.assign(url);
   await wait(9000);
@@ -496,7 +649,7 @@ async function depart(url, form, x, y, inside) {
 }
 
 function reset() {
-  if (current) current.close();
+  if (current && current.close) current.close();
   current = null;
   store(session, KEY, null);
   root.classList.remove('warp-in');
@@ -518,7 +671,12 @@ async function arrive() {
   await Promise.race([three, wait(2200)]);
   if (!root.classList.contains('warp-in')) return;
   try {
-    const warp = new Warp(state);
+    const startBox = bounds();
+    if (startBox.h < 60) {
+      reset();
+      return;
+    }
+    let warp = new Warp(state, startBox);
     warp.draw();
     current = warp;
     body.append(warp.canvas);
@@ -535,9 +693,16 @@ async function arrive() {
     await frame();
     await frame();
     if (current !== warp) return;
-    warp.page(still(warp.size.w, warp.size.h));
+    const nextBox = bounds();
+    if (nextBox.h < 60) {
+      reset();
+      return;
+    }
+    warp = refit(warp, nextBox);
+    warp.page(still(nextBox.w, nextBox.h, nextBox.top));
     warp.landing = Date.now();
     await wait(warp.time.in + 30);
+    if (current !== warp) return;
     warp.canvas.style.transition = 'opacity 0.14s linear';
     warp.canvas.style.opacity = '0';
     await wait(160);
@@ -555,16 +720,25 @@ function emblem(a, url) {
   return gate ? gate.dataset.form : body.dataset.form;
 }
 
-window.aladuWarp = (href, form, x, y) => {
-  if (current) return true;
+window.aladuWarp = (href, form, x, y, push = true) => {
+  if (current) reset();
   if (!D || !window.WebGL2RenderingContext) return false;
   const url = new URL(href, window.location.href);
   const inside = url.origin === window.location.origin;
-  const { w, h } = viewport();
+  const box = bounds();
   current = {};
-  depart(url.href, form || emblem(null, url), x === undefined ? w / 2 : x, y === undefined ? h / 2 : y, inside);
+  depart(url.href, form || emblem(null, url), x === undefined ? box.w / 2 : x, y === undefined ? box.top + box.h / 2 : y, inside, push);
   return true;
 };
+
+window.addEventListener('popstate', () => {
+  if (window.location.pathname === lastPath) return;
+  lastPath = window.location.pathname;
+  const url = new URL(window.location.href);
+  if (!window.aladuWarp(url.href, emblem(null, url), undefined, undefined, false)) {
+    window.location.reload();
+  }
+});
 
 document.addEventListener('click', (e) => {
   if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;

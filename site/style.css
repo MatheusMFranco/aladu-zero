@@ -141,6 +141,8 @@ a, button, select, summary { touch-action: manipulation; }
 .skip:focus { top: 12px; }
 
 .top {
+  position: relative;
+  z-index: 30;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -214,6 +216,7 @@ a, button, select, summary { touch-action: manipulation; }
 
 .stage {
   position: relative;
+  z-index: 28;
   overflow: hidden;
   background: var(--sky);
   border-bottom: 1.5px solid var(--edge);
@@ -732,7 +735,6 @@ code { font: 0.94em var(--mono); color: var(--cyan); background: var(--deep); bo
   .run .run-road { animation: run-road 0.36s steps(16) infinite !important; }
 }
 
-.warp { position: fixed; inset: 0; z-index: 90; width: 100%; height: 100%; touch-action: none; }
+.warp { position: fixed; left: 0; top: var(--warp-top, 0px); z-index: 25; width: 100%; height: var(--warp-h, 100%); touch-action: none; }
 .warp-in, .warp-in body { background: var(--bg); }
-.warp-in body { visibility: hidden; }
-.warp-in .warp { visibility: visible; }
+.warp-in .main, .warp-in .foot { visibility: hidden; }
